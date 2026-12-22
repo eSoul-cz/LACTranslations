@@ -104,6 +104,9 @@ msgstr "Dates"
 msgid "Nebyly odehrány žádné hry."
 msgstr "No games have been played yet."
 
+msgid "Zatím zde nejsou žádné hry."
+msgstr "No games here yet."
+
 msgid "Zobrazit na výsledkové tabuli"
 msgstr "Show on score board"
 

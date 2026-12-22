@@ -104,6 +104,9 @@ msgstr "Dates"
 msgid "Nebyly odehrány žádné hry."
 msgstr "Aucun jeu n'a encore été joué."
 
+msgid "Zatím zde nejsou žádné hry."
+msgstr "Il n'y a pas encore de jeux ici."
+
 msgid "Zobrazit na výsledkové tabuli"
 msgstr "Visualiser sur le Gate"
 

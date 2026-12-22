@@ -104,6 +104,9 @@ msgstr "Data"
 msgid "Nebyly odehrány žádné hry."
 msgstr "Nebyly odehrány žádné hry."
 
+msgid "Zatím zde nejsou žádné hry."
+msgstr "Zatím zde nejsou žádné hry."
+
 msgid "Zobrazit na výsledkové tabuli"
 msgstr "Zobrazit na výsledkové tabuli"
 
