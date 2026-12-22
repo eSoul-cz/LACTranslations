@@ -3776,9 +3776,6 @@ msgstr "Пристрої"
 msgid "Zapamatovaná zařízení"
 msgstr "Запам'ятовані пристрої"
 
-msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
-msgstr "На цих пристроях ви залишаєтеся в системі, навіть якщо закриєте браузер. Вийдіть з пристрою, який ви не впізнаєте."
-
 msgid "Žádné zařízení si vás nepamatuje."
 msgstr "Жоден пристрій вас не запам'ятовує."
 
@@ -3797,30 +3794,33 @@ msgstr "Востаннє використано"
 msgid "Platí do"
 msgstr "Дійсно до"
 
-msgid "Odhlásit zařízení"
-msgstr "Вийти з пристрою"
-
-msgid "Odhlásit se všude"
-msgstr "Вийти скрізь"
-
-msgid "Odhlásí vás i na tomto zařízení."
-msgstr "Це також завершить ваш сеанс на цьому пристрої."
-
-msgid "Zařízení bylo odhlášeno."
-msgstr "Пристрій було відключено."
-
-msgid "Zařízení se nepodařilo odhlásit."
-msgstr "Не вдалося відключити пристрій."
-
-msgid "Byli jste odhlášeni na všech zařízeních."
-msgstr "Ви вийшли з системи на всіх пристроях."
-
 msgid "Zabezpečení účtu"
 msgstr "Безпека облікового запису"
-
-msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
-msgstr "З міркувань безпеки ми завершили ваші сеанси на всіх пристроях. Будь ласка, увійдіть знову."
 
 msgctxt "errors"
 msgid "Interní chyba serveru"
 msgstr "Внутрішня помилка сервера"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zrušením zapamatování se zařízení přestane přihlašovat samo; relace, která na něm už běží, trvá do odhlášení nebo vypršení. Zařízení, které nepoznáváte, zrušte a použijte „Odhlásit na všech ostatních zařízeních“."
+msgstr "На цих пристроях ви залишаєтеся в системі, навіть якщо закриєте браузер. Скасування запам'ятовування зупиняє автоматичний вхід пристрою; сеанс, який на ньому вже відкритий, триває до виходу або закінчення терміну. Скасуйте пристрій, який ви не впізнаєте, і скористайтеся «Вийти на всіх інших пристроях»."
+
+msgid "Zrušit zapamatování"
+msgstr "Скасувати запам'ятовування"
+
+msgid "Odhlásit na všech ostatních zařízeních"
+msgstr "Вийти на всіх інших пристроях"
+
+msgid "Ukončí všechny ostatní relace a zapamatovaná zařízení. Toto zařízení zůstane přihlášené."
+msgstr "Завершує всі інші сеанси та запам'ятовані пристрої. Цей пристрій залишиться в системі."
+
+msgid "Zapamatování zařízení bylo zrušeno. Již otevřená relace na něm může běžet do odhlášení nebo vypršení."
+msgstr "Пристрій більше не запам'ятовується. Сеанс, який на ньому вже відкритий, може тривати до виходу або закінчення терміну."
+
+msgid "Zapamatování zařízení se nepodařilo zrušit."
+msgstr "Не вдалося скасувати запам'ятовування пристрою."
+
+msgid "Byli jste odhlášeni na všech ostatních zařízeních."
+msgstr "Ви вийшли з системи на всіх інших пристроях."
+
+msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
+msgstr "З міркувань безпеки ми завершили всі ваші входи. Будь ласка, увійдіть знову."

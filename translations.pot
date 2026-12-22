@@ -3776,9 +3776,6 @@ msgstr ""
 msgid "Zapamatovaná zařízení"
 msgstr ""
 
-msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
-msgstr ""
-
 msgid "Žádné zařízení si vás nepamatuje."
 msgstr ""
 
@@ -3797,30 +3794,33 @@ msgstr ""
 msgid "Platí do"
 msgstr ""
 
-msgid "Odhlásit zařízení"
-msgstr ""
-
-msgid "Odhlásit se všude"
-msgstr ""
-
-msgid "Odhlásí vás i na tomto zařízení."
-msgstr ""
-
-msgid "Zařízení bylo odhlášeno."
-msgstr ""
-
-msgid "Zařízení se nepodařilo odhlásit."
-msgstr ""
-
-msgid "Byli jste odhlášeni na všech zařízeních."
-msgstr ""
-
 msgid "Zabezpečení účtu"
-msgstr ""
-
-msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
 msgstr ""
 
 msgctxt "errors"
 msgid "Interní chyba serveru"
+msgstr ""
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zrušením zapamatování se zařízení přestane přihlašovat samo; relace, která na něm už běží, trvá do odhlášení nebo vypršení. Zařízení, které nepoznáváte, zrušte a použijte „Odhlásit na všech ostatních zařízeních“."
+msgstr ""
+
+msgid "Zrušit zapamatování"
+msgstr ""
+
+msgid "Odhlásit na všech ostatních zařízeních"
+msgstr ""
+
+msgid "Ukončí všechny ostatní relace a zapamatovaná zařízení. Toto zařízení zůstane přihlášené."
+msgstr ""
+
+msgid "Zapamatování zařízení bylo zrušeno. Již otevřená relace na něm může běžet do odhlášení nebo vypršení."
+msgstr ""
+
+msgid "Zapamatování zařízení se nepodařilo zrušit."
+msgstr ""
+
+msgid "Byli jste odhlášeni na všech ostatních zařízeních."
+msgstr ""
+
+msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr ""

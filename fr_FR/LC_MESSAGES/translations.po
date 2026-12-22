@@ -3706,9 +3706,6 @@ msgstr "Appareils"
 msgid "Zapamatovaná zařízení"
 msgstr "Appareils mémorisés"
 
-msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
-msgstr "Vous restez connecté sur ces appareils même après la fermeture du navigateur. Déconnectez tout appareil que vous ne reconnaissez pas."
-
 msgid "Žádné zařízení si vás nepamatuje."
 msgstr "Aucun appareil ne se souvient de vous."
 
@@ -3727,30 +3724,33 @@ msgstr "Dernière utilisation"
 msgid "Platí do"
 msgstr "Valable jusqu'au"
 
-msgid "Odhlásit zařízení"
-msgstr "Déconnecter l'appareil"
-
-msgid "Odhlásit se všude"
-msgstr "Se déconnecter partout"
-
-msgid "Odhlásí vás i na tomto zařízení."
-msgstr "Vous serez aussi déconnecté sur cet appareil."
-
-msgid "Zařízení bylo odhlášeno."
-msgstr "L'appareil a été déconnecté."
-
-msgid "Zařízení se nepodařilo odhlásit."
-msgstr "L'appareil n'a pas pu être déconnecté."
-
-msgid "Byli jste odhlášeni na všech zařízeních."
-msgstr "Vous avez été déconnecté sur tous les appareils."
-
 msgid "Zabezpečení účtu"
 msgstr "Sécurité du compte"
-
-msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
-msgstr "Pour des raisons de sécurité, nous vous avons déconnecté sur tous les appareils. Veuillez vous reconnecter."
 
 msgctxt "errors"
 msgid "Interní chyba serveru"
 msgstr "Erreur interne du serveur"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zrušením zapamatování se zařízení přestane přihlašovat samo; relace, která na něm už běží, trvá do odhlášení nebo vypršení. Zařízení, které nepoznáváte, zrušte a použijte „Odhlásit na všech ostatních zařízeních“."
+msgstr "Vous restez connecté sur ces appareils même après la fermeture du navigateur. Annuler un appareil l'empêche de se connecter tout seul ; une session déjà ouverte dessus dure jusqu'à la déconnexion ou son expiration. Annulez tout appareil que vous ne reconnaissez pas et utilisez « Se déconnecter sur tous les autres appareils »."
+
+msgid "Zrušit zapamatování"
+msgstr "Annuler la mémorisation"
+
+msgid "Odhlásit na všech ostatních zařízeních"
+msgstr "Se déconnecter sur tous les autres appareils"
+
+msgid "Ukončí všechny ostatní relace a zapamatovaná zařízení. Toto zařízení zůstane přihlášené."
+msgstr "Met fin à toutes les autres sessions et aux appareils mémorisés. Cet appareil reste connecté."
+
+msgid "Zapamatování zařízení bylo zrušeno. Již otevřená relace na něm může běžet do odhlášení nebo vypršení."
+msgstr "L'appareil n'est plus mémorisé. Une session déjà ouverte dessus peut continuer jusqu'à la déconnexion ou son expiration."
+
+msgid "Zapamatování zařízení se nepodařilo zrušit."
+msgstr "L'appareil n'a pas pu être oublié."
+
+msgid "Byli jste odhlášeni na všech ostatních zařízeních."
+msgstr "Vous avez été déconnecté sur tous les autres appareils."
+
+msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
+msgstr "Pour des raisons de sécurité, nous avons mis fin à toutes vos connexions. Veuillez vous reconnecter."
