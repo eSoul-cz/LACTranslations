@@ -249,3 +249,15 @@ msgctxt "vests"
 msgid "Dostupné vesty"
 msgstr "Chalecos disponibles"
 
+
+msgid "Dva týmy importované hry jsou přiřazeny na stejný slot"
+msgstr "Dos equipos del juego importado están asignados al mismo espacio"
+
+msgid "Cílový slot už má výsledek"
+msgstr "El espacio de destino ya tiene un resultado"
+
+msgid "Tým importované hry je už spárován s jiným turnajovým týmem"
+msgstr "El equipo del juego importado ya está emparejado con otro equipo del torneo"
+
+msgid "Dva hráči importované hry jsou přiřazeni ke stejnému turnajovému hráči"
+msgstr "Dos jugadores del juego importado están asignados al mismo jugador del torneo"

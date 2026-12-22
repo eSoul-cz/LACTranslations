@@ -248,3 +248,15 @@ msgstr "Fortgeschrittene Teams"
 msgctxt "vests"
 msgid "Dostupné vesty"
 msgstr "Verfügbare Schutzwesten"
+
+msgid "Dva týmy importované hry jsou přiřazeny na stejný slot"
+msgstr "Zwei Teams des importierten Spiels sind demselben Slot zugewiesen"
+
+msgid "Cílový slot už má výsledek"
+msgstr "Der Ziel-Slot hat bereits ein Ergebnis"
+
+msgid "Tým importované hry je už spárován s jiným turnajovým týmem"
+msgstr "Das Team des importierten Spiels ist bereits einem anderen Turnierteam zugeordnet"
+
+msgid "Dva hráči importované hry jsou přiřazeni ke stejnému turnajovému hráči"
+msgstr "Zwei Spieler des importierten Spiels sind demselben Turnierspieler zugewiesen"

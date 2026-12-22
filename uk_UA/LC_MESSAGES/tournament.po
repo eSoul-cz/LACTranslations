@@ -248,3 +248,15 @@ msgstr "Передові команди"
 msgctxt "vests"
 msgid "Dostupné vesty"
 msgstr "Доступні жилети"
+
+msgid "Dva týmy importované hry jsou přiřazeny na stejný slot"
+msgstr "Дві команди імпортованої гри призначено на один слот"
+
+msgid "Cílový slot už má výsledek"
+msgstr "Цільовий слот уже має результат"
+
+msgid "Tým importované hry je už spárován s jiným turnajovým týmem"
+msgstr "Команда імпортованої гри вже зіставлена з іншою командою турніру"
+
+msgid "Dva hráči importované hry jsou přiřazeni ke stejnému turnajovému hráči"
+msgstr "Двох гравців імпортованої гри призначено одному гравцю турніру"
