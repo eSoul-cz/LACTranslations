@@ -367,3 +367,119 @@ msgstr "Приховані результати"
 
 msgid "Výsledky jsou tajemnství"
 msgstr "Результати залишаються загадкою"
+
+msgctxt "live"
+msgid "Vstup do arény"
+msgstr "Вхід на арену"
+
+msgctxt "live"
+msgid "Hra běží"
+msgstr "Гра триває"
+
+msgctxt "live"
+msgid "Hra skončila"
+msgstr "Гру завершено"
+
+msgctxt "live"
+msgid "Čekání na výsledky"
+msgstr "Очікування результатів"
+
+msgctxt "live"
+msgid "Žádná hra neběží"
+msgstr "Жодна гра не триває"
+
+msgctxt "live"
+msgid "Příprava hry"
+msgstr "Підготовка гри"
+
+msgctxt "live"
+msgid "Konzole je volná"
+msgstr "Консоль вільна"
+
+msgctxt "live"
+msgid "Zbývá"
+msgstr "Залишилось"
+
+msgctxt "live"
+msgid "Start za"
+msgstr "Старт за"
+
+msgctxt "live"
+msgid "Pořadí"
+msgstr "Рейтинг"
+
+msgctxt "live"
+msgid "Pořadí zatím není k dispozici"
+msgstr "Рейтинг поки що недоступний"
+
+msgctxt "live"
+msgid "Poslední zásahy"
+msgstr "Останні влучання"
+
+msgctxt "live"
+msgid "Zatím žádné zásahy"
+msgstr "Поки що немає влучань"
+
+msgctxt "live"
+msgid "Přenos se připojil během hry, údaje mohou být neúplné"
+msgstr "Трансляція під'єдналася під час гри, дані можуть бути неповними"
+
+msgctxt "live"
+msgid "Živý přenos hry"
+msgstr "Пряма трансляція гри"
+
+msgctxt "live"
+msgid "Agent"
+msgstr "Агент"
+
+msgctxt "live"
+msgid "Připojen"
+msgstr "Під'єднано"
+
+msgctxt "live"
+msgid "Odpojen"
+msgstr "Від'єднано"
+
+msgctxt "live"
+msgid "Bez agenta"
+msgstr "Без агента"
+
+msgctxt "live"
+msgid "Zásahy v přenosu"
+msgstr "Влучання в трансляції"
+
+msgctxt "live"
+msgid "Ztracené události"
+msgstr "Втрачені події"
+
+msgctxt "live"
+msgid "Zahozené události"
+msgstr "Відкинуті події"
+
+msgctxt "live"
+msgid "Sloučené snímky"
+msgstr "Об'єднані знімки"
+
+msgctxt "live"
+msgid "Živá data nejsou dostupná"
+msgstr "Дані наживо недоступні"
+
+msgctxt "live"
+msgid "Události, které agent očísloval, ale nedorazily"
+msgstr "Події, які агент пронумерував, але вони не надійшли"
+
+msgctxt "live"
+msgid "Události, které agent zahodil neodeslané (zásahy ztracené jen tímto způsobem)"
+msgstr "Події, які агент відкинув невідправленими (єдиний спосіб втратити влучання)"
+
+msgctxt "live"
+msgid "Snímky nahrazené novějším před odesláním (neškodné)"
+msgstr "Знімки, замінені новішим перед надсиланням (безпечно)"
+
+msgctxt "screens"
+msgid "Živá hra"
+msgstr "Гра наживо"
+
+msgctxt "screens.description"
+msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
+msgstr "Екран із перебігом гри, що триває: залишок часу, рейтинг гравців і останні влучання. Потребує агента на ігровому ПК. Показується лише доти, доки триває гра."

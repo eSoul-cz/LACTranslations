@@ -367,3 +367,119 @@ msgstr "Hidden results"
 
 msgid "Výsledky jsou tajemnství"
 msgstr "The results are a mystery"
+
+msgctxt "live"
+msgid "Vstup do arény"
+msgstr "Entering the arena"
+
+msgctxt "live"
+msgid "Hra běží"
+msgstr "Game in progress"
+
+msgctxt "live"
+msgid "Hra skončila"
+msgstr "Game over"
+
+msgctxt "live"
+msgid "Čekání na výsledky"
+msgstr "Waiting for results"
+
+msgctxt "live"
+msgid "Žádná hra neběží"
+msgstr "No game running"
+
+msgctxt "live"
+msgid "Příprava hry"
+msgstr "Game setup"
+
+msgctxt "live"
+msgid "Konzole je volná"
+msgstr "Console is idle"
+
+msgctxt "live"
+msgid "Zbývá"
+msgstr "Remaining"
+
+msgctxt "live"
+msgid "Start za"
+msgstr "Starts in"
+
+msgctxt "live"
+msgid "Pořadí"
+msgstr "Ranking"
+
+msgctxt "live"
+msgid "Pořadí zatím není k dispozici"
+msgstr "The ranking is not available yet"
+
+msgctxt "live"
+msgid "Poslední zásahy"
+msgstr "Latest hits"
+
+msgctxt "live"
+msgid "Zatím žádné zásahy"
+msgstr "No hits yet"
+
+msgctxt "live"
+msgid "Přenos se připojil během hry, údaje mohou být neúplné"
+msgstr "The feed joined during the game, the data may be incomplete"
+
+msgctxt "live"
+msgid "Živý přenos hry"
+msgstr "Live game feed"
+
+msgctxt "live"
+msgid "Agent"
+msgstr "Agent"
+
+msgctxt "live"
+msgid "Připojen"
+msgstr "Connected"
+
+msgctxt "live"
+msgid "Odpojen"
+msgstr "Disconnected"
+
+msgctxt "live"
+msgid "Bez agenta"
+msgstr "No agent"
+
+msgctxt "live"
+msgid "Zásahy v přenosu"
+msgstr "Hits in the feed"
+
+msgctxt "live"
+msgid "Ztracené události"
+msgstr "Lost events"
+
+msgctxt "live"
+msgid "Zahozené události"
+msgstr "Dropped events"
+
+msgctxt "live"
+msgid "Sloučené snímky"
+msgstr "Merged snapshots"
+
+msgctxt "live"
+msgid "Živá data nejsou dostupná"
+msgstr "Live data is not available"
+
+msgctxt "live"
+msgid "Události, které agent očísloval, ale nedorazily"
+msgstr "Events the agent numbered that never arrived"
+
+msgctxt "live"
+msgid "Události, které agent zahodil neodeslané (zásahy ztracené jen tímto způsobem)"
+msgstr "Events the agent discarded unsent (the only way hits are lost)"
+
+msgctxt "live"
+msgid "Snímky nahrazené novějším před odesláním (neškodné)"
+msgstr "Snapshots replaced by a newer one before sending (harmless)"
+
+msgctxt "screens"
+msgid "Živá hra"
+msgstr "Live game"
+
+msgctxt "screens.description"
+msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
+msgstr "A screen with the course of the game being played: remaining time, player ranking and the latest hits. Needs the agent on the game PC. It is shown only while the game is running."

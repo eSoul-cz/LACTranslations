@@ -367,3 +367,119 @@ msgstr ""
 
 msgid "Výsledky jsou tajemnství"
 msgstr ""
+
+msgctxt "live"
+msgid "Vstup do arény"
+msgstr ""
+
+msgctxt "live"
+msgid "Hra běží"
+msgstr ""
+
+msgctxt "live"
+msgid "Hra skončila"
+msgstr ""
+
+msgctxt "live"
+msgid "Čekání na výsledky"
+msgstr ""
+
+msgctxt "live"
+msgid "Žádná hra neběží"
+msgstr ""
+
+msgctxt "live"
+msgid "Příprava hry"
+msgstr ""
+
+msgctxt "live"
+msgid "Konzole je volná"
+msgstr ""
+
+msgctxt "live"
+msgid "Zbývá"
+msgstr ""
+
+msgctxt "live"
+msgid "Start za"
+msgstr ""
+
+msgctxt "live"
+msgid "Pořadí"
+msgstr ""
+
+msgctxt "live"
+msgid "Pořadí zatím není k dispozici"
+msgstr ""
+
+msgctxt "live"
+msgid "Poslední zásahy"
+msgstr ""
+
+msgctxt "live"
+msgid "Zatím žádné zásahy"
+msgstr ""
+
+msgctxt "live"
+msgid "Přenos se připojil během hry, údaje mohou být neúplné"
+msgstr ""
+
+msgctxt "live"
+msgid "Živý přenos hry"
+msgstr ""
+
+msgctxt "live"
+msgid "Agent"
+msgstr ""
+
+msgctxt "live"
+msgid "Připojen"
+msgstr ""
+
+msgctxt "live"
+msgid "Odpojen"
+msgstr ""
+
+msgctxt "live"
+msgid "Bez agenta"
+msgstr ""
+
+msgctxt "live"
+msgid "Zásahy v přenosu"
+msgstr ""
+
+msgctxt "live"
+msgid "Ztracené události"
+msgstr ""
+
+msgctxt "live"
+msgid "Zahozené události"
+msgstr ""
+
+msgctxt "live"
+msgid "Sloučené snímky"
+msgstr ""
+
+msgctxt "live"
+msgid "Živá data nejsou dostupná"
+msgstr ""
+
+msgctxt "live"
+msgid "Události, které agent očísloval, ale nedorazily"
+msgstr ""
+
+msgctxt "live"
+msgid "Události, které agent zahodil neodeslané (zásahy ztracené jen tímto způsobem)"
+msgstr ""
+
+msgctxt "live"
+msgid "Snímky nahrazené novějším před odesláním (neškodné)"
+msgstr ""
+
+msgctxt "screens"
+msgid "Živá hra"
+msgstr ""
+
+msgctxt "screens.description"
+msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
+msgstr ""
