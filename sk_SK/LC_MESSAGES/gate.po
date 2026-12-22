@@ -367,3 +367,119 @@ msgstr "Skryté výsledky"
 
 msgid "Výsledky jsou tajemnství"
 msgstr "Výsledky sú záhadou"
+
+msgctxt "live"
+msgid "Vstup do arény"
+msgstr "Vstup do arény"
+
+msgctxt "live"
+msgid "Hra běží"
+msgstr "Hra beží"
+
+msgctxt "live"
+msgid "Hra skončila"
+msgstr "Hra skončila"
+
+msgctxt "live"
+msgid "Čekání na výsledky"
+msgstr "Čakanie na výsledky"
+
+msgctxt "live"
+msgid "Žádná hra neběží"
+msgstr "Žiadna hra nebeží"
+
+msgctxt "live"
+msgid "Příprava hry"
+msgstr "Príprava hry"
+
+msgctxt "live"
+msgid "Konzole je volná"
+msgstr "Konzola je voľná"
+
+msgctxt "live"
+msgid "Zbývá"
+msgstr "Zostáva"
+
+msgctxt "live"
+msgid "Start za"
+msgstr "Štart za"
+
+msgctxt "live"
+msgid "Pořadí"
+msgstr "Poradie"
+
+msgctxt "live"
+msgid "Pořadí zatím není k dispozici"
+msgstr "Poradie zatiaľ nie je k dispozícii"
+
+msgctxt "live"
+msgid "Poslední zásahy"
+msgstr "Posledné zásahy"
+
+msgctxt "live"
+msgid "Zatím žádné zásahy"
+msgstr "Zatiaľ žiadne zásahy"
+
+msgctxt "live"
+msgid "Přenos se připojil během hry, údaje mohou být neúplné"
+msgstr "Prenos sa pripojil počas hry, údaje môžu byť neúplné"
+
+msgctxt "live"
+msgid "Živý přenos hry"
+msgstr "Živý prenos hry"
+
+msgctxt "live"
+msgid "Agent"
+msgstr "Agent"
+
+msgctxt "live"
+msgid "Připojen"
+msgstr "Pripojený"
+
+msgctxt "live"
+msgid "Odpojen"
+msgstr "Odpojený"
+
+msgctxt "live"
+msgid "Bez agenta"
+msgstr "Bez agenta"
+
+msgctxt "live"
+msgid "Zásahy v přenosu"
+msgstr "Zásahy v prenose"
+
+msgctxt "live"
+msgid "Ztracené události"
+msgstr "Stratené udalosti"
+
+msgctxt "live"
+msgid "Zahozené události"
+msgstr "Zahodené udalosti"
+
+msgctxt "live"
+msgid "Sloučené snímky"
+msgstr "Zlúčené snímky"
+
+msgctxt "live"
+msgid "Živá data nejsou dostupná"
+msgstr "Živé údaje nie sú dostupné"
+
+msgctxt "live"
+msgid "Události, které agent očísloval, ale nedorazily"
+msgstr "Udalosti, ktoré agent očísloval, ale nedorazili"
+
+msgctxt "live"
+msgid "Události, které agent zahodil neodeslané (zásahy ztracené jen tímto způsobem)"
+msgstr "Udalosti, ktoré agent zahodil neodoslané (zásahy sa strácajú len takto)"
+
+msgctxt "live"
+msgid "Snímky nahrazené novějším před odesláním (neškodné)"
+msgstr "Snímky nahradené novším pred odoslaním (neškodné)"
+
+msgctxt "screens"
+msgid "Živá hra"
+msgstr "Živá hra"
+
+msgctxt "screens.description"
+msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
+msgstr "Obrazovka s priebehom práve hranej hry: zostávajúci čas, poradie hráčov a posledné zásahy. Potrebuje agenta na hernom PC. Zobrazuje sa len, kým hra beží."

@@ -367,3 +367,119 @@ msgstr "Resultados ocultos"
 
 msgid "Výsledky jsou tajemnství"
 msgstr "Los resultados son un misterio"
+
+msgctxt "live"
+msgid "Vstup do arény"
+msgstr "Entrada a la arena"
+
+msgctxt "live"
+msgid "Hra běží"
+msgstr "Partida en curso"
+
+msgctxt "live"
+msgid "Hra skončila"
+msgstr "Partida terminada"
+
+msgctxt "live"
+msgid "Čekání na výsledky"
+msgstr "Esperando los resultados"
+
+msgctxt "live"
+msgid "Žádná hra neběží"
+msgstr "No hay ninguna partida en curso"
+
+msgctxt "live"
+msgid "Příprava hry"
+msgstr "Preparación de la partida"
+
+msgctxt "live"
+msgid "Konzole je volná"
+msgstr "La consola está libre"
+
+msgctxt "live"
+msgid "Zbývá"
+msgstr "Restante"
+
+msgctxt "live"
+msgid "Start za"
+msgstr "Comienza en"
+
+msgctxt "live"
+msgid "Pořadí"
+msgstr "Clasificación"
+
+msgctxt "live"
+msgid "Pořadí zatím není k dispozici"
+msgstr "La clasificación aún no está disponible"
+
+msgctxt "live"
+msgid "Poslední zásahy"
+msgstr "Últimos impactos"
+
+msgctxt "live"
+msgid "Zatím žádné zásahy"
+msgstr "Aún no hay impactos"
+
+msgctxt "live"
+msgid "Přenos se připojil během hry, údaje mohou být neúplné"
+msgstr "La transmisión se conectó durante la partida, los datos pueden estar incompletos"
+
+msgctxt "live"
+msgid "Živý přenos hry"
+msgstr "Transmisión en vivo de la partida"
+
+msgctxt "live"
+msgid "Agent"
+msgstr "Agente"
+
+msgctxt "live"
+msgid "Připojen"
+msgstr "Conectado"
+
+msgctxt "live"
+msgid "Odpojen"
+msgstr "Desconectado"
+
+msgctxt "live"
+msgid "Bez agenta"
+msgstr "Sin agente"
+
+msgctxt "live"
+msgid "Zásahy v přenosu"
+msgstr "Impactos en la transmisión"
+
+msgctxt "live"
+msgid "Ztracené události"
+msgstr "Eventos perdidos"
+
+msgctxt "live"
+msgid "Zahozené události"
+msgstr "Eventos descartados"
+
+msgctxt "live"
+msgid "Sloučené snímky"
+msgstr "Instantáneas fusionadas"
+
+msgctxt "live"
+msgid "Živá data nejsou dostupná"
+msgstr "Los datos en vivo no están disponibles"
+
+msgctxt "live"
+msgid "Události, které agent očísloval, ale nedorazily"
+msgstr "Eventos que el agente numeró pero que nunca llegaron"
+
+msgctxt "live"
+msgid "Události, které agent zahodil neodeslané (zásahy ztracené jen tímto způsobem)"
+msgstr "Eventos que el agente descartó sin enviar (la única forma de perder impactos)"
+
+msgctxt "live"
+msgid "Snímky nahrazené novějším před odesláním (neškodné)"
+msgstr "Instantáneas sustituidas por una más reciente antes de enviarse (inofensivo)"
+
+msgctxt "screens"
+msgid "Živá hra"
+msgstr "Partida en vivo"
+
+msgctxt "screens.description"
+msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
+msgstr "Una pantalla con el desarrollo de la partida en curso: tiempo restante, clasificación de los jugadores y últimos impactos. Necesita el agente en el PC de juego. Se muestra solo mientras la partida está en curso."
