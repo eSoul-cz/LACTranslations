@@ -3769,3 +3769,58 @@ msgstr ""
 msgctxt "blog"
 msgid "Emotikony"
 msgstr ""
+
+msgid "Zařízení"
+msgstr "Zariadenia"
+
+msgid "Zapamatovaná zařízení"
+msgstr "Zapamätané zariadenia"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
+msgstr "Na týchto zariadeniach zostávate prihlásení, aj keď zatvoríte prehliadač. Zariadenie, ktoré nepoznáte, odhláste."
+
+msgid "Žádné zařízení si vás nepamatuje."
+msgstr "Žiadne zariadenie si vás nepamätá."
+
+msgid "Neznámé zařízení"
+msgstr "Neznáme zariadenie"
+
+msgid "Toto zařízení"
+msgstr "Toto zariadenie"
+
+msgid "Přihlášeno"
+msgstr "Prihlásené"
+
+msgid "Naposledy použito"
+msgstr "Naposledy použité"
+
+msgid "Platí do"
+msgstr "Platí do"
+
+msgid "Odhlásit zařízení"
+msgstr "Odhlásiť zariadenie"
+
+msgid "Odhlásit se všude"
+msgstr "Odhlásiť sa všade"
+
+msgid "Odhlásí vás i na tomto zařízení."
+msgstr "Odhlási vás aj na tomto zariadení."
+
+msgid "Zařízení bylo odhlášeno."
+msgstr "Zariadenie bolo odhlásené."
+
+msgid "Zařízení se nepodařilo odhlásit."
+msgstr "Zariadenie sa nepodarilo odhlásiť."
+
+msgid "Byli jste odhlášeni na všech zařízeních."
+msgstr "Boli ste odhlásení na všetkých zariadeniach."
+
+msgid "Zabezpečení účtu"
+msgstr "Zabezpečenie účtu"
+
+msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
+msgstr "Z bezpečnostných dôvodov sme vás odhlásili na všetkých zariadeniach. Prihláste sa, prosím, znova."
+
+msgctxt "errors"
+msgid "Interní chyba serveru"
+msgstr "Interná chyba servera"

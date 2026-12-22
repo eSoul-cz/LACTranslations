@@ -3699,3 +3699,58 @@ msgstr ""
 msgctxt "blog"
 msgid "Emotikony"
 msgstr ""
+
+msgid "Zařízení"
+msgstr "Geräte"
+
+msgid "Zapamatovaná zařízení"
+msgstr "Gemerkte Geräte"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
+msgstr "Sie bleiben auf diesen Geräten angemeldet, auch wenn Sie den Browser schließen. Melden Sie Geräte ab, die Sie nicht erkennen."
+
+msgid "Žádné zařízení si vás nepamatuje."
+msgstr "Kein Gerät hat Sie gespeichert."
+
+msgid "Neznámé zařízení"
+msgstr "Unbekanntes Gerät"
+
+msgid "Toto zařízení"
+msgstr "Dieses Gerät"
+
+msgid "Přihlášeno"
+msgstr "Angemeldet"
+
+msgid "Naposledy použito"
+msgstr "Zuletzt verwendet"
+
+msgid "Platí do"
+msgstr "Gültig bis"
+
+msgid "Odhlásit zařízení"
+msgstr "Gerät abmelden"
+
+msgid "Odhlásit se všude"
+msgstr "Überall abmelden"
+
+msgid "Odhlásí vás i na tomto zařízení."
+msgstr "Dadurch werden Sie auch auf diesem Gerät abgemeldet."
+
+msgid "Zařízení bylo odhlášeno."
+msgstr "Das Gerät wurde abgemeldet."
+
+msgid "Zařízení se nepodařilo odhlásit."
+msgstr "Das Gerät konnte nicht abgemeldet werden."
+
+msgid "Byli jste odhlášeni na všech zařízeních."
+msgstr "Sie wurden auf allen Geräten abgemeldet."
+
+msgid "Zabezpečení účtu"
+msgstr "Kontosicherheit"
+
+msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
+msgstr "Aus Sicherheitsgründen haben wir Sie auf allen Geräten abgemeldet. Bitte melden Sie sich erneut an."
+
+msgctxt "errors"
+msgid "Interní chyba serveru"
+msgstr "Interner Serverfehler"
