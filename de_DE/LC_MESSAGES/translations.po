@@ -3706,9 +3706,6 @@ msgstr "Geräte"
 msgid "Zapamatovaná zařízení"
 msgstr "Gemerkte Geräte"
 
-msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
-msgstr "Sie bleiben auf diesen Geräten angemeldet, auch wenn Sie den Browser schließen. Melden Sie Geräte ab, die Sie nicht erkennen."
-
 msgid "Žádné zařízení si vás nepamatuje."
 msgstr "Kein Gerät hat Sie gespeichert."
 
@@ -3727,30 +3724,33 @@ msgstr "Zuletzt verwendet"
 msgid "Platí do"
 msgstr "Gültig bis"
 
-msgid "Odhlásit zařízení"
-msgstr "Gerät abmelden"
-
-msgid "Odhlásit se všude"
-msgstr "Überall abmelden"
-
-msgid "Odhlásí vás i na tomto zařízení."
-msgstr "Dadurch werden Sie auch auf diesem Gerät abgemeldet."
-
-msgid "Zařízení bylo odhlášeno."
-msgstr "Das Gerät wurde abgemeldet."
-
-msgid "Zařízení se nepodařilo odhlásit."
-msgstr "Das Gerät konnte nicht abgemeldet werden."
-
-msgid "Byli jste odhlášeni na všech zařízeních."
-msgstr "Sie wurden auf allen Geräten abgemeldet."
-
 msgid "Zabezpečení účtu"
 msgstr "Kontosicherheit"
-
-msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
-msgstr "Aus Sicherheitsgründen haben wir Sie auf allen Geräten abgemeldet. Bitte melden Sie sich erneut an."
 
 msgctxt "errors"
 msgid "Interní chyba serveru"
 msgstr "Interner Serverfehler"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zrušením zapamatování se zařízení přestane přihlašovat samo; relace, která na něm už běží, trvá do odhlášení nebo vypršení. Zařízení, které nepoznáváte, zrušte a použijte „Odhlásit na všech ostatních zařízeních“."
+msgstr "Auf diesen Geräten bleiben Sie auch nach dem Schließen des Browsers angemeldet. Wenn Sie ein Gerät entfernen, meldet es sich nicht mehr von selbst an; eine bereits laufende Sitzung darauf dauert bis zur Abmeldung oder zum Ablauf. Entfernen Sie Geräte, die Sie nicht erkennen, und nutzen Sie „Auf allen anderen Geräten abmelden“."
+
+msgid "Zrušit zapamatování"
+msgstr "Merken beenden"
+
+msgid "Odhlásit na všech ostatních zařízeních"
+msgstr "Auf allen anderen Geräten abmelden"
+
+msgid "Ukončí všechny ostatní relace a zapamatovaná zařízení. Toto zařízení zůstane přihlášené."
+msgstr "Beendet alle anderen Sitzungen und gemerkten Geräte. Dieses Gerät bleibt angemeldet."
+
+msgid "Zapamatování zařízení bylo zrušeno. Již otevřená relace na něm může běžet do odhlášení nebo vypršení."
+msgstr "Das Gerät wird nicht mehr gemerkt. Eine bereits geöffnete Sitzung darauf kann bis zur Abmeldung oder zum Ablauf weiterlaufen."
+
+msgid "Zapamatování zařízení se nepodařilo zrušit."
+msgstr "Das Gerät konnte nicht entfernt werden."
+
+msgid "Byli jste odhlášeni na všech ostatních zařízeních."
+msgstr "Sie wurden auf allen anderen Geräten abgemeldet."
+
+msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
+msgstr "Aus Sicherheitsgründen haben wir alle Ihre Anmeldungen beendet. Bitte melden Sie sich erneut an."

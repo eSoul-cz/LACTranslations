@@ -3706,9 +3706,6 @@ msgstr "Devices"
 msgid "Zapamatovaná zařízení"
 msgstr "Remembered devices"
 
-msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
-msgstr "You stay logged in on these devices even after you close the browser. Log out any device you do not recognise."
-
 msgid "Žádné zařízení si vás nepamatuje."
 msgstr "No device remembers you."
 
@@ -3727,30 +3724,33 @@ msgstr "Last used"
 msgid "Platí do"
 msgstr "Valid until"
 
-msgid "Odhlásit zařízení"
-msgstr "Log out device"
-
-msgid "Odhlásit se všude"
-msgstr "Log out everywhere"
-
-msgid "Odhlásí vás i na tomto zařízení."
-msgstr "This will log you out on this device too."
-
-msgid "Zařízení bylo odhlášeno."
-msgstr "The device has been logged out."
-
-msgid "Zařízení se nepodařilo odhlásit."
-msgstr "The device could not be logged out."
-
-msgid "Byli jste odhlášeni na všech zařízeních."
-msgstr "You have been logged out on all devices."
-
 msgid "Zabezpečení účtu"
 msgstr "Account security"
-
-msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
-msgstr "For security reasons we have logged you out on all devices. Please log in again."
 
 msgctxt "errors"
 msgid "Interní chyba serveru"
 msgstr "Internal server error"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zrušením zapamatování se zařízení přestane přihlašovat samo; relace, která na něm už běží, trvá do odhlášení nebo vypršení. Zařízení, které nepoznáváte, zrušte a použijte „Odhlásit na všech ostatních zařízeních“."
+msgstr "You stay logged in on these devices even after you close the browser. Cancelling a device stops it from logging in by itself; a session that is already running on it lasts until it logs out or expires. Cancel any device you do not recognise and use “Log out on all other devices”."
+
+msgid "Zrušit zapamatování"
+msgstr "Cancel remembering"
+
+msgid "Odhlásit na všech ostatních zařízeních"
+msgstr "Log out on all other devices"
+
+msgid "Ukončí všechny ostatní relace a zapamatovaná zařízení. Toto zařízení zůstane přihlášené."
+msgstr "Ends all other sessions and remembered devices. This device stays logged in."
+
+msgid "Zapamatování zařízení bylo zrušeno. Již otevřená relace na něm může běžet do odhlášení nebo vypršení."
+msgstr "The device is no longer remembered. A session that is already open on it may keep running until it logs out or expires."
+
+msgid "Zapamatování zařízení se nepodařilo zrušit."
+msgstr "The device could not be forgotten."
+
+msgid "Byli jste odhlášeni na všech ostatních zařízeních."
+msgstr "You have been logged out on all other devices."
+
+msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
+msgstr "For security reasons we have ended all your logins. Please log in again."

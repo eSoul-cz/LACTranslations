@@ -3776,9 +3776,6 @@ msgstr "Zariadenia"
 msgid "Zapamatovaná zařízení"
 msgstr "Zapamätané zariadenia"
 
-msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zařízení, které nepoznáváte, odhlaste."
-msgstr "Na týchto zariadeniach zostávate prihlásení, aj keď zatvoríte prehliadač. Zariadenie, ktoré nepoznáte, odhláste."
-
 msgid "Žádné zařízení si vás nepamatuje."
 msgstr "Žiadne zariadenie si vás nepamätá."
 
@@ -3797,30 +3794,33 @@ msgstr "Naposledy použité"
 msgid "Platí do"
 msgstr "Platí do"
 
-msgid "Odhlásit zařízení"
-msgstr "Odhlásiť zariadenie"
-
-msgid "Odhlásit se všude"
-msgstr "Odhlásiť sa všade"
-
-msgid "Odhlásí vás i na tomto zařízení."
-msgstr "Odhlási vás aj na tomto zariadení."
-
-msgid "Zařízení bylo odhlášeno."
-msgstr "Zariadenie bolo odhlásené."
-
-msgid "Zařízení se nepodařilo odhlásit."
-msgstr "Zariadenie sa nepodarilo odhlásiť."
-
-msgid "Byli jste odhlášeni na všech zařízeních."
-msgstr "Boli ste odhlásení na všetkých zariadeniach."
-
 msgid "Zabezpečení účtu"
 msgstr "Zabezpečenie účtu"
-
-msgid "Z bezpečnostních důvodů jsme vás odhlásili na všech zařízeních. Přihlaste se prosím znovu."
-msgstr "Z bezpečnostných dôvodov sme vás odhlásili na všetkých zariadeniach. Prihláste sa, prosím, znova."
 
 msgctxt "errors"
 msgid "Interní chyba serveru"
 msgstr "Interná chyba servera"
+
+msgid "Na těchto zařízeních zůstáváte přihlášení, i když zavřete prohlížeč. Zrušením zapamatování se zařízení přestane přihlašovat samo; relace, která na něm už běží, trvá do odhlášení nebo vypršení. Zařízení, které nepoznáváte, zrušte a použijte „Odhlásit na všech ostatních zařízeních“."
+msgstr "Na týchto zariadeniach zostávate prihlásení, aj keď zatvoríte prehliadač. Zrušením zapamätania sa zariadenie prestane prihlasovať samo; relácia, ktorá na ňom už beží, trvá do odhlásenia alebo vypršania. Zariadenie, ktoré nepoznáte, zrušte a použite „Odhlásiť na všetkých ostatných zariadeniach“."
+
+msgid "Zrušit zapamatování"
+msgstr "Zrušiť zapamätanie"
+
+msgid "Odhlásit na všech ostatních zařízeních"
+msgstr "Odhlásiť na všetkých ostatných zariadeniach"
+
+msgid "Ukončí všechny ostatní relace a zapamatovaná zařízení. Toto zařízení zůstane přihlášené."
+msgstr "Ukončí všetky ostatné relácie a zapamätané zariadenia. Toto zariadenie zostane prihlásené."
+
+msgid "Zapamatování zařízení bylo zrušeno. Již otevřená relace na něm může běžet do odhlášení nebo vypršení."
+msgstr "Zapamätanie zariadenia bolo zrušené. Už otvorená relácia na ňom môže bežať do odhlásenia alebo vypršania."
+
+msgid "Zapamatování zařízení se nepodařilo zrušit."
+msgstr "Zapamätanie zariadenia sa nepodarilo zrušiť."
+
+msgid "Byli jste odhlášeni na všech ostatních zařízeních."
+msgstr "Boli ste odhlásení na všetkých ostatných zariadeniach."
+
+msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
+msgstr "Z bezpečnostných dôvodov sme ukončili všetky vaše prihlásenia. Prihláste sa, prosím, znova."
