@@ -483,3 +483,71 @@ msgstr "Živá hra"
 msgctxt "screens.description"
 msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
 msgstr "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
+
+msgctxt "live"
+msgid "Mina"
+msgstr "Mina"
+
+msgctxt "live"
+msgid "základna zasažena"
+msgstr "základna zasažena"
+
+msgctxt "live"
+msgid "životů"
+msgstr "životů"
+
+msgctxt "live"
+msgid "ubrány životy"
+msgstr "ubrány životy"
+
+msgctxt "live"
+msgid "štít"
+msgstr "štít"
+
+msgctxt "live"
+msgid "neviditelnost"
+msgstr "neviditelnost"
+
+msgctxt "live"
+msgid "špion"
+msgstr "špion"
+
+msgctxt "live"
+msgid "blaster"
+msgstr "blaster"
+
+msgctxt "live"
+msgid "bonus"
+msgstr "bonus"
+
+msgctxt "live"
+msgid "Konec hry je překvapení"
+msgstr "Konec hry je překvapení"
+
+msgctxt "live"
+msgid "Výsledky budou následovat"
+msgstr "Výsledky budou následovat"
+
+msgctxt "live"
+msgid "Čekáme na výsledky"
+msgstr "Čekáme na výsledky"
+
+msgctxt "live"
+msgid "jde do vedení"
+msgstr "jde do vedení"
+
+msgctxt "live"
+msgid "dotahuje"
+msgstr "dotahuje"
+
+msgctxt "live"
+msgid "série"
+msgstr "série"
+
+msgctxt "live"
+msgid "ukončuje sérii"
+msgstr "ukončuje sérii"
+
+msgctxt "live"
+msgid "Poslední minuta!"
+msgstr "Poslední minuta!"

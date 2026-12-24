@@ -483,3 +483,71 @@ msgstr "Partie en direct"
 msgctxt "screens.description"
 msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
 msgstr "Un écran avec le déroulement de la partie en cours : temps restant, classement des joueurs et dernières touches. Nécessite l'agent sur le PC de jeu. Affiché uniquement pendant la partie."
+
+msgctxt "live"
+msgid "Mina"
+msgstr "Mine"
+
+msgctxt "live"
+msgid "základna zasažena"
+msgstr "base touchée"
+
+msgctxt "live"
+msgid "životů"
+msgstr "vies"
+
+msgctxt "live"
+msgid "ubrány životy"
+msgstr "vies perdues"
+
+msgctxt "live"
+msgid "štít"
+msgstr "bouclier"
+
+msgctxt "live"
+msgid "neviditelnost"
+msgstr "invisibilité"
+
+msgctxt "live"
+msgid "špion"
+msgstr "espion"
+
+msgctxt "live"
+msgid "blaster"
+msgstr "blaster"
+
+msgctxt "live"
+msgid "bonus"
+msgstr "bonus"
+
+msgctxt "live"
+msgid "Konec hry je překvapení"
+msgstr "La fin de la partie est une surprise"
+
+msgctxt "live"
+msgid "Výsledky budou následovat"
+msgstr "Les résultats suivront"
+
+msgctxt "live"
+msgid "Čekáme na výsledky"
+msgstr "En attente des résultats"
+
+msgctxt "live"
+msgid "jde do vedení"
+msgstr "prend la tête"
+
+msgctxt "live"
+msgid "dotahuje"
+msgstr "se rapproche"
+
+msgctxt "live"
+msgid "série"
+msgstr "série"
+
+msgctxt "live"
+msgid "ukončuje sérii"
+msgstr "met fin à la série de"
+
+msgctxt "live"
+msgid "Poslední minuta!"
+msgstr "Dernière minute !"
