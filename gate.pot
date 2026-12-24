@@ -483,3 +483,71 @@ msgstr ""
 msgctxt "screens.description"
 msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
 msgstr ""
+
+msgctxt "live"
+msgid "Mina"
+msgstr ""
+
+msgctxt "live"
+msgid "základna zasažena"
+msgstr ""
+
+msgctxt "live"
+msgid "životů"
+msgstr ""
+
+msgctxt "live"
+msgid "ubrány životy"
+msgstr ""
+
+msgctxt "live"
+msgid "štít"
+msgstr ""
+
+msgctxt "live"
+msgid "neviditelnost"
+msgstr ""
+
+msgctxt "live"
+msgid "špion"
+msgstr ""
+
+msgctxt "live"
+msgid "blaster"
+msgstr ""
+
+msgctxt "live"
+msgid "bonus"
+msgstr ""
+
+msgctxt "live"
+msgid "Konec hry je překvapení"
+msgstr ""
+
+msgctxt "live"
+msgid "Výsledky budou následovat"
+msgstr ""
+
+msgctxt "live"
+msgid "Čekáme na výsledky"
+msgstr ""
+
+msgctxt "live"
+msgid "jde do vedení"
+msgstr ""
+
+msgctxt "live"
+msgid "dotahuje"
+msgstr ""
+
+msgctxt "live"
+msgid "série"
+msgstr ""
+
+msgctxt "live"
+msgid "ukončuje sérii"
+msgstr ""
+
+msgctxt "live"
+msgid "Poslední minuta!"
+msgstr ""

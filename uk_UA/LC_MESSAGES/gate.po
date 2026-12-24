@@ -483,3 +483,71 @@ msgstr "Гра наживо"
 msgctxt "screens.description"
 msgid "Obrazovka s průběhem právě hrané hry: zbývající čas, pořadí hráčů a poslední zásahy. Potřebuje agenta na herním PC. Zobrazuje se jen, dokud hra běží."
 msgstr "Екран із перебігом гри, що триває: залишок часу, рейтинг гравців і останні влучання. Потребує агента на ігровому ПК. Показується лише доти, доки триває гра."
+
+msgctxt "live"
+msgid "Mina"
+msgstr "Міна"
+
+msgctxt "live"
+msgid "základna zasažena"
+msgstr "базу уражено"
+
+msgctxt "live"
+msgid "životů"
+msgstr "життів"
+
+msgctxt "live"
+msgid "ubrány životy"
+msgstr "життя втрачено"
+
+msgctxt "live"
+msgid "štít"
+msgstr "щит"
+
+msgctxt "live"
+msgid "neviditelnost"
+msgstr "невидимість"
+
+msgctxt "live"
+msgid "špion"
+msgstr "шпигун"
+
+msgctxt "live"
+msgid "blaster"
+msgstr "бластер"
+
+msgctxt "live"
+msgid "bonus"
+msgstr "бонус"
+
+msgctxt "live"
+msgid "Konec hry je překvapení"
+msgstr "Кінець гри — сюрприз"
+
+msgctxt "live"
+msgid "Výsledky budou následovat"
+msgstr "Результати будуть згодом"
+
+msgctxt "live"
+msgid "Čekáme na výsledky"
+msgstr "Чекаємо на результати"
+
+msgctxt "live"
+msgid "jde do vedení"
+msgstr "виходить у лідери"
+
+msgctxt "live"
+msgid "dotahuje"
+msgstr "наздоганяє"
+
+msgctxt "live"
+msgid "série"
+msgstr "серія"
+
+msgctxt "live"
+msgid "ukončuje sérii"
+msgstr "перериває серію гравця"
+
+msgctxt "live"
+msgid "Poslední minuta!"
+msgstr "Остання хвилина!"
