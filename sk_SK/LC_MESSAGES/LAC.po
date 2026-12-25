@@ -1827,3 +1827,254 @@ msgstr "Remíza"
 msgid "%d. tým ze skupiny: %s"
 msgstr "%d. tím zo skupiny: %s"
 
+msgctxt "packs"
+msgid "Ručně označená jako nefunkční."
+msgstr "Ručne označená ako nefunkčná."
+
+msgctxt "packs"
+msgid "%s neposlala výsledky."
+msgstr "%s neposlala výsledky."
+
+msgctxt "packs"
+msgid "Výsledky z této hry jsou ztracené."
+msgstr "Výsledky z tejto hry sú stratené."
+
+msgctxt "packs"
+msgid "Zkontrolujte kabel a kontakty baterie."
+msgstr "Skontrolujte kábel a kontakty batérie."
+
+msgctxt "packs"
+msgid "Před další hrou ji nabijte."
+msgstr "Pred ďalšou hrou ju nabite."
+
+msgctxt "packs"
+msgid "%s se během hry vypnula (1×)."
+msgstr "%s sa počas hry vypla (1×)."
+
+msgctxt "packs"
+msgid "%s se během hry opakovaně vypínala (%d×)."
+msgstr "%s sa počas hry opakovane vypínala (%d×)."
+
+msgctxt "packs"
+msgid "Zkontrolujte kontakty baterie, kabel a napájecí sadu."
+msgstr "Skontrolujte kontakty batérie, kábel a napájaciu sadu."
+
+msgctxt "packs"
+msgid "Zbraň %d"
+msgstr "Zbraň %d"
+
+msgctxt "packs"
+msgid "Vesta %d"
+msgstr "Vesta %d"
+
+msgctxt "packs"
+msgid "V pořádku"
+msgstr "V poriadku"
+
+msgctxt "packs"
+msgid "Mimo provoz"
+msgstr "Mimo prevádzky"
+
+msgctxt "packs"
+msgid "Zkontrolovat"
+msgstr "Skontrolovať"
+
+msgctxt "packs"
+msgid "Řešit hned"
+msgstr "Riešiť hneď"
+
+msgctxt "packs"
+msgid "Během hry se vypnula (1×)."
+msgstr "Počas hry sa vypla (1×)."
+
+msgctxt "packs"
+msgid "Během hry se opakovaně vypínala (%d×)."
+msgstr "Počas hry sa opakovane vypínala (%d×)."
+
+msgctxt "packs"
+msgid "Neposlala výsledky hry (%s)."
+msgstr "Neposlala výsledky hry (%s)."
+
+msgctxt "packs"
+msgid "Neposlala výsledky (baterie naposledy %d z 9)."
+msgstr "Neposlala výsledky (batéria naposledy %d z 9)."
+
+msgctxt "packs"
+msgid "po hře %s"
+msgstr "po hre %s"
+
+msgctxt "packs"
+msgid "Baterie %d z 9 (%s)."
+msgstr "Batéria %d z 9 (%s)."
+
+msgctxt "packs"
+msgid "Před hrou ji nabijte, nebo vezměte jinou."
+msgstr "Pred hrou ju nabite, alebo vezmite inú."
+
+msgctxt "packs"
+msgid "Nabijte ji před hrou."
+msgstr "Pred hrou ju nabite."
+
+msgctxt "packs"
+msgid "Neposlala výsledky %d× za 30 dní, přitom má baterii %d z 9."
+msgstr "Neposlala výsledky %d× za 30 dní, hoci má batériu %d z 9."
+
+msgctxt "packs"
+msgid "Od poslední hry se neozvala (naposledy %s)."
+msgstr "Od poslednej hry sa neozvala (naposledy %s)."
+
+msgctxt "packs"
+msgid "Zkontrolujte, jestli je nabitá a zapnutá."
+msgstr "Skontrolujte, či je nabitá a zapnutá."
+
+msgctxt "packs.time"
+msgid "ve %s"
+msgstr "o %s"
+
+msgctxt "packs.time"
+msgid "v %s"
+msgstr "o %s"
+
+msgctxt "packs"
+msgid "Nabitá"
+msgstr "Nabitá"
+
+msgctxt "packs"
+msgid "Stav všech vest"
+msgstr "Stav všetkých viest"
+
+msgctxt "packs"
+msgid "Skrýt"
+msgstr "Skryť"
+
+msgctxt "packs"
+msgid "Stav vest"
+msgstr "Stav viest"
+
+msgctxt "packs"
+msgid "Stav vest se ukáže u systému s agentem."
+msgstr "Stav viest sa zobrazí pri systéme s agentom."
+
+msgctxt "packs"
+msgid "Kontakt a servisní data vest: otevřete v konzoli System > System Use."
+msgstr "Kontakt a servisné údaje viest: otvorte na konzole System > System Use."
+
+msgctxt "packs"
+msgid "Zatím nenačteno."
+msgstr "Zatiaľ nenačítané."
+
+msgctxt "packs"
+msgid "Naposledy načteno:"
+msgstr "Naposledy načítané:"
+
+msgctxt "packs"
+msgid "Vesta"
+msgstr "Vesta"
+
+msgctxt "packs"
+msgid "Stav"
+msgstr "Stav"
+
+msgctxt "packs"
+msgid "Baterie"
+msgstr "Batéria"
+
+msgctxt "packs"
+msgid "Neposlané výsledky (30 dní)"
+msgstr "Neposlané výsledky (30 dní)"
+
+msgctxt "packs"
+msgid "Hry s výpadky (30 dní)"
+msgstr "Hry s výpadkami (30 dní)"
+
+msgctxt "packs"
+msgid "Poslední kontakt"
+msgstr "Posledný kontakt"
+
+msgctxt "packs"
+msgid "Servis a poznámka"
+msgstr "Servis a poznámka"
+
+msgctxt "packs"
+msgid "Akce"
+msgstr "Akcie"
+
+msgctxt "packs"
+msgid "Průběh baterie"
+msgstr "Priebeh batérie"
+
+msgctxt "packs"
+msgid "Opraveno"
+msgstr "Opravené"
+
+msgctxt "packs"
+msgid "Kabel"
+msgstr "Kábel"
+
+msgctxt "packs"
+msgid "Napájecí sada"
+msgstr "Napájacia sada"
+
+msgctxt "packs"
+msgid "Ruční stav"
+msgstr "Ručný stav"
+
+msgctxt "packs"
+msgid "Kdy upozornit na baterii"
+msgstr "Kedy upozorniť na batériu"
+
+msgctxt "packs"
+msgid "Nabít před hrou při úrovni nejvýše"
+msgstr "Nabiť pred hrou pri úrovni najviac"
+
+msgctxt "packs"
+msgid "Vybitá při úrovni nejvýše"
+msgstr "Vybitá pri úrovni najviac"
+
+msgctxt "packs"
+msgid "Prázdné = jako na konzoli."
+msgstr "Prázdne = ako na konzole."
+
+msgctxt "packs"
+msgid "Uložit"
+msgstr "Uložiť"
+
+msgctxt "packs"
+msgid "co se opravilo?"
+msgstr "čo sa opravilo?"
+
+msgctxt "packs"
+msgid "Kdy"
+msgstr "Kedy"
+
+msgctxt "packs"
+msgid "Poznámka"
+msgstr "Poznámka"
+
+msgctxt "packs"
+msgid "Upozornění zmizí a čísla se počítají znovu od tohoto data."
+msgstr "Upozornenie zmizne a čísla sa počítajú znova od tohto dátumu."
+
+msgctxt "packs"
+msgid "Zpět"
+msgstr "Späť"
+
+msgctxt "packs"
+msgid "Kabel / nabíjení"
+msgstr "Kábel / nabíjanie"
+
+msgctxt "packs"
+msgid "Anténa / rádio"
+msgstr "Anténa / rádio"
+
+msgctxt "packs"
+msgid "Senzory"
+msgstr "Senzory"
+
+msgctxt "packs"
+msgid "Zbraň / optika"
+msgstr "Zbraň / optika"
+
+msgctxt "packs"
+msgid "Jiné"
+msgstr "Iné"
