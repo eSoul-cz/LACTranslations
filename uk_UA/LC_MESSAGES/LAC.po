@@ -150,7 +150,7 @@ msgstr ""
 
 msgctxt "settings.vests.status"
 msgid "V pořádku"
-msgstr "Нічого страшного."
+msgstr "У порядку"
 
 msgctxt "settings.vests.status"
 msgid "Nefunkční"
@@ -158,7 +158,7 @@ msgstr "Не працює"
 
 msgctxt "settings.vests.status"
 msgid "Hratelná"
-msgstr "Можна відтворити"
+msgstr "Можна грати"
 
 msgctxt "errors"
 msgid "Failed to save settings."

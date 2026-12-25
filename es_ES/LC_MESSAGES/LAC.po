@@ -150,7 +150,7 @@ msgstr ""
 
 msgctxt "settings.vests.status"
 msgid "V pořádku"
-msgstr "No pasa nada."
+msgstr "Correcto"
 
 msgctxt "settings.vests.status"
 msgid "Nefunkční"
