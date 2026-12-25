@@ -1817,3 +1817,254 @@ msgstr "Match nul"
 msgid "%d. tým ze skupiny: %s"
 msgstr "%d. l'équipe du groupe : %s"
 
+msgctxt "packs"
+msgid "Ručně označená jako nefunkční."
+msgstr "Signalé manuellement comme ne fonctionnant pas."
+
+msgctxt "packs"
+msgid "%s neposlala výsledky."
+msgstr "%s n'a pas envoyé ses résultats."
+
+msgctxt "packs"
+msgid "Výsledky z této hry jsou ztracené."
+msgstr "Les résultats de cette partie sont perdus."
+
+msgctxt "packs"
+msgid "Zkontrolujte kabel a kontakty baterie."
+msgstr "Vérifiez le câble et les contacts de la batterie."
+
+msgctxt "packs"
+msgid "Před další hrou ji nabijte."
+msgstr "Rechargez la batterie avant la prochaine partie."
+
+msgctxt "packs"
+msgid "%s se během hry vypnula (1×)."
+msgstr "%s : extinction pendant la partie (1×)."
+
+msgctxt "packs"
+msgid "%s se během hry opakovaně vypínala (%d×)."
+msgstr "%s : extinctions répétées pendant la partie (%d×)."
+
+msgctxt "packs"
+msgid "Zkontrolujte kontakty baterie, kabel a napájecí sadu."
+msgstr "Vérifiez les contacts de la batterie, le câble et le bloc d'alimentation."
+
+msgctxt "packs"
+msgid "Zbraň %d"
+msgstr "Arme %d"
+
+msgctxt "packs"
+msgid "Vesta %d"
+msgstr "Gilet %d"
+
+msgctxt "packs"
+msgid "V pořádku"
+msgstr "En ordre"
+
+msgctxt "packs"
+msgid "Mimo provoz"
+msgstr "Hors service"
+
+msgctxt "packs"
+msgid "Zkontrolovat"
+msgstr "À vérifier"
+
+msgctxt "packs"
+msgid "Řešit hned"
+msgstr "À régler maintenant"
+
+msgctxt "packs"
+msgid "Během hry se vypnula (1×)."
+msgstr "Extinction pendant la partie (1×)."
+
+msgctxt "packs"
+msgid "Během hry se opakovaně vypínala (%d×)."
+msgstr "Extinctions répétées pendant la partie (%d×)."
+
+msgctxt "packs"
+msgid "Neposlala výsledky hry (%s)."
+msgstr "Les résultats d'une partie n'ont pas été envoyés (%s)."
+
+msgctxt "packs"
+msgid "Neposlala výsledky (baterie naposledy %d z 9)."
+msgstr "Résultats non envoyés (dernier niveau de batterie : %d sur 9)."
+
+msgctxt "packs"
+msgid "po hře %s"
+msgstr "après la partie %s"
+
+msgctxt "packs"
+msgid "Baterie %d z 9 (%s)."
+msgstr "Batterie %d sur 9 (%s)."
+
+msgctxt "packs"
+msgid "Před hrou ji nabijte, nebo vezměte jinou."
+msgstr "Rechargez-le avant la partie ou prenez-en un autre."
+
+msgctxt "packs"
+msgid "Nabijte ji před hrou."
+msgstr "Rechargez la batterie avant la partie."
+
+msgctxt "packs"
+msgid "Neposlala výsledky %d× za 30 dní, přitom má baterii %d z 9."
+msgstr "Résultats non envoyés %d× en 30 jours, alors que la batterie est à %d sur 9."
+
+msgctxt "packs"
+msgid "Od poslední hry se neozvala (naposledy %s)."
+msgstr "Aucun signal depuis la dernière partie (dernier contact %s)."
+
+msgctxt "packs"
+msgid "Zkontrolujte, jestli je nabitá a zapnutá."
+msgstr "Vérifiez que la batterie est chargée et que l'équipement est allumé."
+
+msgctxt "packs.time"
+msgid "ve %s"
+msgstr "à %s"
+
+msgctxt "packs.time"
+msgid "v %s"
+msgstr "à %s"
+
+msgctxt "packs"
+msgid "Nabitá"
+msgstr "Rechargé"
+
+msgctxt "packs"
+msgid "Stav všech vest"
+msgstr "État de tous les gilets"
+
+msgctxt "packs"
+msgid "Skrýt"
+msgstr "Masquer"
+
+msgctxt "packs"
+msgid "Stav vest"
+msgstr "État des gilets"
+
+msgctxt "packs"
+msgid "Stav vest se ukáže u systému s agentem."
+msgstr "L'état des gilets s'affiche pour un système avec un agent."
+
+msgctxt "packs"
+msgid "Kontakt a servisní data vest: otevřete v konzoli System > System Use."
+msgstr "Données de contact et d'entretien des gilets : ouvrez System > System Use sur la console."
+
+msgctxt "packs"
+msgid "Zatím nenačteno."
+msgstr "Pas encore lues."
+
+msgctxt "packs"
+msgid "Naposledy načteno:"
+msgstr "Dernière lecture :"
+
+msgctxt "packs"
+msgid "Vesta"
+msgstr "Gilet"
+
+msgctxt "packs"
+msgid "Stav"
+msgstr "État"
+
+msgctxt "packs"
+msgid "Baterie"
+msgstr "Batterie"
+
+msgctxt "packs"
+msgid "Neposlané výsledky (30 dní)"
+msgstr "Résultats non envoyés (30 jours)"
+
+msgctxt "packs"
+msgid "Hry s výpadky (30 dní)"
+msgstr "Parties avec coupures (30 jours)"
+
+msgctxt "packs"
+msgid "Poslední kontakt"
+msgstr "Dernier contact"
+
+msgctxt "packs"
+msgid "Servis a poznámka"
+msgstr "Entretien et note"
+
+msgctxt "packs"
+msgid "Akce"
+msgstr "Actions"
+
+msgctxt "packs"
+msgid "Průběh baterie"
+msgstr "Historique de la batterie"
+
+msgctxt "packs"
+msgid "Opraveno"
+msgstr "Réparé"
+
+msgctxt "packs"
+msgid "Kabel"
+msgstr "Câble"
+
+msgctxt "packs"
+msgid "Napájecí sada"
+msgstr "Bloc d'alimentation"
+
+msgctxt "packs"
+msgid "Ruční stav"
+msgstr "État manuel"
+
+msgctxt "packs"
+msgid "Kdy upozornit na baterii"
+msgstr "Quand avertir pour la batterie"
+
+msgctxt "packs"
+msgid "Nabít před hrou při úrovni nejvýše"
+msgstr "Recharger avant la partie à ce niveau ou moins"
+
+msgctxt "packs"
+msgid "Vybitá při úrovni nejvýše"
+msgstr "Vide à ce niveau ou moins"
+
+msgctxt "packs"
+msgid "Prázdné = jako na konzoli."
+msgstr "Vide = comme sur la console."
+
+msgctxt "packs"
+msgid "Uložit"
+msgstr "Sauvegarder"
+
+msgctxt "packs"
+msgid "co se opravilo?"
+msgstr "qu'est-ce qui a été réparé ?"
+
+msgctxt "packs"
+msgid "Kdy"
+msgstr "Quand"
+
+msgctxt "packs"
+msgid "Poznámka"
+msgstr "Note"
+
+msgctxt "packs"
+msgid "Upozornění zmizí a čísla se počítají znovu od tohoto data."
+msgstr "L'avertissement disparaît et les chiffres sont recomptés à partir de cette date."
+
+msgctxt "packs"
+msgid "Zpět"
+msgstr "Retour"
+
+msgctxt "packs"
+msgid "Kabel / nabíjení"
+msgstr "Câble / recharge"
+
+msgctxt "packs"
+msgid "Anténa / rádio"
+msgstr "Antenne / radio"
+
+msgctxt "packs"
+msgid "Senzory"
+msgstr "Capteurs"
+
+msgctxt "packs"
+msgid "Zbraň / optika"
+msgstr "Arme / optique"
+
+msgctxt "packs"
+msgid "Jiné"
+msgstr "Autre"

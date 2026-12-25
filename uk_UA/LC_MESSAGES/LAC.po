@@ -1827,3 +1827,254 @@ msgstr "Нічия"
 msgid "%d. tým ze skupiny: %s"
 msgstr "%d. команда з групи: %s"
 
+msgctxt "packs"
+msgid "Ručně označená jako nefunkční."
+msgstr "Вручну позначено: не працює."
+
+msgctxt "packs"
+msgid "%s neposlala výsledky."
+msgstr "%s: результати не надіслано."
+
+msgctxt "packs"
+msgid "Výsledky z této hry jsou ztracené."
+msgstr "Результати цієї гри втрачено."
+
+msgctxt "packs"
+msgid "Zkontrolujte kabel a kontakty baterie."
+msgstr "Перевірте кабель і контакти акумулятора."
+
+msgctxt "packs"
+msgid "Před další hrou ji nabijte."
+msgstr "Зарядіть перед наступною грою."
+
+msgctxt "packs"
+msgid "%s se během hry vypnula (1×)."
+msgstr "%s: вимкнення під час гри (1×)."
+
+msgctxt "packs"
+msgid "%s se během hry opakovaně vypínala (%d×)."
+msgstr "%s: неодноразові вимкнення під час гри (%d×)."
+
+msgctxt "packs"
+msgid "Zkontrolujte kontakty baterie, kabel a napájecí sadu."
+msgstr "Перевірте контакти акумулятора, кабель і блок живлення."
+
+msgctxt "packs"
+msgid "Zbraň %d"
+msgstr "Зброя %d"
+
+msgctxt "packs"
+msgid "Vesta %d"
+msgstr "Жилет %d"
+
+msgctxt "packs"
+msgid "V pořádku"
+msgstr "У порядку"
+
+msgctxt "packs"
+msgid "Mimo provoz"
+msgstr "Виведено з роботи"
+
+msgctxt "packs"
+msgid "Zkontrolovat"
+msgstr "Перевірити"
+
+msgctxt "packs"
+msgid "Řešit hned"
+msgstr "Вирішити зараз"
+
+msgctxt "packs"
+msgid "Během hry se vypnula (1×)."
+msgstr "Вимкнення під час гри (1×)."
+
+msgctxt "packs"
+msgid "Během hry se opakovaně vypínala (%d×)."
+msgstr "Неодноразові вимкнення під час гри (%d×)."
+
+msgctxt "packs"
+msgid "Neposlala výsledky hry (%s)."
+msgstr "Результати гри не надіслано (%s)."
+
+msgctxt "packs"
+msgid "Neposlala výsledky (baterie naposledy %d z 9)."
+msgstr "Результати не надіслано (акумулятор востаннє %d з 9)."
+
+msgctxt "packs"
+msgid "po hře %s"
+msgstr "після гри %s"
+
+msgctxt "packs"
+msgid "Baterie %d z 9 (%s)."
+msgstr "Акумулятор %d з 9 (%s)."
+
+msgctxt "packs"
+msgid "Před hrou ji nabijte, nebo vezměte jinou."
+msgstr "Зарядіть перед грою або візьміть інший."
+
+msgctxt "packs"
+msgid "Nabijte ji před hrou."
+msgstr "Зарядіть перед грою."
+
+msgctxt "packs"
+msgid "Neposlala výsledky %d× za 30 dní, přitom má baterii %d z 9."
+msgstr "Результати не надіслано %d× за 30 днів, хоча акумулятор %d з 9."
+
+msgctxt "packs"
+msgid "Od poslední hry se neozvala (naposledy %s)."
+msgstr "Немає зв'язку після останньої гри (востаннє %s)."
+
+msgctxt "packs"
+msgid "Zkontrolujte, jestli je nabitá a zapnutá."
+msgstr "Перевірте, чи заряджено та увімкнено."
+
+msgctxt "packs.time"
+msgid "ve %s"
+msgstr "о %s"
+
+msgctxt "packs.time"
+msgid "v %s"
+msgstr "о %s"
+
+msgctxt "packs"
+msgid "Nabitá"
+msgstr "Заряджено"
+
+msgctxt "packs"
+msgid "Stav všech vest"
+msgstr "Стан усіх жилетів"
+
+msgctxt "packs"
+msgid "Skrýt"
+msgstr "Приховати"
+
+msgctxt "packs"
+msgid "Stav vest"
+msgstr "Стан жилетів"
+
+msgctxt "packs"
+msgid "Stav vest se ukáže u systému s agentem."
+msgstr "Стан жилетів показується для системи з агентом."
+
+msgctxt "packs"
+msgid "Kontakt a servisní data vest: otevřete v konzoli System > System Use."
+msgstr "Дані зв'язку та обслуговування жилетів: відкрийте на консолі System > System Use."
+
+msgctxt "packs"
+msgid "Zatím nenačteno."
+msgstr "Ще не зчитано."
+
+msgctxt "packs"
+msgid "Naposledy načteno:"
+msgstr "Востаннє зчитано:"
+
+msgctxt "packs"
+msgid "Vesta"
+msgstr "Жилет"
+
+msgctxt "packs"
+msgid "Stav"
+msgstr "Стан"
+
+msgctxt "packs"
+msgid "Baterie"
+msgstr "Акумулятор"
+
+msgctxt "packs"
+msgid "Neposlané výsledky (30 dní)"
+msgstr "Ненадіслані результати (30 днів)"
+
+msgctxt "packs"
+msgid "Hry s výpadky (30 dní)"
+msgstr "Ігри зі збоями (30 днів)"
+
+msgctxt "packs"
+msgid "Poslední kontakt"
+msgstr "Останній зв'язок"
+
+msgctxt "packs"
+msgid "Servis a poznámka"
+msgstr "Обслуговування та примітка"
+
+msgctxt "packs"
+msgid "Akce"
+msgstr "Дії"
+
+msgctxt "packs"
+msgid "Průběh baterie"
+msgstr "Історія акумулятора"
+
+msgctxt "packs"
+msgid "Opraveno"
+msgstr "Відремонтовано"
+
+msgctxt "packs"
+msgid "Kabel"
+msgstr "Кабель"
+
+msgctxt "packs"
+msgid "Napájecí sada"
+msgstr "Блок живлення"
+
+msgctxt "packs"
+msgid "Ruční stav"
+msgstr "Стан вручну"
+
+msgctxt "packs"
+msgid "Kdy upozornit na baterii"
+msgstr "Коли попереджати про акумулятор"
+
+msgctxt "packs"
+msgid "Nabít před hrou při úrovni nejvýše"
+msgstr "Заряджати перед грою при рівні не вище"
+
+msgctxt "packs"
+msgid "Vybitá při úrovni nejvýše"
+msgstr "Розряджений при рівні не вище"
+
+msgctxt "packs"
+msgid "Prázdné = jako na konzoli."
+msgstr "Порожньо = як на консолі."
+
+msgctxt "packs"
+msgid "Uložit"
+msgstr "Зберегти"
+
+msgctxt "packs"
+msgid "co se opravilo?"
+msgstr "що відремонтовано?"
+
+msgctxt "packs"
+msgid "Kdy"
+msgstr "Коли"
+
+msgctxt "packs"
+msgid "Poznámka"
+msgstr "Примітка"
+
+msgctxt "packs"
+msgid "Upozornění zmizí a čísla se počítají znovu od tohoto data."
+msgstr "Попередження зникне, а числа рахуватимуться заново з цієї дати."
+
+msgctxt "packs"
+msgid "Zpět"
+msgstr "Назад"
+
+msgctxt "packs"
+msgid "Kabel / nabíjení"
+msgstr "Кабель / заряджання"
+
+msgctxt "packs"
+msgid "Anténa / rádio"
+msgstr "Антена / радіо"
+
+msgctxt "packs"
+msgid "Senzory"
+msgstr "Датчики"
+
+msgctxt "packs"
+msgid "Zbraň / optika"
+msgstr "Зброя / оптика"
+
+msgctxt "packs"
+msgid "Jiné"
+msgstr "Інше"
