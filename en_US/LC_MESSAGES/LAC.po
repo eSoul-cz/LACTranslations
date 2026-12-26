@@ -2068,3 +2068,391 @@ msgstr "Gun / optics"
 msgctxt "packs"
 msgid "Jiné"
 msgstr "Other"
+
+msgctxt "cutover"
+msgid "Hry ještě nejsou převedené do nové databáze"
+msgstr "The games have not been moved to the new database yet"
+
+msgctxt "cutover"
+msgid "Přepínač LAC_UNIFIED_GAMES je zapnutý, ale převod her neproběhl nebo neprošel kontrolou. Spusťte „bin/console games:cutover“, nebo přepínač vypněte a aplikaci restartujte."
+msgstr "The switch LAC_UNIFIED_GAMES is on, but the games were not moved or the move did not pass its check. Run \"bin/console games:cutover\", or turn the switch off and restart the application."
+
+msgctxt "cutover"
+msgid "… a další %d"
+msgstr "… and %d more"
+
+msgctxt "cutover"
+msgid "Kontrola před převodem"
+msgstr "Checks before the move"
+
+msgctxt "cutover"
+msgid "V databázi nejsou tabulky her. Je to opravdu kopie databáze arény? Zkontrolujte DB_* v .env."
+msgstr "The database has no game tables. Is it really a copy of the arena's database? Check DB_* in .env."
+
+msgctxt "cutover"
+msgid "Přepínač LAC_UNIFIED_GAMES je zapnutý: aplikace ukáže upozornění, dokud převod neproběhne a neprojde kontrolou."
+msgstr "The switch LAC_UNIFIED_GAMES is on: the application shows a notice until the move is done and passes its check."
+
+msgctxt "cutover"
+msgid "Nepodporované verze (potřeba PHP %s a MariaDB %s nebo novější): %s"
+msgstr "Unsupported versions (PHP %s and MariaDB %s or newer are needed): %s"
+
+msgctxt "cutover"
+msgid "Databáze %s na serveru %s, uživatel %s."
+msgstr "Database %s on server %s, user %s."
+
+msgctxt "cutover"
+msgid ".env obsahuje %s. Stará verze tyto řádky nečetla, nová podle nich vybírá databázi: ověřte, že je to ta s kopií arény."
+msgstr ".env sets %s. The old version did not read these lines, the new one chooses the database by them: check that it is the one with the arena's copy."
+
+msgctxt "cutover"
+msgid "%s: %d her, nejnovější %s"
+msgstr "%s: %d games, the newest %s"
+
+msgctxt "cutover"
+msgid "Stará databáze nemá žádné hry. U nové arény je to v pořádku, jinak zkontrolujte, že je to kopie správné databáze."
+msgstr "The old database has no games. That is right for a new arena; otherwise check that this is a copy of the right database."
+
+msgctxt "cutover"
+msgid "Databáze už obsahuje hry, které stará databáze nemá (%d), převod by je nezachoval. Nahrajte kopii staré databáze do prázdné databáze."
+msgstr "The database already holds games the old database does not have (%d); moving again would not keep them. Load a copy of the old database into an empty database."
+
+msgctxt "cutover"
+msgid "Databáze má %s, volno je %s (potřeba %s)."
+msgstr "The database takes %s, %s is free (%s needed)."
+
+msgctxt "cutover"
+msgid "Výsledkové soubory v %s: %d"
+msgstr "Result files in %s: %d"
+
+msgctxt "cutover"
+msgid "Složku s výsledky %s nelze číst."
+msgstr "The folder with results %s cannot be read."
+
+msgctxt "cutover"
+msgid "Nenašel jsem žádné výsledkové soubory. Zkontrolujte, že je připojené sdílení s konzolí (lmx, lmx6)."
+msgstr "No result files found. Check that the share with the console is connected (lmx, lmx6)."
+
+msgctxt "cutover"
+msgid "Výsledkové soubory mají novější hru (%s) než databáze (%s): byla stará verze zastavená před kopií databáze? Tyto hry se po zapnutí načtou ze souborů s novými kódy."
+msgstr "The result files hold a newer game (%s) than the database (%s): was the old version stopped before the database was copied? Those games are read from the files with new codes after the start."
+
+msgctxt "cutover"
+msgid "Právě se načítají výsledky. Zastavte starou i novou aplikaci (kromě databáze) a zkuste to za 10 minut."
+msgstr "Results are being imported right now. Stop the old and the new application (all but the database) and try again in 10 minutes."
+
+msgctxt "cutover"
+msgid "Ovládání přes agenta je zapnuté, ale žádný agent nemá token. Po převodu spusťte „bin/console agent:register“ a token zadejte do agenta."
+msgstr "Control through the agent is on, but no agent has a token. After the move run \"bin/console agent:register\" and enter the token in the agent."
+
+msgctxt "cutover"
+msgid "PC agenti s tokenem: %d"
+msgstr "PC agents with a token: %d"
+
+msgctxt "cutover"
+msgid "Přiřazení herních módů ještě není, navrhuji ho z her této arény (uloží se do %s)."
+msgstr "There is no mapping of the game modes yet; I propose one from this arena's games (it will be kept in %s)."
+
+msgctxt "cutover"
+msgid "Soubor %s má neznámé kódy módů: %s"
+msgstr "The file %s has unknown mode codes: %s"
+
+msgctxt "cutover"
+msgid "Přiřazení herních módů ze souboru %s."
+msgstr "Mapping of the game modes from the file %s."
+
+msgctxt "cutover"
+msgid "Herní mód z katalogu dostane %d z %d her (bez módu %s %%)."
+msgstr "%d of %d games get a mode of the catalogue (%s %% without one)."
+
+msgctxt "cutover"
+msgid "Doplňte tyto názvy do %s (kód módu: tdm, dm, tma-team, tma-solo …), nebo spusťte znovu s --accept-unmapped. Hry bez módu zůstanou mimo žebříčky."
+msgstr "Add these titles to %s (mode codes: tdm, dm, tma-team, tma-solo …), or run again with --accept-unmapped. Games without a mode stay out of the rankings."
+
+msgctxt "cutover"
+msgid "Názvy her bez módu (počet her):"
+msgstr "Game titles without a mode (number of games):"
+
+msgctxt "cutover"
+msgid "Tato databáze už byla převedena a zkontrolována %s. Nic neměním."
+msgstr "This database was already moved and checked on %s. Nothing is changed."
+
+msgctxt "cutover"
+msgid "Soubor %s neexistuje."
+msgstr "The file %s does not exist."
+
+msgctxt "cutover"
+msgid "Vše připraveno, nic jsem neměnil."
+msgstr "Everything is ready; nothing was changed."
+
+msgctxt "cutover"
+msgid "Jiný převod právě běží (%s). Pokud ne, spusťte znovu s --take-over."
+msgstr "Another move is running (%s). If it is not, run again with --take-over."
+
+msgctxt "cutover"
+msgid "Aplikace právě prochází výsledkové soubory. Zastavte ji (kromě databáze a Redisu) a zkuste to znovu."
+msgstr "The application is reading result files right now. Stop it (all but the database and Redis) and try again."
+
+msgctxt "cutover"
+msgid "Zastaveno. Spusťte znovu, převod bude pokračovat."
+msgstr "Stopped. Run again and the move goes on."
+
+msgctxt "cutover"
+msgid "Chyba: %s"
+msgstr "Error: %s"
+
+msgctxt "cutover"
+msgid "Úprava databáze"
+msgstr "Updating the database"
+
+msgctxt "cutover"
+msgid "Instalace databáze selhala."
+msgstr "Installing the database failed."
+
+msgctxt "cutover"
+msgid "Schéma databáze je aktuální, stoly u her propojené."
+msgstr "The database schema is up to date and games are linked to their tables."
+
+msgctxt "cutover"
+msgid "Převod her"
+msgstr "Moving the games"
+
+msgctxt "cutover"
+msgid "Kontrola převedených her"
+msgstr "Checking the moved games"
+
+msgctxt "cutover"
+msgid "%s: %d her se liší od staré databáze. Čísla her:"
+msgstr "%s: %d games differ from the old database. Game numbers:"
+
+msgctxt "cutover"
+msgid "%s: zkontrolováno %d her, všechny převedené odpovídají staré databázi."
+msgstr "%s: %d games checked, every moved one matches the old database."
+
+msgctxt "cutover"
+msgid "Nepřevedené hry (%d), v nové verzi nebudou:"
+msgstr "Games not moved (%d), they will not be in the new version:"
+
+msgctxt "cutover"
+msgid "Zápasy turnajů, jejichž hra v databázi chybí (i dříve): %d"
+msgstr "Tournament matches whose game is missing from the database (also before): %d"
+
+msgctxt "cutover"
+msgid "Během převodu někdo zapsal do starých tabulek. Zastavte aplikaci a spusťte převod znovu."
+msgstr "Something wrote to the old tables during the move. Stop the application and run the move again."
+
+msgctxt "cutover"
+msgid "Převod NEPROŠEL kontrolou. Přepínač nezapínejte."
+msgstr "The move did NOT pass its check. Do not turn the switch on."
+
+msgctxt "cutover"
+msgid "Pokud nepřevedené hry nevadí, spusťte znovu s --accept-left-out."
+msgstr "If the games not moved do not matter, run again with --accept-left-out."
+
+msgctxt "cutover"
+msgid "Stará databáze se nezměnila: spusťte starou verzi a pošlete tento výpis vývojáři."
+msgstr "The old database has not changed: start the old version and send this output to the developer."
+
+msgctxt "cutover"
+msgid "Převod je hotový a zkontrolovaný (%s)."
+msgstr "The move is done and checked (%s)."
+
+msgctxt "cutover"
+msgid "Teď v .env nastavte LAC_UNIFIED_GAMES=true"
+msgstr "Now set in .env: LAC_UNIFIED_GAMES=true"
+
+msgctxt "cutover"
+msgid "a LAC_MODE_MAPPING=%s"
+msgstr "and LAC_MODE_MAPPING=%s"
+
+msgctxt "cutover"
+msgid "a spusťte novou verzi. Zkontrolujte seznam her, zahrajte zkušební hru a vytiskněte ji."
+msgstr "and start the new version. Check the list of games, play a test game and print it."
+
+msgctxt "cutover"
+msgid "%s: %d her ve staré databázi, převedeno %d, druhých kopií vynecháno %d, nepřevedeno %d."
+msgstr "%s: %d games in the old database, %d moved, %d second copies left out, %d not moved."
+
+msgctxt "cutover"
+msgid "%s: u %d her neznáme body za zásah spoluhráče; přepočet skóre je u nich nezmění."
+msgstr "%s: for %d games the points for being hit by a team mate are unknown; recalculating scores does not change them."
+
+msgctxt "cutover"
+msgid "Body za zásah spoluhráče z %d výsledkových souborů: %d dní a módů."
+msgstr "Points for being hit by a team mate from %d result files: %d days and modes."
+
+msgctxt "cutover"
+msgid "Databáze nebyla zkontrolovaná jako převedená. Přepínač nezapínejte."
+msgstr "The database was not checked as moved. Do not turn the switch on."
+
+msgctxt "cutover"
+msgid "Tato databáze nebyla převedená (games:cutover), není odkud se vracet."
+msgstr "This database was not moved (games:cutover), there is nothing to go back from."
+
+msgctxt "cutover"
+msgid "Návrat ke staré verzi (převod z %s)"
+msgstr "Going back to the old version (moved on %s)"
+
+msgctxt "cutover"
+msgid "Hry od převodu: %d. Jejich kódy a časy jsou v souboru %s"
+msgstr "Games since the move: %d. Their codes and times are in the file %s"
+
+msgctxt "cutover"
+msgid "Nějaká hra právě běží nebo se načítá. Nechte ji dohrát, zastavte novou verzi a spusťte tento příkaz znovu."
+msgstr "A game is running or being imported. Let it finish, stop the new version and run this command again."
+
+msgctxt "cutover"
+msgid "U %d her chybí výsledkový soubor: ve staré verzi zůstanou prázdné."
+msgstr "For %d games the result file is missing: they stay empty in the old version."
+
+msgctxt "cutover"
+msgid "Po návratu bude potřeba znovu zadat (stará verze to nemá):"
+msgstr "After going back these have to be entered again (the old version does not have them):"
+
+msgctxt "cutover"
+msgid "Nové hry (%d) se načtou znovu ze souborů, ale bez ručních úprav (herní mód, jména, skóre) a bez zařazení do skupin (%d her bylo ve skupině)."
+msgstr "The new games (%d) are read again from the result files, without changes made by hand (game mode, names, score) and without their groups (%d games were in a group)."
+
+msgctxt "cutover"
+msgid "Starší hry upravené od převodu (%d):"
+msgstr "Older games changed since the move (%d):"
+
+msgctxt "cutover"
+msgid "Smazané hry se ve staré verzi vrátí (%d):"
+msgstr "Deleted games come back in the old version (%d):"
+
+msgctxt "cutover"
+msgid "nové"
+msgstr "new"
+
+msgctxt "cutover"
+msgid "změněné"
+msgstr "changed"
+
+msgctxt "cutover"
+msgid "smazané"
+msgstr "deleted"
+
+msgctxt "cutover"
+msgid "Od převodu nikdo nic nezadal ani neupravil."
+msgstr "Nobody has entered or changed anything since the move."
+
+msgctxt "cutover"
+msgid "Postup návratu:"
+msgstr "Steps to go back:"
+
+msgctxt "cutover"
+msgid "1. V adresáři nové verze: docker compose stop"
+msgstr "1. In the directory of the new version: docker compose stop"
+
+msgctxt "cutover"
+msgid "2. V adresáři staré verze: docker compose up -d db"
+msgstr "2. In the directory of the old version: docker compose up -d db"
+
+msgctxt "cutover"
+msgid "3. Nahrát soubor do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < %s"
+msgstr "3. Load the file into the old database: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < %s"
+
+msgctxt "cutover"
+msgid "4. docker compose start a zkontrolovat seznam her; stará verze načte výsledky sama."
+msgstr "4. docker compose start and check the list of games; the old version reads the results by itself."
+
+msgctxt "cutover"
+msgid "Hry už odeslané do LaserLigy tam zůstanou pod stejnými kódy. Před dalším převodem vyprázdněte databázi nové verze."
+msgstr "Games already sent to LaserLiga stay there under the same codes. Before moving again, empty the database of the new version."
+
+msgctxt "cutover"
+msgid "Skupiny a jejich platby"
+msgstr "Groups and their payments"
+
+msgctxt "cutover"
+msgid "Cenové kategorie"
+msgstr "Price categories"
+
+msgctxt "cutover"
+msgid "Stoly"
+msgstr "Tables"
+
+msgctxt "cutover"
+msgid "Styly tisku"
+msgstr "Print styles"
+
+msgctxt "cutover"
+msgid "Termíny stylů tisku"
+msgstr "Dates of print styles"
+
+msgctxt "cutover"
+msgid "Tipy"
+msgstr "Tips"
+
+msgctxt "cutover"
+msgid "Nastavení"
+msgstr "Settings"
+
+msgctxt "cutover"
+msgid "Brány"
+msgstr "Gates"
+
+msgctxt "cutover"
+msgid "Obrazovky na bránách"
+msgstr "Gate screens"
+
+msgctxt "cutover"
+msgid "Hudba"
+msgstr "Music"
+
+msgctxt "cutover"
+msgid "Playlisty"
+msgstr "Playlists"
+
+msgctxt "cutover"
+msgid "Skladby v playlistech"
+msgstr "Songs in playlists"
+
+msgctxt "cutover"
+msgid "Herní módy"
+msgstr "Game modes"
+
+msgctxt "cutover"
+msgid "Varianty herních módů"
+msgstr "Game mode variations"
+
+msgctxt "cutover"
+msgid "Registrovaní hráči"
+msgstr "Registered players"
+
+msgctxt "cutover"
+msgid "Ligy"
+msgstr "Leagues"
+
+msgctxt "cutover"
+msgid "Turnaje"
+msgstr "Tournaments"
+
+msgctxt "cutover"
+msgid "Turnajové týmy"
+msgstr "Tournament teams"
+
+msgctxt "cutover"
+msgid "Turnajoví hráči"
+msgstr "Tournament players"
+
+msgctxt "cutover"
+msgid "Turnajové zápasy"
+msgstr "Tournament matches"
+
+msgctxt "cutover"
+msgid "Herní systémy"
+msgstr "Game systems"
+
+msgctxt "cutover"
+msgid "Stavy vest"
+msgstr "Vest states"
+
+msgctxt "cutover"
+msgid "PC agenti (stará verze je nepoužívá)"
+msgstr "PC agents (the old version does not use them)"
+
+msgctxt "cutover"
+msgid "Servisní záznamy vest"
+msgstr "Vest service records"
