@@ -2456,3 +2456,7 @@ msgstr "PC agents (the old version does not use them)"
 msgctxt "cutover"
 msgid "Servisní záznamy vest"
 msgstr "Vest service records"
+
+msgctxt "cutover"
+msgid "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
+msgstr "Background images of the print are missing. After the move upload them again in the print settings (from the old application code), or printing with that style fails:"

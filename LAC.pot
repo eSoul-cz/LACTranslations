@@ -2466,3 +2466,7 @@ msgstr ""
 msgctxt "cutover"
 msgid "Servisní záznamy vest"
 msgstr ""
+
+msgctxt "cutover"
+msgid "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
+msgstr ""

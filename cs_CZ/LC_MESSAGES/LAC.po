@@ -2466,3 +2466,7 @@ msgstr "PC agenti (stará verze je nepoužívá)"
 msgctxt "cutover"
 msgid "Servisní záznamy vest"
 msgstr "Servisní záznamy vest"
+
+msgctxt "cutover"
+msgid "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
+msgstr "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
