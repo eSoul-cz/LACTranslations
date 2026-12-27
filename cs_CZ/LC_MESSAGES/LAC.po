@@ -2284,12 +2284,12 @@ msgid "%s: %d her ve staré databázi, převedeno %d, druhých kopií vynecháno
 msgstr "%s: %d her ve staré databázi, převedeno %d, druhých kopií vynecháno %d, nepřevedeno %d."
 
 msgctxt "cutover"
-msgid "%s: u %d her neznáme body za zásah spoluhráče; přepočet skóre je u nich nezmění."
-msgstr "%s: u %d her neznáme body za zásah spoluhráče; přepočet skóre je u nich nezmění."
+msgid "%s: u %d her neznáme body za zásah od spoluhráče; přepočet skóre je u nich nezmění."
+msgstr "%s: u %d her neznáme body za zásah od spoluhráče; přepočet skóre je u nich nezmění."
 
 msgctxt "cutover"
-msgid "Body za zásah spoluhráče z %d výsledkových souborů: %d dní a módů."
-msgstr "Body za zásah spoluhráče z %d výsledkových souborů: %d dní a módů."
+msgid "Body za zásah od spoluhráče z %d výsledkových souborů: %d dní a módů."
+msgstr "Body za zásah od spoluhráče z %d výsledkových souborů: %d dní a módů."
 
 msgctxt "cutover"
 msgid "Databáze nebyla zkontrolovaná jako převedená. Přepínač nezapínejte."
