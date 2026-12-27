@@ -2088,10 +2088,6 @@ msgid "Přepínač LAC_UNIFIED_GAMES je zapnutý, ale převod her neproběhl neb
 msgstr ""
 
 msgctxt "cutover"
-msgid "… a další %d"
-msgstr ""
-
-msgctxt "cutover"
 msgid "Kontrola před převodem"
 msgstr ""
 
@@ -2304,10 +2300,6 @@ msgid "Návrat ke staré verzi (převod z %s)"
 msgstr ""
 
 msgctxt "cutover"
-msgid "Hry od převodu: %d. Jejich kódy a časy jsou v souboru %s"
-msgstr ""
-
-msgctxt "cutover"
 msgid "Nějaká hra právě běží nebo se načítá. Nechte ji dohrát, zastavte novou verzi a spusťte tento příkaz znovu."
 msgstr ""
 
@@ -2349,22 +2341,6 @@ msgstr ""
 
 msgctxt "cutover"
 msgid "Postup návratu:"
-msgstr ""
-
-msgctxt "cutover"
-msgid "1. V adresáři nové verze: docker compose stop"
-msgstr ""
-
-msgctxt "cutover"
-msgid "2. V adresáři staré verze: docker compose up -d db"
-msgstr ""
-
-msgctxt "cutover"
-msgid "3. Nahrát soubor do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < %s"
-msgstr ""
-
-msgctxt "cutover"
-msgid "4. docker compose start a zkontrolovat seznam her; stará verze načte výsledky sama."
 msgstr ""
 
 msgctxt "cutover"
@@ -2440,15 +2416,7 @@ msgid "Turnaje"
 msgstr ""
 
 msgctxt "cutover"
-msgid "Turnajové týmy"
-msgstr ""
-
-msgctxt "cutover"
 msgid "Turnajoví hráči"
-msgstr ""
-
-msgctxt "cutover"
-msgid "Turnajové zápasy"
 msgstr ""
 
 msgctxt "cutover"
@@ -2473,4 +2441,144 @@ msgstr ""
 
 msgctxt "cutover"
 msgid "--mode-mapping se liší od LAC_MODE_MAPPING (%s), ze kterého bude číst import."
+msgstr ""
+
+msgctxt "cutover"
+msgid "… a další %d (všechny jsou v uloženém výpisu)"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Od převodu se v nové verzi změnily hry (%d), druhý převod by jejich úpravy přepsal údaji ze starých tabulek. Buď nechte přepínač vypnutý, nebo vyprázdněte databázi nové verze a nahrajte kopii znovu."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Platby skupin"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Názvy herních módů"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Variace herních módů"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Vlastní úpravy módů"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Propojené účty hráčů"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Soupisky"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Hráči soupisek"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Skupiny sezení"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Rezervace skupin"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Turnajové skupiny"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Turnajové týmy a jejich body"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Turnajové zápasy a jejich párování s hrami"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Výsledky týmů v turnajových zápasech"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Výsledky hráčů v turnajových zápasech"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Postupy v turnajích"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Hromadné postupy v turnajích"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Skupiny hromadných postupů"
+msgstr ""
+
+msgctxt "cutover"
+msgid "živé události a záznamy her z agenta"
+msgstr ""
+
+msgctxt "cutover"
+msgid "údaje vest z konzole"
+msgstr ""
+
+msgctxt "cutover"
+msgid "zajímavosti z her"
+msgstr ""
+
+msgctxt "cutover"
+msgid "připravené hry"
+msgstr ""
+
+msgctxt "cutover"
+msgid "neodeslané změny pro LaserLigu"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Hry od zkopírování databáze: %d. Jejich kódy a časy jsou v souboru %s"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Stará verze nedostane ani tohle, co nikdo nezadával: %s."
+msgstr ""
+
+msgctxt "cutover"
+msgid "3. V adresáři staré verze: docker compose up -d db"
+msgstr ""
+
+msgctxt "cutover"
+msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s"
+msgstr ""
+
+msgctxt "cutover"
+msgid "5. docker compose start a zkontrolovat seznam her; stará verze načte výsledky sama."
+msgstr ""
+
+msgctxt "cutover"
+msgid "%s: %d her se lišilo od staré databáze, převedl jsem je znovu."
+msgstr ""
+
+msgctxt "cutover"
+msgid "%s: %d her bylo po převodu ve staré databázi smazáno. Vyprázdněte databázi nové verze a nahrajte kopii znovu."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Nová aplikace ještě běží: hry, které teď ještě uloží, v souboru nebudou. Před návratem ji zastavte a spusťte tento příkaz znovu."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Nová aplikace ještě běží (další spojení k databázi: %d), seznam her by nebyl úplný. Zastavte ji (docker compose stop web php) a spusťte: docker compose run --rm --entrypoint php php bin/console games:way-back. Jen k nahlédnutí přidejte --while-running."
+msgstr ""
+
+msgctxt "cutover"
+msgid "1. V adresáři nové verze zkopírujte soubor z aplikace: docker compose cp php:%s ."
+msgstr ""
+
+msgctxt "cutover"
+msgid "2. Tamtéž zastavte zbytek nové verze: docker compose stop"
 msgstr ""
