@@ -2120,10 +2120,6 @@ msgid "Stará databáze nemá žádné hry. U nové arény je to v pořádku, ji
 msgstr ""
 
 msgctxt "cutover"
-msgid "Databáze už obsahuje hry, které stará databáze nemá (%d), převod by je nezachoval. Nahrajte kopii staré databáze do prázdné databáze."
-msgstr ""
-
-msgctxt "cutover"
 msgid "Databáze má %s, volno je %s (potřeba %s)."
 msgstr ""
 
@@ -2544,23 +2540,11 @@ msgid "Stará verze nedostane ani tohle, co nikdo nezadával: %s."
 msgstr ""
 
 msgctxt "cutover"
-msgid "3. V adresáři staré verze: docker compose up -d db"
-msgstr ""
-
-msgctxt "cutover"
-msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s"
-msgstr ""
-
-msgctxt "cutover"
 msgid "%s: %d her se lišilo od staré databáze, převedl jsem je znovu."
 msgstr ""
 
 msgctxt "cutover"
 msgid "%s: %d her bylo po převodu ve staré databázi smazáno. Vyprázdněte databázi nové verze a nahrajte kopii znovu."
-msgstr ""
-
-msgctxt "cutover"
-msgid "Nová aplikace ještě běží: hry, které teď ještě uloží, v souboru nebudou. Před návratem ji zastavte a spusťte tento příkaz znovu."
 msgstr ""
 
 msgctxt "cutover"
@@ -2600,5 +2584,65 @@ msgid "Spusťte aplikaci s vypnutým přepínačem: docker compose up -d. Přep�
 msgstr ""
 
 msgctxt "cutover"
-msgid "5. docker compose start, potom výsledky načtěte (stará verze to sama neudělá): docker compose exec php php bin/console games:import lmx6/results (EVO5: lmx/results). Zkontrolujte seznam her."
+msgid "Databáze obsahuje hry, které nejsou ve starých tabulkách (%d), převod by je nezachoval. Vracíte-li se přepínačem, spusťte nejdřív „bin/console games:way-back --switch-off“; jinak nahrajte kopii staré databáze do prázdné databáze."
+msgstr ""
+
+msgctxt "cutover"
+msgid "3. V adresáři staré verze: docker compose up -d db a počkejte, až databáze naběhne: docker compose exec db sh -c 'until mysqladmin ping --host=127.0.0.1 --user=root --password=\"$MARIADB_ROOT_PASSWORD\"; do sleep 2; done'"
+msgstr ""
+
+msgctxt "cutover"
+msgid "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Jen k nahlédnutí, soubor pro starou verzi se nezapsal. Her v nové databázi: %d, od zkopírování databáze: %d."
+msgstr ""
+
+msgctxt "cutover"
+msgid "/cesta/k/nové/verzi/"
+msgstr ""
+
+msgctxt "cutover"
+msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: %s"
+msgstr ""
+
+msgctxt "cutover"
+msgid "5. Jen když se krok 4 povedl. Stará aplikace zůstává zastavená, ať nic neodešle, a výsledky se načtou s vypnutou LaserLigou, ať je nepřepíší údaje ze souborů (EVO5: lmx/results): %s"
+msgstr ""
+
+msgctxt "cutover"
+msgid "IMPORT SE POVEDL, pokračujte krokem 6"
+msgstr ""
+
+msgctxt "cutover"
+msgid "IMPORT SELHAL, aplikaci nespouštějte: opravte chybu výše a spusťte řádek znovu"
+msgstr ""
+
+msgctxt "cutover"
+msgid "6. Jen po úspěšném importu vraťte značky odeslání (import je smazal) a teprve potom aplikaci spusťte: %s"
+msgstr ""
+
+msgctxt "cutover"
+msgid "HOTOVO, stará verze běží"
+msgstr ""
+
+msgctxt "cutover"
+msgid "NÁVRAT SELHAL, opravte chybu výše a spusťte řádek znovu"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Selže-li v kroku 5 stejný soubor i podruhé, poznamenejte si ho (jeho hra zůstane ve staré verzi prázdná) a pokračujte krokem 6."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Nová aplikace ještě běží: před návratem ji zastavte a spusťte tento příkaz znovu."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Hry od převodu nikdo neupravil. Ostatní, co se od převodu zadalo, zůstává v této databázi a aplikace to má dál."
+msgstr ""
+
+msgctxt "cutover"
+msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Instalace je nepřidala a opakované spuštění je nepřidá; proč, stojí v logs/db-*.log. Vraťte se zatím ke staré verzi (v její databázi se nic nezměnilo) a pošlete tento výpis s logem vývojářům."
 msgstr ""
