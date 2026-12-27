@@ -2586,10 +2586,6 @@ msgid "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
 msgstr "%s: games played in the new version that stay as it has them: %d."
 
 msgctxt "cutover"
-msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
-msgstr "The database lacks columns the new version needs: %s. Empty the database of the new version, clear Redis and load the copy again."
-
-msgctxt "cutover"
 msgid "Jen k nahlédnutí, soubor pro starou verzi se nezapsal. Her v nové databázi: %d, od zkopírování databáze: %d."
 msgstr "Only a look, the file for the old version was not written. Games in the new database: %d, since the database was copied: %d."
 
@@ -2632,3 +2628,11 @@ msgstr "Where the same file fails in step 5 a second time, note it down (its gam
 msgctxt "cutover"
 msgid "Nová aplikace ještě běží: před návratem ji zastavte a spusťte tento příkaz znovu."
 msgstr "The new application is still running: stop it before going back and run this command again."
+
+msgctxt "cutover"
+msgid "Hry od převodu nikdo neupravil. Ostatní, co se od převodu zadalo, zůstává v této databázi a aplikace to má dál."
+msgstr "Nobody has edited a game since the move. What else was entered since the move stays in this database, and the application still has it."
+
+msgctxt "cutover"
+msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Instalace je nepřidala a opakované spuštění je nepřidá; proč, stojí v logs/db-*.log. Vraťte se zatím ke staré verzi (v její databázi se nic nezměnilo) a pošlete tento výpis s logem vývojářům."
+msgstr "The database lacks columns the new version needs: %s. The installation did not add them and running it again will not; why is in logs/db-*.log. Go back to the old version for now (nothing changed in its database) and send this list with the log to the developers."

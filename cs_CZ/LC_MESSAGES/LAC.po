@@ -2596,10 +2596,6 @@ msgid "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
 msgstr "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
 
 msgctxt "cutover"
-msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
-msgstr "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
-
-msgctxt "cutover"
 msgid "Jen k nahlédnutí, soubor pro starou verzi se nezapsal. Her v nové databázi: %d, od zkopírování databáze: %d."
 msgstr "Jen k nahlédnutí, soubor pro starou verzi se nezapsal. Her v nové databázi: %d, od zkopírování databáze: %d."
 
@@ -2642,3 +2638,11 @@ msgstr "Selže-li v kroku 5 stejný soubor i podruhé, poznamenejte si ho (jeho 
 msgctxt "cutover"
 msgid "Nová aplikace ještě běží: před návratem ji zastavte a spusťte tento příkaz znovu."
 msgstr "Nová aplikace ještě běží: před návratem ji zastavte a spusťte tento příkaz znovu."
+
+msgctxt "cutover"
+msgid "Hry od převodu nikdo neupravil. Ostatní, co se od převodu zadalo, zůstává v této databázi a aplikace to má dál."
+msgstr "Hry od převodu nikdo neupravil. Ostatní, co se od převodu zadalo, zůstává v této databázi a aplikace to má dál."
+
+msgctxt "cutover"
+msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Instalace je nepřidala a opakované spuštění je nepřidá; proč, stojí v logs/db-*.log. Vraťte se zatím ke staré verzi (v její databázi se nic nezměnilo) a pošlete tento výpis s logem vývojářům."
+msgstr "V databázi chybí sloupce, které nová verze potřebuje: %s. Instalace je nepřidala a opakované spuštění je nepřidá; proč, stojí v logs/db-*.log. Vraťte se zatím ke staré verzi (v její databázi se nic nezměnilo) a pošlete tento výpis s logem vývojářům."
