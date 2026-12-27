@@ -2110,10 +2110,6 @@ msgid "Stará databáze nemá žádné hry. U nové arény je to v pořádku, ji
 msgstr "The old database has no games. That is right for a new arena; otherwise check that this is a copy of the right database."
 
 msgctxt "cutover"
-msgid "Databáze už obsahuje hry, které stará databáze nemá (%d), převod by je nezachoval. Nahrajte kopii staré databáze do prázdné databáze."
-msgstr "The database already holds games the old database does not have (%d); moving again would not keep them. Load a copy of the old database into an empty database."
-
-msgctxt "cutover"
 msgid "Databáze má %s, volno je %s (potřeba %s)."
 msgstr "The database takes %s, %s is free (%s needed)."
 
@@ -2534,10 +2530,6 @@ msgid "Stará verze nedostane ani tohle, co nikdo nezadával: %s."
 msgstr "The old version does not get these either, which nobody typed in: %s."
 
 msgctxt "cutover"
-msgid "3. V adresáři staré verze: docker compose up -d db"
-msgstr "3. In the directory of the old version: docker compose up -d db"
-
-msgctxt "cutover"
 msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s"
 msgstr "4. There too, load the file from the directory of the new version into the old database: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /path/to/new/version/%s"
 
@@ -2590,5 +2582,21 @@ msgid "Spusťte aplikaci s vypnutým přepínačem: docker compose up -d. Přep�
 msgstr "Start the application with the switch off: docker compose up -d. Turn the switch on again only after games:cutover."
 
 msgctxt "cutover"
-msgid "5. docker compose start, potom výsledky načtěte (stará verze to sama neudělá): docker compose exec php php bin/console games:import lmx6/results (EVO5: lmx/results). Zkontrolujte seznam her."
-msgstr "5. docker compose start, then import the results (the old version does not do it by itself): docker compose exec php php bin/console games:import lmx6/results (EVO5: lmx/results). Check the list of games."
+msgid "Databáze obsahuje hry, které nejsou ve starých tabulkách (%d), převod by je nezachoval. Vracíte-li se přepínačem, spusťte nejdřív „bin/console games:way-back --switch-off“; jinak nahrajte kopii staré databáze do prázdné databáze."
+msgstr "The database holds games that are not in the old tables (%d), and a move would not keep them. If you are going back by the switch, run \"bin/console games:way-back --switch-off\" first; otherwise load a copy of the old database into an empty database."
+
+msgctxt "cutover"
+msgid "3. V adresáři staré verze: docker compose up -d db a počkejte, až databáze naběhne: docker compose exec db sh -c 'until mysqladmin ping --host=127.0.0.1 --user=root --password=\"$MARIADB_ROOT_PASSWORD\"; do sleep 2; done'"
+msgstr "3. In the directory of the old version: docker compose up -d db and wait until the database is up: docker compose exec db sh -c 'until mysqladmin ping --host=127.0.0.1 --user=root --password=\"$MARIADB_ROOT_PASSWORD\"; do sleep 2; done'"
+
+msgctxt "cutover"
+msgid "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
+msgstr "%s: games played in the new version that stay as it has them: %d."
+
+msgctxt "cutover"
+msgid "5. Jen když se krok 4 povedl: docker compose start a výsledky načtěte s vypnutou LaserLigou (jinak by je přepsaly údaje ze souborů). Celý řádek najednou, ať značky odeslání z kroku 4 vrátíte hned (EVO5: lmx/results): docker compose exec -e FEATURE_LIGA=false php sh -c 'rm -f temp/config.cache && php bin/console games:import lmx6/results'; docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s; docker compose exec php rm -f temp/config.cache; docker compose restart php"
+msgstr "5. Only if step 4 succeeded: docker compose start, then import the results with LaserLiga off (or the data read from the files would overwrite it). The whole line at once, so that the sent marks of step 4 are put back right away (EVO5: lmx/results): docker compose exec -e FEATURE_LIGA=false php sh -c 'rm -f temp/config.cache && php bin/console games:import lmx6/results'; docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /path/to/new/version/%s; docker compose exec php rm -f temp/config.cache; docker compose restart php"
+
+msgctxt "cutover"
+msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
+msgstr "The database lacks columns the new version needs: %s. Empty the database of the new version, clear Redis and load the copy again."

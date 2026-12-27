@@ -2120,10 +2120,6 @@ msgid "Stará databáze nemá žádné hry. U nové arény je to v pořádku, ji
 msgstr "Stará databáze nemá žádné hry. U nové arény je to v pořádku, jinak zkontrolujte, že je to kopie správné databáze."
 
 msgctxt "cutover"
-msgid "Databáze už obsahuje hry, které stará databáze nemá (%d), převod by je nezachoval. Nahrajte kopii staré databáze do prázdné databáze."
-msgstr "Databáze už obsahuje hry, které stará databáze nemá (%d), převod by je nezachoval. Nahrajte kopii staré databáze do prázdné databáze."
-
-msgctxt "cutover"
 msgid "Databáze má %s, volno je %s (potřeba %s)."
 msgstr "Databáze má %s, volno je %s (potřeba %s)."
 
@@ -2544,10 +2540,6 @@ msgid "Stará verze nedostane ani tohle, co nikdo nezadával: %s."
 msgstr "Stará verze nedostane ani tohle, co nikdo nezadával: %s."
 
 msgctxt "cutover"
-msgid "3. V adresáři staré verze: docker compose up -d db"
-msgstr "3. V adresáři staré verze: docker compose up -d db"
-
-msgctxt "cutover"
 msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s"
 msgstr "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s"
 
@@ -2600,5 +2592,21 @@ msgid "Spusťte aplikaci s vypnutým přepínačem: docker compose up -d. Přep�
 msgstr "Spusťte aplikaci s vypnutým přepínačem: docker compose up -d. Přepínač znovu zapnete až po games:cutover."
 
 msgctxt "cutover"
-msgid "5. docker compose start, potom výsledky načtěte (stará verze to sama neudělá): docker compose exec php php bin/console games:import lmx6/results (EVO5: lmx/results). Zkontrolujte seznam her."
-msgstr "5. docker compose start, potom výsledky načtěte (stará verze to sama neudělá): docker compose exec php php bin/console games:import lmx6/results (EVO5: lmx/results). Zkontrolujte seznam her."
+msgid "Databáze obsahuje hry, které nejsou ve starých tabulkách (%d), převod by je nezachoval. Vracíte-li se přepínačem, spusťte nejdřív „bin/console games:way-back --switch-off“; jinak nahrajte kopii staré databáze do prázdné databáze."
+msgstr "Databáze obsahuje hry, které nejsou ve starých tabulkách (%d), převod by je nezachoval. Vracíte-li se přepínačem, spusťte nejdřív „bin/console games:way-back --switch-off“; jinak nahrajte kopii staré databáze do prázdné databáze."
+
+msgctxt "cutover"
+msgid "3. V adresáři staré verze: docker compose up -d db a počkejte, až databáze naběhne: docker compose exec db sh -c 'until mysqladmin ping --host=127.0.0.1 --user=root --password=\"$MARIADB_ROOT_PASSWORD\"; do sleep 2; done'"
+msgstr "3. V adresáři staré verze: docker compose up -d db a počkejte, až databáze naběhne: docker compose exec db sh -c 'until mysqladmin ping --host=127.0.0.1 --user=root --password=\"$MARIADB_ROOT_PASSWORD\"; do sleep 2; done'"
+
+msgctxt "cutover"
+msgid "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
+msgstr "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
+
+msgctxt "cutover"
+msgid "5. Jen když se krok 4 povedl: docker compose start a výsledky načtěte s vypnutou LaserLigou (jinak by je přepsaly údaje ze souborů). Celý řádek najednou, ať značky odeslání z kroku 4 vrátíte hned (EVO5: lmx/results): docker compose exec -e FEATURE_LIGA=false php sh -c 'rm -f temp/config.cache && php bin/console games:import lmx6/results'; docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s; docker compose exec php rm -f temp/config.cache; docker compose restart php"
+msgstr "5. Jen když se krok 4 povedl: docker compose start a výsledky načtěte s vypnutou LaserLigou (jinak by je přepsaly údaje ze souborů). Celý řádek najednou, ať značky odeslání z kroku 4 vrátíte hned (EVO5: lmx/results): docker compose exec -e FEATURE_LIGA=false php sh -c 'rm -f temp/config.cache && php bin/console games:import lmx6/results'; docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s; docker compose exec php rm -f temp/config.cache; docker compose restart php"
+
+msgctxt "cutover"
+msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
+msgstr "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
