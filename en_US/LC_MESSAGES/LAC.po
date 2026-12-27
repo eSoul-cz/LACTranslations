@@ -2636,3 +2636,7 @@ msgstr "Nobody has edited a game since the move. What else was entered since the
 msgctxt "cutover"
 msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Instalace je nepřidala a opakované spuštění je nepřidá; proč, stojí v logs/db-*.log. Vraťte se zatím ke staré verzi (v její databázi se nic nezměnilo) a pošlete tento výpis s logem vývojářům."
 msgstr "The database lacks columns the new version needs: %s. The installation did not add them and running it again will not; why is in logs/db-*.log. Go back to the old version for now (nothing changed in its database) and send this list with the log to the developers."
+
+msgctxt "cutover"
+msgid "HRY VÝŠE ZŮSTALY BEZ VÝSLEDKŮ, soubor chybí nebo je poškozený: nahrajte ho z konzole znovu a spusťte řádek ještě jednou, nebo pokračujte krokem 6 (zůstanou prázdné a neodešlou se)"
+msgstr "THE GAMES ABOVE HAVE NO RESULTS, their file is missing or damaged: copy it from the console again and run the line once more, or go on with step 6 (they stay empty and are not sent)"
