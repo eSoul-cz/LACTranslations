@@ -947,3 +947,66 @@ msgstr ""
 
 msgid "Postih za použití zbraně"
 msgstr ""
+
+msgid "Hra nebyla nalezena"
+msgstr "Hra nebola nájdená"
+
+msgid "Neplatný herní mód"
+msgstr "Neplatný herný mód"
+
+msgid "Herní mód nebyl nalezen"
+msgstr "Herný mód nebol nájdený"
+
+msgid "Herní mód nepodporuje systém hry (%s)"
+msgstr "Herný mód nepodporuje systém hry (%s)"
+
+msgid "Herní mód není stejného typu jako hra"
+msgstr "Herný mód nie je rovnakého typu ako hra"
+
+msgid "Turnajový zápas se hraje v týmech, hru nelze změnit na sólo"
+msgstr "Turnajový zápas sa hrá v tímoch, hru nie je možné zmeniť na sólo"
+
+msgid "Hra se hrála bez týmů, nelze ji změnit na týmový mód"
+msgstr "Hra sa hrala bez tímov, nie je možné ju zmeniť na tímový mód"
+
+msgid "Skóre nelze spočítat: u hry chybí bodování"
+msgstr "Skóre nie je možné spočítať: pri hre chýba bodovanie"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah"
+msgstr "Skóre nie je možné spočítať: pri hre chýbajú body za zásah"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah spoluhráče"
+msgstr "Skóre nie je možné spočítať: pri hre chýbajú body za zásah spoluhráča"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt"
+msgstr "Skóre nie je možné spočítať: pri hre chýbajú body za smrť"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt od spoluhráče"
+msgstr "Skóre nie je možné spočítať: pri hre chýbajú body za smrť od spoluhráča"
+
+msgid "Skóre nelze spočítat: u hry chybí body za výstřel"
+msgstr "Skóre nie je možné spočítať: pri hre chýbajú body za výstrel"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet životů"
+msgstr "Bonus za prežitie nie je možné spočítať: pri hre chýba počet životov"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet nábojů"
+msgstr "Bonus za prežitie nie je možné spočítať: pri hre chýba počet nábojov"
+
+msgid "Skóre nelze přepočítat: data hry dávají u %d hráčů jiné skóre, než hra má"
+msgstr "Skóre nie je možné prepočítať: dáta hry dávajú pri %d hráčoch iné skóre, než hra má"
+
+msgid "Neplatná skupina"
+msgstr "Neplatná skupina"
+
+msgid "Skupina nebyla nalezena"
+msgstr "Skupina nebola nájdená"
+
+msgid "Hra ještě neskončila"
+msgstr "Hra ešte neskončila"
+
+msgid "Hry právě zapisuje jiná akce, zkuste to prosím znovu"
+msgstr "Hry práve zapisuje iná akcia, skúste to prosím znova"
+
+msgid "Skóre týmů se o %s liší od součtu jejich hráčů a zůstává tak"
+msgstr "Skóre tímov sa o %s líši od súčtu ich hráčov a zostáva tak"

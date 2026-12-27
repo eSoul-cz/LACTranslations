@@ -959,3 +959,66 @@ msgstr ""
 
 msgid "Postih za použití zbraně"
 msgstr ""
+
+msgid "Hra nebyla nalezena"
+msgstr "Game not found"
+
+msgid "Neplatný herní mód"
+msgstr "Invalid game mode"
+
+msgid "Herní mód nebyl nalezen"
+msgstr "Game mode not found"
+
+msgid "Herní mód nepodporuje systém hry (%s)"
+msgstr "The game mode does not support the game's system (%s)"
+
+msgid "Herní mód není stejného typu jako hra"
+msgstr "The game mode is not of the same type as the game"
+
+msgid "Turnajový zápas se hraje v týmech, hru nelze změnit na sólo"
+msgstr "A tournament match is played in teams, the game cannot be made solo"
+
+msgid "Hra se hrála bez týmů, nelze ji změnit na týmový mód"
+msgstr "The game was played without teams, it cannot be changed to a team mode"
+
+msgid "Skóre nelze spočítat: u hry chybí bodování"
+msgstr "The score cannot be counted: the game does not hold its scoring"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah"
+msgstr "The score cannot be counted: the game does not record the points of a hit"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah spoluhráče"
+msgstr "The score cannot be counted: the game does not record the points of a hit on a team mate"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt"
+msgstr "The score cannot be counted: the game does not record the points of a death"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt od spoluhráče"
+msgstr "The score cannot be counted: the game does not record the points of a death by a team mate"
+
+msgid "Skóre nelze spočítat: u hry chybí body za výstřel"
+msgstr "The score cannot be counted: the game does not record the points of a shot"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet životů"
+msgstr "The survival bonus cannot be counted: the game does not record its number of lives"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet nábojů"
+msgstr "The survival bonus cannot be counted: the game does not record its ammo"
+
+msgid "Skóre nelze přepočítat: data hry dávají u %d hráčů jiné skóre, než hra má"
+msgstr "The scores cannot be recalculated: the data of the game give other scores than it has for %d players"
+
+msgid "Neplatná skupina"
+msgstr "Invalid group"
+
+msgid "Skupina nebyla nalezena"
+msgstr "Group not found"
+
+msgid "Hra ještě neskončila"
+msgstr "The game is not finished yet"
+
+msgid "Hry právě zapisuje jiná akce, zkuste to prosím znovu"
+msgstr "Another action is writing games right now, please try again"
+
+msgid "Skóre týmů se o %s liší od součtu jejich hráčů a zůstává tak"
+msgstr "Team scores differ from the sum of their players by %s and stay so"
