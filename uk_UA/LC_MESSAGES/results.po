@@ -973,3 +973,69 @@ msgstr ""
 
 msgid "Postih za použití zbraně"
 msgstr ""
+
+msgid "Hra nebyla nalezena"
+msgstr "Гру не знайдено"
+
+msgid "Neplatný herní mód"
+msgstr "Недійсний режим гри"
+
+msgid "Herní mód nebyl nalezen"
+msgstr "Режим гри не знайдено"
+
+msgid "Herní mód nepodporuje systém hry (%s)"
+msgstr "Режим гри не підтримує систему гри (%s)"
+
+msgid "Herní mód není stejného typu jako hra"
+msgstr "Режим гри не того типу, що й гра"
+
+msgid "Turnajový zápas se hraje v týmech, hru nelze změnit na sólo"
+msgstr "Турнірний матч грають командами, гру не можна зробити сольною"
+
+msgid "Hra se hrála bez týmů, nelze ji změnit na týmový mód"
+msgstr "Гру грали без команд, її не можна змінити на командний режим"
+
+msgid "Skóre nelze spočítat: u hry chybí bodování"
+msgstr "Рахунок не можна порахувати: у гри немає системи балів"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah"
+msgstr "Рахунок не можна порахувати: у гри немає балів за влучання"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah spoluhráče"
+msgstr "Рахунок не можна порахувати: у гри немає балів за влучання в напарника"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt"
+msgstr "Рахунок не можна порахувати: у гри немає балів за смерть"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt od spoluhráče"
+msgstr "Рахунок не можна порахувати: у гри немає балів за смерть від напарника"
+
+msgid "Skóre nelze spočítat: u hry chybí body za výstřel"
+msgstr "Рахунок не можна порахувати: у гри немає балів за постріл"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet životů"
+msgstr "Бонус за виживання не можна порахувати: у гри немає кількості життів"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet nábojů"
+msgstr "Бонус за виживання не можна порахувати: у гри немає кількості набоїв"
+
+msgid "Skóre nelze přepočítat: data hry dávají u %d hráčů jiné skóre, než hra má"
+msgstr "Рахунок не можна перерахувати: дані гри дають інший для %d гравців"
+
+msgid "Neplatná skupina"
+msgstr "Недійсна група"
+
+msgid "Skupina nebyla nalezena"
+msgstr "Групу не знайдено"
+
+msgid "Hra ještě neskončila"
+msgstr "Гра ще не закінчилася"
+
+msgid "Hry právě zapisuje jiná akce, zkuste to prosím znovu"
+msgstr "Інша дія саме записує ігри, спробуйте ще раз"
+
+msgid "Skóre týmů se o %s liší od součtu jejich hráčů a zůstává tak"
+msgstr "Рахунки команд відрізняються від суми гравців на %s і такими залишаються"
+
+msgid "Hra už herní mód má"
+msgstr "Гра вже має режим"

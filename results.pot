@@ -973,3 +973,69 @@ msgstr ""
 
 msgid "Postih za použití zbraně"
 msgstr ""
+
+msgid "Hra nebyla nalezena"
+msgstr ""
+
+msgid "Neplatný herní mód"
+msgstr ""
+
+msgid "Herní mód nebyl nalezen"
+msgstr ""
+
+msgid "Herní mód nepodporuje systém hry (%s)"
+msgstr ""
+
+msgid "Herní mód není stejného typu jako hra"
+msgstr ""
+
+msgid "Turnajový zápas se hraje v týmech, hru nelze změnit na sólo"
+msgstr ""
+
+msgid "Hra se hrála bez týmů, nelze ji změnit na týmový mód"
+msgstr ""
+
+msgid "Skóre nelze spočítat: u hry chybí bodování"
+msgstr ""
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah"
+msgstr ""
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah spoluhráče"
+msgstr ""
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt"
+msgstr ""
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt od spoluhráče"
+msgstr ""
+
+msgid "Skóre nelze spočítat: u hry chybí body za výstřel"
+msgstr ""
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet životů"
+msgstr ""
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet nábojů"
+msgstr ""
+
+msgid "Skóre nelze přepočítat: data hry dávají u %d hráčů jiné skóre, než hra má"
+msgstr ""
+
+msgid "Neplatná skupina"
+msgstr ""
+
+msgid "Skupina nebyla nalezena"
+msgstr ""
+
+msgid "Hra ještě neskončila"
+msgstr ""
+
+msgid "Hry právě zapisuje jiná akce, zkuste to prosím znovu"
+msgstr ""
+
+msgid "Skóre týmů se o %s liší od součtu jejich hráčů a zůstává tak"
+msgstr ""
+
+msgid "Hra už herní mód má"
+msgstr ""

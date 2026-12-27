@@ -959,3 +959,69 @@ msgstr ""
 
 msgid "Postih za použití zbraně"
 msgstr ""
+
+msgid "Hra nebyla nalezena"
+msgstr "Spiel nicht gefunden"
+
+msgid "Neplatný herní mód"
+msgstr "Ungültiger Spielmodus"
+
+msgid "Herní mód nebyl nalezen"
+msgstr "Spielmodus nicht gefunden"
+
+msgid "Herní mód nepodporuje systém hry (%s)"
+msgstr "Der Spielmodus unterstützt das System des Spiels nicht (%s)"
+
+msgid "Herní mód není stejného typu jako hra"
+msgstr "Der Spielmodus ist nicht vom gleichen Typ wie das Spiel"
+
+msgid "Turnajový zápas se hraje v týmech, hru nelze změnit na sólo"
+msgstr "Ein Turnierspiel wird in Teams gespielt, das Spiel kann nicht auf Solo geändert werden"
+
+msgid "Hra se hrála bez týmů, nelze ji změnit na týmový mód"
+msgstr "Das Spiel wurde ohne Teams gespielt, es kann nicht auf einen Teammodus geändert werden"
+
+msgid "Skóre nelze spočítat: u hry chybí bodování"
+msgstr "Die Punktzahl kann nicht berechnet werden: beim Spiel fehlt die Punktewertung"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah"
+msgstr "Die Punktzahl kann nicht berechnet werden: beim Spiel fehlen die Punkte für einen Treffer"
+
+msgid "Skóre nelze spočítat: u hry chybí body za zásah spoluhráče"
+msgstr "Die Punktzahl kann nicht berechnet werden: beim Spiel fehlen die Punkte für einen Treffer auf einen Mitspieler"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt"
+msgstr "Die Punktzahl kann nicht berechnet werden: beim Spiel fehlen die Punkte für einen Tod"
+
+msgid "Skóre nelze spočítat: u hry chybí body za smrt od spoluhráče"
+msgstr "Die Punktzahl kann nicht berechnet werden: beim Spiel fehlen die Punkte für einen Tod durch einen Mitspieler"
+
+msgid "Skóre nelze spočítat: u hry chybí body za výstřel"
+msgstr "Die Punktzahl kann nicht berechnet werden: beim Spiel fehlen die Punkte für einen Schuss"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet životů"
+msgstr "Der Überlebensbonus kann nicht berechnet werden: beim Spiel fehlt die Anzahl der Leben"
+
+msgid "Bonus za přežití nelze spočítat: u hry chybí počet nábojů"
+msgstr "Der Überlebensbonus kann nicht berechnet werden: beim Spiel fehlt die Munitionsmenge"
+
+msgid "Skóre nelze přepočítat: data hry dávají u %d hráčů jiné skóre, než hra má"
+msgstr "Die Punktzahlen können nicht neu berechnet werden: die Spieldaten ergeben bei %d Spielern andere Werte als gespeichert"
+
+msgid "Neplatná skupina"
+msgstr "Ungültige Gruppe"
+
+msgid "Skupina nebyla nalezena"
+msgstr "Gruppe nicht gefunden"
+
+msgid "Hra ještě neskončila"
+msgstr "Das Spiel ist noch nicht beendet"
+
+msgid "Hry právě zapisuje jiná akce, zkuste to prosím znovu"
+msgstr "Gerade schreibt eine andere Aktion Spiele, bitte versuchen Sie es erneut"
+
+msgid "Skóre týmů se o %s liší od součtu jejich hráčů a zůstává tak"
+msgstr "Die Teampunkte weichen um %s von der Summe ihrer Spieler ab und bleiben so"
+
+msgid "Hra už herní mód má"
+msgstr "Das Spiel hat bereits einen Spielmodus"
