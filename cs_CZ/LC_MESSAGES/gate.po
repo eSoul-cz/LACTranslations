@@ -365,7 +365,7 @@ msgctxt "screens"
 msgid "Skryté výsledky"
 msgstr "Skryté výsledky"
 
-msgid "Výsledky jsou tajemnství"
+msgid "Výsledky jsou tajemství"
 msgstr "Výsledky jsou tajemství"
 
 msgctxt "live"
@@ -551,3 +551,37 @@ msgstr "ukončuje sérii"
 msgctxt "live"
 msgid "Poslední minuta!"
 msgstr "Poslední minuta!"
+
+msgid "Řekne vám je obsluha."
+msgstr "Řekne vám je obsluha."
+
+msgid "PŘÍSNĚ TAJNÉ"
+msgstr "PŘÍSNĚ TAJNÉ"
+
+msgctxt "settings.hidden"
+msgid "Měnící se čísla, po chvíli zpráva"
+msgstr "Měnící se čísla, po chvíli zpráva"
+
+msgctxt "settings.hidden"
+msgid "Měnící se čísla se zprávou hned"
+msgstr "Měnící se čísla se zprávou hned"
+
+msgctxt "settings.hidden"
+msgid "Stupně vítězů s otazníky"
+msgstr "Stupně vítězů s otazníky"
+
+msgctxt "settings.hidden"
+msgid "Přísně tajné"
+msgstr "Přísně tajné"
+
+msgctxt "settings"
+msgid "Obrazovka při skrytých výsledcích"
+msgstr "Obrazovka při skrytých výsledcích"
+
+msgctxt "settings"
+msgid "Za kolik sekund se přes čísla ukáže zpráva"
+msgstr "Za kolik sekund se přes čísla ukáže zpráva"
+
+msgctxt "settings"
+msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
+msgstr "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
