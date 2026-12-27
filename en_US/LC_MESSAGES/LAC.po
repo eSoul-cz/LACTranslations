@@ -2460,3 +2460,7 @@ msgstr "Vest service records"
 msgctxt "cutover"
 msgid "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
 msgstr "Background images of the print are missing. After the move upload them again in the print settings (from the old application code), or printing with that style fails:"
+
+msgctxt "cutover"
+msgid "--mode-mapping se liší od LAC_MODE_MAPPING (%s), ze kterého bude číst import."
+msgstr "--mode-mapping differs from LAC_MODE_MAPPING (%s), which the import will read."

@@ -2470,3 +2470,7 @@ msgstr "Servisní záznamy vest"
 msgctxt "cutover"
 msgid "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
 msgstr "Chybí soubory pozadí tisku. Po převodu je nahrajte v Nastavení tisku (ze starého kódu aplikace), jinak tisk s tímto stylem skončí chybou:"
+
+msgctxt "cutover"
+msgid "--mode-mapping se liší od LAC_MODE_MAPPING (%s), ze kterého bude číst import."
+msgstr "--mode-mapping se liší od LAC_MODE_MAPPING (%s), ze kterého bude číst import."
