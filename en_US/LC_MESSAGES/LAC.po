@@ -2530,20 +2530,12 @@ msgid "Stará verze nedostane ani tohle, co nikdo nezadával: %s."
 msgstr "The old version does not get these either, which nobody typed in: %s."
 
 msgctxt "cutover"
-msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s"
-msgstr "4. There too, load the file from the directory of the new version into the old database: docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /path/to/new/version/%s"
-
-msgctxt "cutover"
 msgid "%s: %d her se lišilo od staré databáze, převedl jsem je znovu."
 msgstr "%s: %d games differed from the old database, they were moved again."
 
 msgctxt "cutover"
 msgid "%s: %d her bylo po převodu ve staré databázi smazáno. Vyprázdněte databázi nové verze a nahrajte kopii znovu."
 msgstr "%s: %d games were deleted from the old database after they were moved. Empty the database of the new version and load the copy again."
-
-msgctxt "cutover"
-msgid "Nová aplikace ještě běží: hry, které teď ještě uloží, v souboru nebudou. Před návratem ji zastavte a spusťte tento příkaz znovu."
-msgstr "The new application is still running: games it stores from now on are not in the file. Stop it before going back and run this command again."
 
 msgctxt "cutover"
 msgid "Nová aplikace ještě běží (další spojení k databázi: %d), seznam her by nebyl úplný. Zastavte ji (docker compose stop web php) a spusťte: docker compose run --rm --entrypoint php php bin/console games:way-back. Jen k nahlédnutí přidejte --while-running."
@@ -2594,9 +2586,49 @@ msgid "%s: her hraných v nové verzi, které zůstávají, jak je má: %d."
 msgstr "%s: games played in the new version that stay as it has them: %d."
 
 msgctxt "cutover"
-msgid "5. Jen když se krok 4 povedl: docker compose start a výsledky načtěte s vypnutou LaserLigou (jinak by je přepsaly údaje ze souborů). Celý řádek najednou, ať značky odeslání z kroku 4 vrátíte hned (EVO5: lmx/results): docker compose exec -e FEATURE_LIGA=false php sh -c 'rm -f temp/config.cache && php bin/console games:import lmx6/results'; docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /cesta/k/nové/verzi/%s; docker compose exec php rm -f temp/config.cache; docker compose restart php"
-msgstr "5. Only if step 4 succeeded: docker compose start, then import the results with LaserLiga off (or the data read from the files would overwrite it). The whole line at once, so that the sent marks of step 4 are put back right away (EVO5: lmx/results): docker compose exec -e FEATURE_LIGA=false php sh -c 'rm -f temp/config.cache && php bin/console games:import lmx6/results'; docker compose exec -T db sh -c 'exec mysql --user=root --password=\"$MARIADB_ROOT_PASSWORD\" lac' < /path/to/new/version/%s; docker compose exec php rm -f temp/config.cache; docker compose restart php"
-
-msgctxt "cutover"
 msgid "V databázi chybí sloupce, které nová verze potřebuje: %s. Vyprázdněte databázi nové verze, vymažte Redis a nahrajte kopii znovu."
 msgstr "The database lacks columns the new version needs: %s. Empty the database of the new version, clear Redis and load the copy again."
+
+msgctxt "cutover"
+msgid "Jen k nahlédnutí, soubor pro starou verzi se nezapsal. Her v nové databázi: %d, od zkopírování databáze: %d."
+msgstr "Only a look, the file for the old version was not written. Games in the new database: %d, since the database was copied: %d."
+
+msgctxt "cutover"
+msgid "/cesta/k/nové/verzi/"
+msgstr "/path/to/new/version/"
+
+msgctxt "cutover"
+msgid "4. Tamtéž nahrajte soubor z adresáře nové verze do staré databáze: %s"
+msgstr "4. There too, load the file from the directory of the new version into the old database: %s"
+
+msgctxt "cutover"
+msgid "5. Jen když se krok 4 povedl. Stará aplikace zůstává zastavená, ať nic neodešle, a výsledky se načtou s vypnutou LaserLigou, ať je nepřepíší údaje ze souborů (EVO5: lmx/results): %s"
+msgstr "5. Only if step 4 succeeded. The old application stays stopped, so that it sends nothing, and the results are read with LaserLiga off, so that the data of the files does not overwrite it (EVO5: lmx/results): %s"
+
+msgctxt "cutover"
+msgid "IMPORT SE POVEDL, pokračujte krokem 6"
+msgstr "IMPORT OK, go on with step 6"
+
+msgctxt "cutover"
+msgid "IMPORT SELHAL, aplikaci nespouštějte: opravte chybu výše a spusťte řádek znovu"
+msgstr "IMPORT FAILED, do not start the application: fix the error above and run the line again"
+
+msgctxt "cutover"
+msgid "6. Jen po úspěšném importu vraťte značky odeslání (import je smazal) a teprve potom aplikaci spusťte: %s"
+msgstr "6. Only after a successful import, put the sent marks back (the import removed them) and only then start the application: %s"
+
+msgctxt "cutover"
+msgid "HOTOVO, stará verze běží"
+msgstr "DONE, the old version runs"
+
+msgctxt "cutover"
+msgid "NÁVRAT SELHAL, opravte chybu výše a spusťte řádek znovu"
+msgstr "GOING BACK FAILED, fix the error above and run the line again"
+
+msgctxt "cutover"
+msgid "Selže-li v kroku 5 stejný soubor i podruhé, poznamenejte si ho (jeho hra zůstane ve staré verzi prázdná) a pokračujte krokem 6."
+msgstr "Where the same file fails in step 5 a second time, note it down (its game stays empty in the old version) and go on with step 6."
+
+msgctxt "cutover"
+msgid "Nová aplikace ještě běží: před návratem ji zastavte a spusťte tento příkaz znovu."
+msgstr "The new application is still running: stop it before going back and run this command again."
