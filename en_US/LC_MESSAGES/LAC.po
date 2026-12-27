@@ -2455,7 +2455,7 @@ msgstr "Variation types of game modes"
 
 msgctxt "cutover"
 msgid "Vlastní úpravy módů"
-msgstr "Changes of catalogue modes"
+msgstr "The installation's own changes to the modes"
 
 msgctxt "cutover"
 msgid "Propojené účty hráčů"
@@ -2543,7 +2543,7 @@ msgstr "4. There too, load the file from the directory of the new version into t
 
 msgctxt "cutover"
 msgid "%s: %d her se lišilo od staré databáze, převedl jsem je znovu."
-msgstr "%s: %d games differed from the old database, moved them again."
+msgstr "%s: %d games differed from the old database, they were moved again."
 
 msgctxt "cutover"
 msgid "%s: %d her bylo po převodu ve staré databázi smazáno. Vyprázdněte databázi nové verze a nahrajte kopii znovu."
