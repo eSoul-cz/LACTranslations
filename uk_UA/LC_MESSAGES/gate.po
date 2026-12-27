@@ -365,8 +365,8 @@ msgctxt "screens"
 msgid "Skryté výsledky"
 msgstr "Приховані результати"
 
-msgid "Výsledky jsou tajemnství"
-msgstr "Результати залишаються загадкою"
+msgid "Výsledky jsou tajemství"
+msgstr "Результати залишаються таємницею"
 
 msgctxt "live"
 msgid "Vstup do arény"
@@ -551,3 +551,37 @@ msgstr "перериває серію гравця"
 msgctxt "live"
 msgid "Poslední minuta!"
 msgstr "Остання хвилина!"
+
+msgid "Řekne vám je obsluha."
+msgstr "Вам їх повідомить персонал."
+
+msgid "PŘÍSNĚ TAJNÉ"
+msgstr "ЦІЛКОМ ТАЄМНО"
+
+msgctxt "settings.hidden"
+msgid "Měnící se čísla, po chvíli zpráva"
+msgstr "Числа, що змінюються, потім повідомлення"
+
+msgctxt "settings.hidden"
+msgid "Měnící se čísla se zprávou hned"
+msgstr "Числа, що змінюються, з повідомленням одразу"
+
+msgctxt "settings.hidden"
+msgid "Stupně vítězů s otazníky"
+msgstr "П'єдестал зі знаками запитання"
+
+msgctxt "settings.hidden"
+msgid "Přísně tajné"
+msgstr "Цілком таємно"
+
+msgctxt "settings"
+msgid "Obrazovka při skrytých výsledcích"
+msgstr "Екран прихованих результатів"
+
+msgctxt "settings"
+msgid "Za kolik sekund se přes čísla ukáže zpráva"
+msgstr "Через скільки секунд повідомлення з'явиться поверх чисел"
+
+msgctxt "settings"
+msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
+msgstr "Для першого екрана. Повідомлення з'явиться, лише якщо екран залишається активним довше."

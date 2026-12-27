@@ -365,8 +365,8 @@ msgctxt "screens"
 msgid "Skryté výsledky"
 msgstr "Resultados ocultos"
 
-msgid "Výsledky jsou tajemnství"
-msgstr "Los resultados son un misterio"
+msgid "Výsledky jsou tajemství"
+msgstr "Los resultados son secretos"
 
 msgctxt "live"
 msgid "Vstup do arény"
@@ -551,3 +551,37 @@ msgstr "corta la racha de"
 msgctxt "live"
 msgid "Poslední minuta!"
 msgstr "¡Último minuto!"
+
+msgid "Řekne vám je obsluha."
+msgstr "El personal os los dirá."
+
+msgid "PŘÍSNĚ TAJNÉ"
+msgstr "ALTO SECRETO"
+
+msgctxt "settings.hidden"
+msgid "Měnící se čísla, po chvíli zpráva"
+msgstr "Números cambiantes y luego el mensaje"
+
+msgctxt "settings.hidden"
+msgid "Měnící se čísla se zprávou hned"
+msgstr "Números cambiantes con el mensaje desde el principio"
+
+msgctxt "settings.hidden"
+msgid "Stupně vítězů s otazníky"
+msgstr "Podio con signos de interrogación"
+
+msgctxt "settings.hidden"
+msgid "Přísně tajné"
+msgstr "Alto secreto"
+
+msgctxt "settings"
+msgid "Obrazovka při skrytých výsledcích"
+msgstr "Pantalla para resultados ocultos"
+
+msgctxt "settings"
+msgid "Za kolik sekund se přes čísla ukáže zpráva"
+msgstr "Segundos hasta que aparece el mensaje sobre los números"
+
+msgctxt "settings"
+msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
+msgstr "Para la primera pantalla. El mensaje solo aparece si la pantalla sigue activa más tiempo."
