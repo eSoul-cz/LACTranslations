@@ -952,3 +952,6 @@ msgstr "Otra acción está guardando partidas en este momento, inténtelo de nue
 
 msgid "Skóre týmů se o %s liší od součtu jejich hráčů a zůstává tak"
 msgstr "Las puntuaciones de los equipos difieren de la suma de sus jugadores en %s y se mantienen así"
+
+msgid "Hra už herní mód má"
+msgstr "La partida ya tiene un modo de juego"
