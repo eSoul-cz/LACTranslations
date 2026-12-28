@@ -2078,3 +2078,229 @@ msgstr "Зброя / оптика"
 msgctxt "packs"
 msgid "Jiné"
 msgstr "Інше"
+
+msgid "Skill"
+msgstr "Скіл"
+
+msgid "Skóre"
+msgstr "Рахунок"
+
+msgctxt "cutover"
+msgid "Lidé ve skupinách"
+msgstr "Люди в групах"
+
+msgctxt "cutover"
+msgid "Nepřevzaté skupiny převezme po zapnutí příkaz groups:migrate."
+msgstr "Неперенесені групи перенесе після увімкнення команда groups:migrate."
+
+msgctxt "cutover"
+msgid "Převzaté skupiny: %d"
+msgstr "Перенесено груп: %d"
+
+msgctxt "cutover"
+msgid "Převzetí skupin"
+msgstr "Перенесення груп"
+
+msgctxt "cutover"
+msgid "Připravené hry skupin"
+msgstr "Підготовлені ігри груп"
+
+msgctxt "cutover"
+msgid "Skupina %d (%s) se nepřevzala: %s"
+msgstr "Групу %d (%s) не перенесено: %s"
+
+msgctxt "cutover"
+msgid "Skupina %s: her bez hráčů ze skupiny je %d, jejich hráče a platby doplňte ve skupině."
+msgstr "Група %s: ігор без гравців із групи — %d, додайте їхніх гравців і платежі в групі."
+
+msgctxt "cutover"
+msgid "Tato databáze už byla převedena a zkontrolována %s. Hry neměním."
+msgstr "Цю базу даних уже перетворено й перевірено %s. Ігри не змінюю."
+
+msgctxt "cutover"
+msgid "Týmy ve skupinách"
+msgstr "Команди в групах"
+
+msgctxt "cutover"
+msgid "Zaplacené hry ve skupinách"
+msgstr "Оплачені ігри в групах"
+
+msgctxt "groups"
+msgid "Body"
+msgstr "Очки"
+
+msgctxt "groups"
+msgid "Hra se právě ukládá, zkuste to znovu."
+msgstr "Гра саме зберігається, спробуйте ще раз."
+
+msgctxt "groups"
+msgid "Hra už do skupiny patří."
+msgstr "Гра вже належить до групи."
+
+msgctxt "groups"
+msgid "Hry"
+msgstr "Ігри"
+
+msgctxt "groups"
+msgid "Hráči"
+msgstr "Гравці"
+
+msgctxt "groups"
+msgid "Jeden člověk nemůže ve hře hrát dvakrát."
+msgstr "Одна людина не може грати в грі двічі."
+
+msgctxt "groups"
+msgid "Kdo už hrál, ve skupině zůstává."
+msgstr "Хто вже грав, залишається в групі."
+
+msgctxt "groups"
+msgid "Kdo už platil, ve skupině zůstává."
+msgstr "Хто вже платив, залишається в групі."
+
+msgctxt "groups"
+msgid "Na této vestě ve hře nikdo nehrál."
+msgstr "У цьому жилеті в грі ніхто не грав."
+
+msgctxt "groups"
+msgid "Nejde sloučit člověka se sebou."
+msgstr "Не можна об’єднати людину з нею самою."
+
+msgctxt "groups"
+msgid "Nenalezeno"
+msgstr "Не знайдено"
+
+msgctxt "groups"
+msgid "Není z koho sestavit hru."
+msgstr "Немає з кого скласти гру."
+
+msgctxt "groups"
+msgid "Neplatná hodnota: %s"
+msgstr "Недійсне значення: %s"
+
+msgctxt "groups"
+msgid "Neplatné označení zaplacených her."
+msgstr "Недійсне позначення оплачених ігор."
+
+msgctxt "groups"
+msgid "Neplatné zadání rozdělení."
+msgstr "Недійсні параметри поділу."
+
+msgctxt "groups"
+msgid "Někdo z vybraných do skupiny nepatří."
+msgstr "Хтось із вибраних не належить до групи."
+
+msgctxt "groups"
+msgid "Oba hráli v jedné hře, jsou to dva lidé."
+msgstr "Обоє грали в одній грі, це дві людини."
+
+msgctxt "groups"
+msgid "Obsluha to mezitím změnila, platí její verze."
+msgstr "Персонал тим часом це змінив, чинна його версія."
+
+msgctxt "groups"
+msgid "Platby se mezitím změnily."
+msgstr "Платежі тим часом змінилися."
+
+msgctxt "groups"
+msgid "Pořadí skupiny"
+msgstr "Рейтинг групи"
+
+msgctxt "groups"
+msgid "Prohry"
+msgstr "Поразки"
+
+msgctxt "groups"
+msgid "Remízy"
+msgstr "Нічиї"
+
+msgctxt "groups"
+msgid "Skill je průměr na hru"
+msgstr "Скіл — це середнє за гру"
+
+msgctxt "groups"
+msgid "Skupina je v archivu."
+msgstr "Група в архіві."
+
+msgctxt "groups"
+msgid "Skupina se od sloučení změnila, sloučení teď vrátit nejde."
+msgstr "Група змінилася після об’єднання, його вже не можна скасувати."
+
+msgctxt "groups"
+msgid "Skupina zatím nemá žádné výsledky."
+msgstr "Група поки не має результатів."
+
+msgctxt "groups"
+msgid "Takové jméno už ve skupině je."
+msgstr "Таке ім’я вже є в групі."
+
+msgctxt "groups"
+msgid "Takový tým ve skupině nehraje."
+msgstr "Такої команди в групі немає."
+
+msgctxt "groups"
+msgid "Tato skupina už na tabletu není."
+msgstr "Цієї групи вже немає на планшеті."
+
+msgctxt "groups"
+msgid "Tento tablet LAC nezná."
+msgstr "LAC не знає цього планшета."
+
+msgctxt "groups"
+msgid "Tento účet už má ve skupině někdo jiný."
+msgstr "Цей обліковий запис у групі вже має хтось інший."
+
+msgctxt "groups"
+msgid "Tohle upraví jen obsluha."
+msgstr "Це може змінити лише персонал."
+
+msgctxt "groups"
+msgid "Toto rozdělení už vrátit nejde."
+msgstr "Цей поділ уже не можна скасувати."
+
+msgctxt "groups"
+msgid "Toto sloučení už vrátit nejde."
+msgstr "Це об’єднання вже не можна скасувати."
+
+msgctxt "groups"
+msgid "Tým"
+msgstr "Команда"
+
+msgctxt "groups"
+msgid "Tým %d"
+msgstr "Команда %d"
+
+msgctxt "groups"
+msgid "Tým už nehraje."
+msgstr "Команда вже не грає."
+
+msgctxt "groups"
+msgid "Týmy"
+msgstr "Команди"
+
+msgctxt "groups"
+msgid "Ve hře musí být lidé ze skupiny, každý jednou."
+msgstr "У грі мають бути люди з групи, кожен один раз."
+
+msgctxt "groups"
+msgid "Výhry"
+msgstr "Перемоги"
+
+msgctxt "groups"
+msgid "Výsledky na LaserLize"
+msgstr "Результати на LaserLiga"
+
+msgctxt "groups"
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr "Введіть ім’я (щонайбільше %d символів)."
+
+msgctxt "groups"
+msgid "Zadejte jméno tabletu."
+msgstr "Введіть назву планшета."
+
+msgctxt "groups"
+msgid "Zadejte název skupiny."
+msgstr "Введіть назву групи."
+
+msgctxt "groups.points"
+msgid "b."
+msgstr "б."

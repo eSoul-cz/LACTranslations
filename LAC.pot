@@ -2650,3 +2650,229 @@ msgstr ""
 msgctxt "cutover"
 msgid "HRY VÝŠE ZŮSTALY BEZ VÝSLEDKŮ, soubor chybí nebo je poškozený: nahrajte ho z konzole znovu a spusťte řádek ještě jednou, nebo pokračujte krokem 6 (zůstanou prázdné a neodešlou se)"
 msgstr ""
+
+msgid "Skill"
+msgstr ""
+
+msgid "Skóre"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Lidé ve skupinách"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Nepřevzaté skupiny převezme po zapnutí příkaz groups:migrate."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Převzaté skupiny: %d"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Převzetí skupin"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Připravené hry skupin"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Skupina %d (%s) se nepřevzala: %s"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Skupina %s: her bez hráčů ze skupiny je %d, jejich hráče a platby doplňte ve skupině."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Tato databáze už byla převedena a zkontrolována %s. Hry neměním."
+msgstr ""
+
+msgctxt "cutover"
+msgid "Týmy ve skupinách"
+msgstr ""
+
+msgctxt "cutover"
+msgid "Zaplacené hry ve skupinách"
+msgstr ""
+
+msgctxt "groups"
+msgid "Body"
+msgstr ""
+
+msgctxt "groups"
+msgid "Hra se právě ukládá, zkuste to znovu."
+msgstr ""
+
+msgctxt "groups"
+msgid "Hra už do skupiny patří."
+msgstr ""
+
+msgctxt "groups"
+msgid "Hry"
+msgstr ""
+
+msgctxt "groups"
+msgid "Hráči"
+msgstr ""
+
+msgctxt "groups"
+msgid "Jeden člověk nemůže ve hře hrát dvakrát."
+msgstr ""
+
+msgctxt "groups"
+msgid "Kdo už hrál, ve skupině zůstává."
+msgstr ""
+
+msgctxt "groups"
+msgid "Kdo už platil, ve skupině zůstává."
+msgstr ""
+
+msgctxt "groups"
+msgid "Na této vestě ve hře nikdo nehrál."
+msgstr ""
+
+msgctxt "groups"
+msgid "Nejde sloučit člověka se sebou."
+msgstr ""
+
+msgctxt "groups"
+msgid "Nenalezeno"
+msgstr ""
+
+msgctxt "groups"
+msgid "Není z koho sestavit hru."
+msgstr ""
+
+msgctxt "groups"
+msgid "Neplatná hodnota: %s"
+msgstr ""
+
+msgctxt "groups"
+msgid "Neplatné označení zaplacených her."
+msgstr ""
+
+msgctxt "groups"
+msgid "Neplatné zadání rozdělení."
+msgstr ""
+
+msgctxt "groups"
+msgid "Někdo z vybraných do skupiny nepatří."
+msgstr ""
+
+msgctxt "groups"
+msgid "Oba hráli v jedné hře, jsou to dva lidé."
+msgstr ""
+
+msgctxt "groups"
+msgid "Obsluha to mezitím změnila, platí její verze."
+msgstr ""
+
+msgctxt "groups"
+msgid "Platby se mezitím změnily."
+msgstr ""
+
+msgctxt "groups"
+msgid "Pořadí skupiny"
+msgstr ""
+
+msgctxt "groups"
+msgid "Prohry"
+msgstr ""
+
+msgctxt "groups"
+msgid "Remízy"
+msgstr ""
+
+msgctxt "groups"
+msgid "Skill je průměr na hru"
+msgstr ""
+
+msgctxt "groups"
+msgid "Skupina je v archivu."
+msgstr ""
+
+msgctxt "groups"
+msgid "Skupina se od sloučení změnila, sloučení teď vrátit nejde."
+msgstr ""
+
+msgctxt "groups"
+msgid "Skupina zatím nemá žádné výsledky."
+msgstr ""
+
+msgctxt "groups"
+msgid "Takové jméno už ve skupině je."
+msgstr ""
+
+msgctxt "groups"
+msgid "Takový tým ve skupině nehraje."
+msgstr ""
+
+msgctxt "groups"
+msgid "Tato skupina už na tabletu není."
+msgstr ""
+
+msgctxt "groups"
+msgid "Tento tablet LAC nezná."
+msgstr ""
+
+msgctxt "groups"
+msgid "Tento účet už má ve skupině někdo jiný."
+msgstr ""
+
+msgctxt "groups"
+msgid "Tohle upraví jen obsluha."
+msgstr ""
+
+msgctxt "groups"
+msgid "Toto rozdělení už vrátit nejde."
+msgstr ""
+
+msgctxt "groups"
+msgid "Toto sloučení už vrátit nejde."
+msgstr ""
+
+msgctxt "groups"
+msgid "Tým"
+msgstr ""
+
+msgctxt "groups"
+msgid "Tým %d"
+msgstr ""
+
+msgctxt "groups"
+msgid "Tým už nehraje."
+msgstr ""
+
+msgctxt "groups"
+msgid "Týmy"
+msgstr ""
+
+msgctxt "groups"
+msgid "Ve hře musí být lidé ze skupiny, každý jednou."
+msgstr ""
+
+msgctxt "groups"
+msgid "Výhry"
+msgstr ""
+
+msgctxt "groups"
+msgid "Výsledky na LaserLize"
+msgstr ""
+
+msgctxt "groups"
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr ""
+
+msgctxt "groups"
+msgid "Zadejte jméno tabletu."
+msgstr ""
+
+msgctxt "groups"
+msgid "Zadejte název skupiny."
+msgstr ""
+
+msgctxt "groups.points"
+msgid "b."
+msgstr ""

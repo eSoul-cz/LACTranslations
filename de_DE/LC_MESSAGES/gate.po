@@ -585,3 +585,7 @@ msgstr "Sekunden, bis die Meldung über den Zahlen erscheint"
 msgctxt "settings"
 msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
 msgstr "Gilt für den ersten Bildschirm. Die Meldung erscheint nur, wenn der Bildschirm länger aktiv bleibt."
+
+msgctxt "screens"
+msgid "Pořadí skupiny"
+msgstr "Rangliste der Gruppe"

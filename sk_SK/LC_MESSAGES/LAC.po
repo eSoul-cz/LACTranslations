@@ -2078,3 +2078,229 @@ msgstr "Zbraň / optika"
 msgctxt "packs"
 msgid "Jiné"
 msgstr "Iné"
+
+msgid "Skill"
+msgstr "Skill"
+
+msgid "Skóre"
+msgstr "Skóre"
+
+msgctxt "cutover"
+msgid "Lidé ve skupinách"
+msgstr "Ľudia v skupinách"
+
+msgctxt "cutover"
+msgid "Nepřevzaté skupiny převezme po zapnutí příkaz groups:migrate."
+msgstr "Neprevzaté skupiny prevezme po zapnutí príkaz groups:migrate."
+
+msgctxt "cutover"
+msgid "Převzaté skupiny: %d"
+msgstr "Prevzaté skupiny: %d"
+
+msgctxt "cutover"
+msgid "Převzetí skupin"
+msgstr "Prevzatie skupín"
+
+msgctxt "cutover"
+msgid "Připravené hry skupin"
+msgstr "Pripravené hry skupín"
+
+msgctxt "cutover"
+msgid "Skupina %d (%s) se nepřevzala: %s"
+msgstr "Skupina %d (%s) sa neprevzala: %s"
+
+msgctxt "cutover"
+msgid "Skupina %s: her bez hráčů ze skupiny je %d, jejich hráče a platby doplňte ve skupině."
+msgstr "Skupina %s: hier bez hráčov zo skupiny je %d, ich hráčov a platby doplňte v skupine."
+
+msgctxt "cutover"
+msgid "Tato databáze už byla převedena a zkontrolována %s. Hry neměním."
+msgstr "Táto databáza už bola prevedená a skontrolovaná %s. Hry nemením."
+
+msgctxt "cutover"
+msgid "Týmy ve skupinách"
+msgstr "Tímy v skupinách"
+
+msgctxt "cutover"
+msgid "Zaplacené hry ve skupinách"
+msgstr "Zaplatené hry v skupinách"
+
+msgctxt "groups"
+msgid "Body"
+msgstr "Body"
+
+msgctxt "groups"
+msgid "Hra se právě ukládá, zkuste to znovu."
+msgstr "Hra sa práve ukladá, skúste to znova."
+
+msgctxt "groups"
+msgid "Hra už do skupiny patří."
+msgstr "Hra už do skupiny patrí."
+
+msgctxt "groups"
+msgid "Hry"
+msgstr "Hry"
+
+msgctxt "groups"
+msgid "Hráči"
+msgstr "Hráči"
+
+msgctxt "groups"
+msgid "Jeden člověk nemůže ve hře hrát dvakrát."
+msgstr "Jeden človek nemôže v hre hrať dvakrát."
+
+msgctxt "groups"
+msgid "Kdo už hrál, ve skupině zůstává."
+msgstr "Kto už hral, v skupine zostáva."
+
+msgctxt "groups"
+msgid "Kdo už platil, ve skupině zůstává."
+msgstr "Kto už platil, v skupine zostáva."
+
+msgctxt "groups"
+msgid "Na této vestě ve hře nikdo nehrál."
+msgstr "Na tejto veste v hre nikto nehral."
+
+msgctxt "groups"
+msgid "Nejde sloučit člověka se sebou."
+msgstr "Nejde zlúčiť človeka so sebou."
+
+msgctxt "groups"
+msgid "Nenalezeno"
+msgstr "Nenájdené"
+
+msgctxt "groups"
+msgid "Není z koho sestavit hru."
+msgstr "Nie je z koho zostaviť hru."
+
+msgctxt "groups"
+msgid "Neplatná hodnota: %s"
+msgstr "Neplatná hodnota: %s"
+
+msgctxt "groups"
+msgid "Neplatné označení zaplacených her."
+msgstr "Neplatné označenie zaplatených hier."
+
+msgctxt "groups"
+msgid "Neplatné zadání rozdělení."
+msgstr "Neplatné zadanie rozdelenia."
+
+msgctxt "groups"
+msgid "Někdo z vybraných do skupiny nepatří."
+msgstr "Niekto z vybraných do skupiny nepatrí."
+
+msgctxt "groups"
+msgid "Oba hráli v jedné hře, jsou to dva lidé."
+msgstr "Obaja hrali v jednej hre, sú to dvaja ľudia."
+
+msgctxt "groups"
+msgid "Obsluha to mezitím změnila, platí její verze."
+msgstr "Obsluha to medzitým zmenila, platí jej verzia."
+
+msgctxt "groups"
+msgid "Platby se mezitím změnily."
+msgstr "Platby sa medzitým zmenili."
+
+msgctxt "groups"
+msgid "Pořadí skupiny"
+msgstr "Poradie skupiny"
+
+msgctxt "groups"
+msgid "Prohry"
+msgstr "Prehry"
+
+msgctxt "groups"
+msgid "Remízy"
+msgstr "Remízy"
+
+msgctxt "groups"
+msgid "Skill je průměr na hru"
+msgstr "Skill je priemer na hru"
+
+msgctxt "groups"
+msgid "Skupina je v archivu."
+msgstr "Skupina je v archíve."
+
+msgctxt "groups"
+msgid "Skupina se od sloučení změnila, sloučení teď vrátit nejde."
+msgstr "Skupina sa od zlúčenia zmenila, zlúčenie už vrátiť nejde."
+
+msgctxt "groups"
+msgid "Skupina zatím nemá žádné výsledky."
+msgstr "Skupina zatiaľ nemá žiadne výsledky."
+
+msgctxt "groups"
+msgid "Takové jméno už ve skupině je."
+msgstr "Takéto meno už v skupine je."
+
+msgctxt "groups"
+msgid "Takový tým ve skupině nehraje."
+msgstr "Taký tím v skupine nehrá."
+
+msgctxt "groups"
+msgid "Tato skupina už na tabletu není."
+msgstr "Táto skupina už na tablete nie je."
+
+msgctxt "groups"
+msgid "Tento tablet LAC nezná."
+msgstr "Tento tablet LAC nepozná."
+
+msgctxt "groups"
+msgid "Tento účet už má ve skupině někdo jiný."
+msgstr "Tento účet už má v skupine niekto iný."
+
+msgctxt "groups"
+msgid "Tohle upraví jen obsluha."
+msgstr "Toto upraví len obsluha."
+
+msgctxt "groups"
+msgid "Toto rozdělení už vrátit nejde."
+msgstr "Toto rozdelenie už vrátiť nejde."
+
+msgctxt "groups"
+msgid "Toto sloučení už vrátit nejde."
+msgstr "Toto zlúčenie už vrátiť nejde."
+
+msgctxt "groups"
+msgid "Tým"
+msgstr "Tím"
+
+msgctxt "groups"
+msgid "Tým %d"
+msgstr "Tím %d"
+
+msgctxt "groups"
+msgid "Tým už nehraje."
+msgstr "Tím už nehrá."
+
+msgctxt "groups"
+msgid "Týmy"
+msgstr "Tímy"
+
+msgctxt "groups"
+msgid "Ve hře musí být lidé ze skupiny, každý jednou."
+msgstr "V hre musia byť ľudia zo skupiny, každý raz."
+
+msgctxt "groups"
+msgid "Výhry"
+msgstr "Výhry"
+
+msgctxt "groups"
+msgid "Výsledky na LaserLize"
+msgstr "Výsledky na LaserLige"
+
+msgctxt "groups"
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr "Zadajte meno (najviac %d znakov)."
+
+msgctxt "groups"
+msgid "Zadejte jméno tabletu."
+msgstr "Zadajte meno tabletu."
+
+msgctxt "groups"
+msgid "Zadejte název skupiny."
+msgstr "Zadajte názov skupiny."
+
+msgctxt "groups.points"
+msgid "b."
+msgstr "b."

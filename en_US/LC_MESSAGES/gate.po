@@ -585,3 +585,7 @@ msgstr "Seconds before the message comes over the numbers"
 msgctxt "settings"
 msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
 msgstr "For the first screen. The message comes only when the screen stays active longer."
+
+msgctxt "screens"
+msgid "Pořadí skupiny"
+msgstr "Group ranking"

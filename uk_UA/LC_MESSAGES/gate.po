@@ -585,3 +585,7 @@ msgstr "Через скільки секунд повідомлення з'яв�
 msgctxt "settings"
 msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
 msgstr "Для першого екрана. Повідомлення з'явиться, лише якщо екран залишається активним довше."
+
+msgctxt "screens"
+msgid "Pořadí skupiny"
+msgstr "Рейтинг групи"
