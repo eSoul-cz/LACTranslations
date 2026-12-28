@@ -3824,3 +3824,115 @@ msgstr "Byli jste odhlášeni na všech ostatních zařízeních."
 
 msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
+
+msgctxt "pageTitles"
+msgid "Přidejte se do skupiny"
+msgstr "Přidejte se do skupiny"
+
+msgid "Tento kód už neplatí"
+msgstr "Tento kód už neplatí"
+
+msgid "Požádejte obsluhu o nový kód."
+msgstr "Požádejte obsluhu o nový kód."
+
+msgid "Nepodařilo se spojit. Zkontrolujte připojení a zkuste to znovu."
+msgstr "Nepodařilo se spojit. Zkontrolujte připojení a zkuste to znovu."
+
+msgid "Přidáno."
+msgstr "Přidáno."
+
+msgid "Uloženo."
+msgstr "Uloženo."
+
+msgid "Opravdu odebrat?"
+msgstr "Opravdu odebrat?"
+
+msgid "Obsluha to ze skupiny odebrala."
+msgstr "Obsluha to ze skupiny odebrala."
+
+msgid "Ve skupině platí:"
+msgstr "Ve skupině platí:"
+
+msgid "bez týmu"
+msgstr "bez týmu"
+
+msgid "vesta"
+msgstr "vesta"
+
+msgid "Přidat hráče"
+msgstr "Přidat hráče"
+
+msgid "Přidat sebe"
+msgstr "Přidat sebe"
+
+msgid "Přezdívka do hry"
+msgstr "Přezdívka do hry"
+
+msgid "Máte účet na LaserLize? Najděte se (nepovinné)"
+msgstr "Máte účet na LaserLize? Najděte se (nepovinné)"
+
+msgid "Přezdívka nebo kód hráče"
+msgstr "Přezdívka nebo kód hráče"
+
+msgid "Bez účtu"
+msgstr "Bez účtu"
+
+msgid "%d ze 3 hvězdiček"
+msgstr "%d ze 3 hvězdiček"
+
+msgid "Preferovaná vesta"
+msgstr "Preferovaná vesta"
+
+msgid "bez přání"
+msgstr "bez přání"
+
+msgid "Přidat"
+msgstr "Přidat"
+
+msgid "Přidali jste z tohoto telefonu"
+msgstr "Přidali jste z tohoto telefonu"
+
+msgid "Zatím nic. Jiné telefony přidávají samostatně."
+msgstr "Zatím nic. Jiné telefony přidávají samostatně."
+
+msgid "Přidat tým"
+msgstr "Přidat tým"
+
+msgid "Výsledky skupiny se tu objeví po první hře."
+msgstr "Výsledky skupiny se tu objeví po první hře."
+
+msgid "Otevřít výsledky"
+msgstr "Otevřít výsledky"
+
+msgid "Odebrat"
+msgstr "Odebrat"
+
+msgid "Zrušit"
+msgstr "Zrušit"
+
+msgid "Přes tento kód už nejde přidat další. Řekněte obsluze."
+msgstr "Přes tento kód už nejde přidat další. Řekněte obsluze."
+
+msgid "Obsluha to mezitím upravila, platí její verze."
+msgstr "Obsluha to mezitím upravila, platí její verze."
+
+msgid "Teď se přidává moc rychle. Zkuste to za chvíli."
+msgstr "Teď se přidává moc rychle. Zkuste to za chvíli."
+
+msgid "Tento záznam už neexistuje."
+msgstr "Tento záznam už neexistuje."
+
+msgid "Tento tým už ve skupině není."
+msgstr "Tento tým už ve skupině není."
+
+msgid "Hráč s tímto kódem na LaserLize není."
+msgstr "Hráč s tímto kódem na LaserLize není."
+
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr "Zadejte jméno (nejvýše %d znaků)."
+
+msgid "Neplatný požadavek."
+msgstr "Neplatný požadavek."
+
+msgid "Úroveň hráče"
+msgstr "Úroveň hráče"

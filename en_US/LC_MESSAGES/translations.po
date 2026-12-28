@@ -3754,3 +3754,115 @@ msgstr "You have been logged out on all other devices."
 
 msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr "For security reasons we have ended all your logins. Please log in again."
+
+msgctxt "pageTitles"
+msgid "Přidejte se do skupiny"
+msgstr "Join the group"
+
+msgid "Tento kód už neplatí"
+msgstr "This code is no longer valid"
+
+msgid "Požádejte obsluhu o nový kód."
+msgstr "Ask the staff for a new code."
+
+msgid "Nepodařilo se spojit. Zkontrolujte připojení a zkuste to znovu."
+msgstr "Could not connect. Check your connection and try again."
+
+msgid "Přidáno."
+msgstr "Added."
+
+msgid "Uloženo."
+msgstr "Saved."
+
+msgid "Opravdu odebrat?"
+msgstr "Really remove?"
+
+msgid "Obsluha to ze skupiny odebrala."
+msgstr "The staff removed this from the group."
+
+msgid "Ve skupině platí:"
+msgstr "In the group it is now:"
+
+msgid "bez týmu"
+msgstr "no team"
+
+msgid "vesta"
+msgstr "vest"
+
+msgid "Přidat hráče"
+msgstr "Add a player"
+
+msgid "Přidat sebe"
+msgstr "Add myself"
+
+msgid "Přezdívka do hry"
+msgstr "Nickname for the game"
+
+msgid "Máte účet na LaserLize? Najděte se (nepovinné)"
+msgstr "Do you have a LaserLiga account? Find yourself (optional)"
+
+msgid "Přezdívka nebo kód hráče"
+msgstr "Nickname or player code"
+
+msgid "Bez účtu"
+msgstr "Without an account"
+
+msgid "%d ze 3 hvězdiček"
+msgstr "%d of 3 stars"
+
+msgid "Preferovaná vesta"
+msgstr "Preferred vest"
+
+msgid "bez přání"
+msgstr "no preference"
+
+msgid "Přidat"
+msgstr "Add"
+
+msgid "Přidali jste z tohoto telefonu"
+msgstr "Added from this phone"
+
+msgid "Zatím nic. Jiné telefony přidávají samostatně."
+msgstr "Nothing yet. Other phones add on their own."
+
+msgid "Přidat tým"
+msgstr "Add a team"
+
+msgid "Výsledky skupiny se tu objeví po první hře."
+msgstr "The group's results appear here after the first game."
+
+msgid "Otevřít výsledky"
+msgstr "Open results"
+
+msgid "Odebrat"
+msgstr "Remove"
+
+msgid "Zrušit"
+msgstr "Cancel"
+
+msgid "Přes tento kód už nejde přidat další. Řekněte obsluze."
+msgstr "Nothing more can be added with this code. Tell the staff."
+
+msgid "Obsluha to mezitím upravila, platí její verze."
+msgstr "The staff changed it meanwhile, their version holds."
+
+msgid "Teď se přidává moc rychle. Zkuste to za chvíli."
+msgstr "Too many additions at once. Try again in a moment."
+
+msgid "Tento záznam už neexistuje."
+msgstr "This entry no longer exists."
+
+msgid "Tento tým už ve skupině není."
+msgstr "This team is no longer in the group."
+
+msgid "Hráč s tímto kódem na LaserLize není."
+msgstr "There is no LaserLiga player with this code."
+
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr "Enter a name (at most %d characters)."
+
+msgid "Neplatný požadavek."
+msgstr "Invalid request."
+
+msgid "Úroveň hráče"
+msgstr "Player level"
