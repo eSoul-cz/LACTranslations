@@ -2073,7 +2073,7 @@ msgid "Skill"
 msgstr "Skill"
 
 msgid "Skóre"
-msgstr "Ergebnis"
+msgstr "Punktzahl"
 
 msgctxt "cutover"
 msgid "Lidé ve skupinách"
@@ -2117,7 +2117,7 @@ msgstr "Bezahlte Spiele in Gruppen"
 
 msgctxt "groups"
 msgid "Body"
-msgstr "Organe der"
+msgstr "Punkte"
 
 msgctxt "groups"
 msgid "Hra se právě ukládá, zkuste to znovu."
@@ -2201,7 +2201,7 @@ msgstr "Niederlagen"
 
 msgctxt "groups"
 msgid "Remízy"
-msgstr "Krawatten"
+msgstr "Unentschieden"
 
 msgctxt "groups"
 msgid "Skill je průměr na hru"
@@ -2273,7 +2273,7 @@ msgstr "Im Spiel müssen Personen aus der Gruppe sein, jede einmal."
 
 msgctxt "groups"
 msgid "Výhry"
-msgstr "Gewinne"
+msgstr "Siege"
 
 msgctxt "groups"
 msgid "Výsledky na LaserLize"

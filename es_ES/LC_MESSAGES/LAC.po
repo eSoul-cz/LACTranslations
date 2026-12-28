@@ -2129,7 +2129,7 @@ msgstr "La partida ya pertenece a un grupo."
 
 msgctxt "groups"
 msgid "Hry"
-msgstr "Partidos"
+msgstr "Partidas"
 
 msgctxt "groups"
 msgid "Hráči"
@@ -2197,7 +2197,7 @@ msgstr "Clasificación del grupo"
 
 msgctxt "groups"
 msgid "Prohry"
-msgstr "Pérdidas"
+msgstr "Derrotas"
 
 msgctxt "groups"
 msgid "Remízy"

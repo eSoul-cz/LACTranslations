@@ -2127,7 +2127,7 @@ msgstr "Оплачені ігри в групах"
 
 msgctxt "groups"
 msgid "Body"
-msgstr "Тексти, які не належать до інших категорій."
+msgstr "Очки"
 
 msgctxt "groups"
 msgid "Hra se právě ukládá, zkuste to znovu."
@@ -2207,11 +2207,11 @@ msgstr "Рейтинг групи"
 
 msgctxt "groups"
 msgid "Prohry"
-msgstr "Втрати"
+msgstr "Поразки"
 
 msgctxt "groups"
 msgid "Remízy"
-msgstr "Зв'язки"
+msgstr "Нічиї"
 
 msgctxt "groups"
 msgid "Skill je průměr na hru"
@@ -2283,7 +2283,7 @@ msgstr "У грі мають бути люди з групи, кожен оди�
 
 msgctxt "groups"
 msgid "Výhry"
-msgstr "Виграш"
+msgstr "Перемоги"
 
 msgctxt "groups"
 msgid "Výsledky na LaserLize"

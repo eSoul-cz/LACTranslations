@@ -2127,7 +2127,7 @@ msgstr "Zaplatené hry v skupinách"
 
 msgctxt "groups"
 msgid "Body"
-msgstr "Telo"
+msgstr "Body"
 
 msgctxt "groups"
 msgid "Hra se právě ukládá, zkuste to znovu."
@@ -2207,11 +2207,11 @@ msgstr "Poradie skupiny"
 
 msgctxt "groups"
 msgid "Prohry"
-msgstr "Straty"
+msgstr "Prehry"
 
 msgctxt "groups"
 msgid "Remízy"
-msgstr "Kravaty"
+msgstr "Remízy"
 
 msgctxt "groups"
 msgid "Skill je průměr na hru"

@@ -2117,7 +2117,7 @@ msgstr "Parties payées dans les groupes"
 
 msgctxt "groups"
 msgid "Body"
-msgstr "Corps du texte"
+msgstr "Points"
 
 msgctxt "groups"
 msgid "Hra se právě ukládá, zkuste to znovu."
@@ -2129,7 +2129,7 @@ msgstr "La partie appartient déjà à un groupe."
 
 msgctxt "groups"
 msgid "Hry"
-msgstr "Jeux"
+msgstr "Parties"
 
 msgctxt "groups"
 msgid "Hráči"
@@ -2197,11 +2197,11 @@ msgstr "Classement du groupe"
 
 msgctxt "groups"
 msgid "Prohry"
-msgstr "Tiré de"
+msgstr "Défaites"
 
 msgctxt "groups"
 msgid "Remízy"
-msgstr "Dessins"
+msgstr "Matchs nuls"
 
 msgctxt "groups"
 msgid "Skill je průměr na hru"
@@ -2273,7 +2273,7 @@ msgstr "La partie doit réunir des personnes du groupe, chacune une fois."
 
 msgctxt "groups"
 msgid "Výhry"
-msgstr "Tiré de"
+msgstr "Victoires"
 
 msgctxt "groups"
 msgid "Výsledky na LaserLize"
