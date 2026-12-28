@@ -3824,3 +3824,115 @@ msgstr ""
 
 msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr ""
+
+msgctxt "pageTitles"
+msgid "Přidejte se do skupiny"
+msgstr ""
+
+msgid "Tento kód už neplatí"
+msgstr ""
+
+msgid "Požádejte obsluhu o nový kód."
+msgstr ""
+
+msgid "Nepodařilo se spojit. Zkontrolujte připojení a zkuste to znovu."
+msgstr ""
+
+msgid "Přidáno."
+msgstr ""
+
+msgid "Uloženo."
+msgstr ""
+
+msgid "Opravdu odebrat?"
+msgstr ""
+
+msgid "Obsluha to ze skupiny odebrala."
+msgstr ""
+
+msgid "Ve skupině platí:"
+msgstr ""
+
+msgid "bez týmu"
+msgstr ""
+
+msgid "vesta"
+msgstr ""
+
+msgid "Přidat hráče"
+msgstr ""
+
+msgid "Přidat sebe"
+msgstr ""
+
+msgid "Přezdívka do hry"
+msgstr ""
+
+msgid "Máte účet na LaserLize? Najděte se (nepovinné)"
+msgstr ""
+
+msgid "Přezdívka nebo kód hráče"
+msgstr ""
+
+msgid "Bez účtu"
+msgstr ""
+
+msgid "%d ze 3 hvězdiček"
+msgstr ""
+
+msgid "Preferovaná vesta"
+msgstr ""
+
+msgid "bez přání"
+msgstr ""
+
+msgid "Přidat"
+msgstr ""
+
+msgid "Přidali jste z tohoto telefonu"
+msgstr ""
+
+msgid "Zatím nic. Jiné telefony přidávají samostatně."
+msgstr ""
+
+msgid "Přidat tým"
+msgstr ""
+
+msgid "Výsledky skupiny se tu objeví po první hře."
+msgstr ""
+
+msgid "Otevřít výsledky"
+msgstr ""
+
+msgid "Odebrat"
+msgstr ""
+
+msgid "Zrušit"
+msgstr ""
+
+msgid "Přes tento kód už nejde přidat další. Řekněte obsluze."
+msgstr ""
+
+msgid "Obsluha to mezitím upravila, platí její verze."
+msgstr ""
+
+msgid "Teď se přidává moc rychle. Zkuste to za chvíli."
+msgstr ""
+
+msgid "Tento záznam už neexistuje."
+msgstr ""
+
+msgid "Tento tým už ve skupině není."
+msgstr ""
+
+msgid "Hráč s tímto kódem na LaserLize není."
+msgstr ""
+
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr ""
+
+msgid "Neplatný požadavek."
+msgstr ""
+
+msgid "Úroveň hráče"
+msgstr ""
