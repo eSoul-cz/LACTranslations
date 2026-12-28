@@ -2640,3 +2640,229 @@ msgstr "The database lacks columns the new version needs: %s. The installation d
 msgctxt "cutover"
 msgid "HRY VÝŠE ZŮSTALY BEZ VÝSLEDKŮ, soubor chybí nebo je poškozený: nahrajte ho z konzole znovu a spusťte řádek ještě jednou, nebo pokračujte krokem 6 (zůstanou prázdné a neodešlou se)"
 msgstr "THE GAMES ABOVE HAVE NO RESULTS, their file is missing or damaged: copy it from the console again and run the line once more, or go on with step 6 (they stay empty and are not sent)"
+
+msgid "Skill"
+msgstr "Skill"
+
+msgid "Skóre"
+msgstr "Score"
+
+msgctxt "cutover"
+msgid "Lidé ve skupinách"
+msgstr "People in groups"
+
+msgctxt "cutover"
+msgid "Nepřevzaté skupiny převezme po zapnutí příkaz groups:migrate."
+msgstr "Groups that were not taken over are taken over by the groups:migrate command after switching on."
+
+msgctxt "cutover"
+msgid "Převzaté skupiny: %d"
+msgstr "Groups taken over: %d"
+
+msgctxt "cutover"
+msgid "Převzetí skupin"
+msgstr "Taking over groups"
+
+msgctxt "cutover"
+msgid "Připravené hry skupin"
+msgstr "Prepared games of groups"
+
+msgctxt "cutover"
+msgid "Skupina %d (%s) se nepřevzala: %s"
+msgstr "Group %d (%s) was not taken over: %s"
+
+msgctxt "cutover"
+msgid "Skupina %s: her bez hráčů ze skupiny je %d, jejich hráče a platby doplňte ve skupině."
+msgstr "Group %s: %d games have no players from the group; add their players and payments in the group."
+
+msgctxt "cutover"
+msgid "Tato databáze už byla převedena a zkontrolována %s. Hry neměním."
+msgstr "This database was already converted and checked %s. I am not changing the games."
+
+msgctxt "cutover"
+msgid "Týmy ve skupinách"
+msgstr "Teams in groups"
+
+msgctxt "cutover"
+msgid "Zaplacené hry ve skupinách"
+msgstr "Paid games in groups"
+
+msgctxt "groups"
+msgid "Body"
+msgstr "Points"
+
+msgctxt "groups"
+msgid "Hra se právě ukládá, zkuste to znovu."
+msgstr "The game is being saved, try again."
+
+msgctxt "groups"
+msgid "Hra už do skupiny patří."
+msgstr "The game already belongs to a group."
+
+msgctxt "groups"
+msgid "Hry"
+msgstr "Games"
+
+msgctxt "groups"
+msgid "Hráči"
+msgstr "Players"
+
+msgctxt "groups"
+msgid "Jeden člověk nemůže ve hře hrát dvakrát."
+msgstr "One person cannot play twice in a game."
+
+msgctxt "groups"
+msgid "Kdo už hrál, ve skupině zůstává."
+msgstr "Whoever has played stays in the group."
+
+msgctxt "groups"
+msgid "Kdo už platil, ve skupině zůstává."
+msgstr "Whoever has paid stays in the group."
+
+msgctxt "groups"
+msgid "Na této vestě ve hře nikdo nehrál."
+msgstr "Nobody played in this vest in the game."
+
+msgctxt "groups"
+msgid "Nejde sloučit člověka se sebou."
+msgstr "A person cannot be merged with themselves."
+
+msgctxt "groups"
+msgid "Nenalezeno"
+msgstr "Not found"
+
+msgctxt "groups"
+msgid "Není z koho sestavit hru."
+msgstr "There is nobody to make a game from."
+
+msgctxt "groups"
+msgid "Neplatná hodnota: %s"
+msgstr "Invalid value: %s"
+
+msgctxt "groups"
+msgid "Neplatné označení zaplacených her."
+msgstr "Invalid marking of paid games."
+
+msgctxt "groups"
+msgid "Neplatné zadání rozdělení."
+msgstr "Invalid division settings."
+
+msgctxt "groups"
+msgid "Někdo z vybraných do skupiny nepatří."
+msgstr "One of the selected people does not belong to the group."
+
+msgctxt "groups"
+msgid "Oba hráli v jedné hře, jsou to dva lidé."
+msgstr "Both played in the same game, they are two people."
+
+msgctxt "groups"
+msgid "Obsluha to mezitím změnila, platí její verze."
+msgstr "The staff changed it in the meantime, their version applies."
+
+msgctxt "groups"
+msgid "Platby se mezitím změnily."
+msgstr "The payments changed in the meantime."
+
+msgctxt "groups"
+msgid "Pořadí skupiny"
+msgstr "Group ranking"
+
+msgctxt "groups"
+msgid "Prohry"
+msgstr "Losses"
+
+msgctxt "groups"
+msgid "Remízy"
+msgstr "Draws"
+
+msgctxt "groups"
+msgid "Skill je průměr na hru"
+msgstr "Skill is the average per game"
+
+msgctxt "groups"
+msgid "Skupina je v archivu."
+msgstr "The group is archived."
+
+msgctxt "groups"
+msgid "Skupina se od sloučení změnila, sloučení teď vrátit nejde."
+msgstr "The group has changed since the merge, it can no longer be undone."
+
+msgctxt "groups"
+msgid "Skupina zatím nemá žádné výsledky."
+msgstr "The group has no results yet."
+
+msgctxt "groups"
+msgid "Takové jméno už ve skupině je."
+msgstr "That name is already in the group."
+
+msgctxt "groups"
+msgid "Takový tým ve skupině nehraje."
+msgstr "No such team plays in the group."
+
+msgctxt "groups"
+msgid "Tato skupina už na tabletu není."
+msgstr "This group is no longer on the tablet."
+
+msgctxt "groups"
+msgid "Tento tablet LAC nezná."
+msgstr "LAC does not know this tablet."
+
+msgctxt "groups"
+msgid "Tento účet už má ve skupině někdo jiný."
+msgstr "Somebody else in the group already has this account."
+
+msgctxt "groups"
+msgid "Tohle upraví jen obsluha."
+msgstr "Only the staff can change this."
+
+msgctxt "groups"
+msgid "Toto rozdělení už vrátit nejde."
+msgstr "This division can no longer be undone."
+
+msgctxt "groups"
+msgid "Toto sloučení už vrátit nejde."
+msgstr "This merge can no longer be undone."
+
+msgctxt "groups"
+msgid "Tým"
+msgstr "Team"
+
+msgctxt "groups"
+msgid "Tým %d"
+msgstr "Team %d"
+
+msgctxt "groups"
+msgid "Tým už nehraje."
+msgstr "The team no longer plays."
+
+msgctxt "groups"
+msgid "Týmy"
+msgstr "Teams"
+
+msgctxt "groups"
+msgid "Ve hře musí být lidé ze skupiny, každý jednou."
+msgstr "A game must consist of people from the group, each once."
+
+msgctxt "groups"
+msgid "Výhry"
+msgstr "Wins"
+
+msgctxt "groups"
+msgid "Výsledky na LaserLize"
+msgstr "Results on LaserLiga"
+
+msgctxt "groups"
+msgid "Zadejte jméno (nejvýše %d znaků)."
+msgstr "Enter a name (at most %d characters)."
+
+msgctxt "groups"
+msgid "Zadejte jméno tabletu."
+msgstr "Enter the name of the tablet."
+
+msgctxt "groups"
+msgid "Zadejte název skupiny."
+msgstr "Enter the name of the group."
+
+msgctxt "groups.points"
+msgid "b."
+msgstr "pts"

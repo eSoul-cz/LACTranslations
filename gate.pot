@@ -585,3 +585,7 @@ msgstr ""
 msgctxt "settings"
 msgid "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazovka vydrží aktivní déle."
 msgstr ""
+
+msgctxt "screens"
+msgid "Pořadí skupiny"
+msgstr ""
