@@ -2499,3 +2499,23 @@ msgstr "Встановити версію"
 msgctxt "settings"
 msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
 msgstr "Програма сама завантажує та запускає вибрану версію; під час гри чекає на її завершення. Якщо нова версія не працює, вона повертається до попередньої."
+
+msgctxt "settings"
+msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
+msgstr "Файл вибраної версії %s на LAC відсутній або не збігається з контрольною сумою, програма її не отримає й залишиться на своїй. Завантажте випуск на LAC знову або виберіть іншу версію."
+
+msgctxt "settings"
+msgid "Program běží ve vybrané verzi %s."
+msgstr "Програма працює у вибраній версії %s."
+
+msgctxt "settings"
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "Програма поки працює у версії %s, вибрана — %s. Вона завантажить її сама: зазвичай одразу, під час гри — після її завершення, щонайпізніше за 6 годин. Стан побачите після оновлення сторінки. Якщо залишиться стара, нова версія на цьому комп’ютері не запрацювала."
+
+msgctxt "settings"
+msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
+msgstr "Вибрану версію %s програма завантажить, коли підключиться: приблизно за хвилину після запуску комп’ютера, інакше щонайпізніше за 6 годин."
+
+msgctxt "settings"
+msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
+msgstr "Програма працює у версії %s. Доки ви не виберете версію, LAC її не оновлює."

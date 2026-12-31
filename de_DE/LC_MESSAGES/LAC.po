@@ -2489,3 +2489,23 @@ msgstr "Version festlegen"
 msgctxt "settings"
 msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
 msgstr "Das Programm lädt die gewählte Version selbst herunter und startet sie; während eines Spiels wartet es auf dessen Ende. Funktioniert die neue Version nicht, kehrt es zur vorherigen zurück."
+
+msgctxt "settings"
+msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
+msgstr "Die Datei der gewählten Version %s fehlt auf LAC oder passt nicht zur Prüfsumme, das Programm erhält sie nicht und bleibt bei seiner. Legen Sie das Release erneut auf LAC ab oder wählen Sie eine andere Version."
+
+msgctxt "settings"
+msgid "Program běží ve vybrané verzi %s."
+msgstr "Das Programm läuft in der gewählten Version %s."
+
+msgctxt "settings"
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "Das Programm läuft noch in Version %s, gewählt ist %s. Es lädt sie selbst herunter: meist sofort, während eines Spiels erst danach, spätestens innerhalb von 6 Stunden. Den Stand sehen Sie nach dem Neuladen der Seite. Bleibt es bei der alten, hat die neue Version auf diesem Rechner nicht funktioniert."
+
+msgctxt "settings"
+msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
+msgstr "Die gewählte Version %s lädt das Programm herunter, sobald es verbunden ist: etwa eine Minute nach dem Start des Rechners, sonst spätestens innerhalb von 6 Stunden."
+
+msgctxt "settings"
+msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
+msgstr "Das Programm läuft in Version %s. Solange Sie keine wählen, aktualisiert LAC es nicht."

@@ -3061,3 +3061,23 @@ msgstr "Set version"
 msgctxt "settings"
 msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
 msgstr "The program downloads and starts the chosen version by itself; during a game it waits for the game to end. If the new version does not work, it returns to the previous one."
+
+msgctxt "settings"
+msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
+msgstr "The file of the chosen version %s is missing on LAC or does not match its checksum, so the program will not get it and keeps the one it has. Put the release on LAC again, or choose another version."
+
+msgctxt "settings"
+msgid "Program běží ve vybrané verzi %s."
+msgstr "The program runs the chosen version %s."
+
+msgctxt "settings"
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "The program still runs version %s, the chosen one is %s. It downloads it by itself: usually at once, after a running game is over, within 6 hours at the latest. Reload the page to see the state. If it stays on the old one, the new version did not work on this computer."
+
+msgctxt "settings"
+msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
+msgstr "The program downloads the chosen version %s once it is connected: about a minute after the computer starts, otherwise within 6 hours at the latest."
+
+msgctxt "settings"
+msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
+msgstr "The program runs version %s. LAC does not update it until you choose one."
