@@ -589,3 +589,43 @@ msgstr ""
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr ""
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr ""
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr ""
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr ""
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr ""
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr ""
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr ""
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr ""
+
+msgctxt "live"
+msgid "Body"
+msgstr ""
+
+msgctxt "live"
+msgid "Hráči"
+msgstr ""
+
+msgctxt "live"
+msgid "Hra"
+msgstr ""

@@ -589,3 +589,43 @@ msgstr "Platí pre prvú obrazovku. Správa sa ukáže len vtedy, keď obrazovka
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr "Poradie skupiny"
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr "Neúplné údaje od"
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr "Živé údaje sú orientačné, nie všetky zásahy dorazia. Platia výsledky po hre."
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr "Prenos prerušený, agent neodpovedá"
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr "Prenos prerušený, agent nemá spojenie s konzolou"
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr "Pri tejto hre sa body naživo nepočítajú"
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr "Zásahy"
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr "Zasiahnutý"
+
+msgctxt "live"
+msgid "Body"
+msgstr "Body"
+
+msgctxt "live"
+msgid "Hráči"
+msgstr "Hráči"
+
+msgctxt "live"
+msgid "Hra"
+msgstr "Hra"

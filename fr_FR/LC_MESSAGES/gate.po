@@ -589,3 +589,43 @@ msgstr "Pour le premier écran. Le message n'apparaît que si l'écran reste act
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr "Classement du groupe"
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr "Données incomplètes depuis"
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr "Les données en direct sont indicatives, toutes les touches n’arrivent pas. Les résultats après la partie font foi."
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr "Flux interrompu, l’agent ne répond pas"
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr "Transmission interrompue, l’agent n’est pas connecté à la console"
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr "Pas de score en direct pour cette partie"
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr "Touches"
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr "Touché"
+
+msgctxt "live"
+msgid "Body"
+msgstr "Points"
+
+msgctxt "live"
+msgid "Hráči"
+msgstr "Joueurs"
+
+msgctxt "live"
+msgid "Hra"
+msgstr "Partie"
