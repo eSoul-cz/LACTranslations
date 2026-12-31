@@ -2294,3 +2294,170 @@ msgstr "Geben Sie den Namen der Gruppe ein."
 msgctxt "groups.points"
 msgid "b."
 msgstr "Pkt."
+
+msgctxt "errors"
+msgid "Zadejte adresu LAC, například https://192.168.1.10."
+msgstr "Geben Sie die Adresse von LAC ein, zum Beispiel https://192.168.1.10."
+
+msgctxt "errors"
+msgid "Adresa „localhost“ vede z počítače konzole na něj samotný. Zadejte adresu počítače s LAC v síti."
+msgstr "„localhost“ verweist vom Konsolen-PC aus auf diesen selbst. Geben Sie die Netzwerkadresse des Rechners mit LAC ein."
+
+msgctxt "errors"
+msgid "Certifikát z nastavení LAC_AGENT_CA_FILE se nepodařilo přečíst."
+msgstr "Das in LAC_AGENT_CA_FILE angegebene Zertifikat konnte nicht gelesen werden."
+
+msgctxt "errors"
+msgid "Nepodařilo se spojit s programem na počítači konzole. Zkontrolujte, že je počítač zapnutý a program běží, nebo v Nastavení LG systémů přepněte na dosavadní ovládání."
+msgstr "Das Programm auf dem Konsolen-PC ist nicht erreichbar. Prüfen Sie, ob der PC eingeschaltet ist und das Programm läuft, oder wechseln Sie in den Einstellungen der LG-Systeme zur bisherigen Steuerung."
+
+msgctxt "errors"
+msgid "Nepodařilo se připojit k aplikaci LaserMaxxControl. Zkontrolujte, že je spuštěná a dostupná."
+msgstr "Keine Verbindung zur Anwendung LaserMaxxControl. Prüfen Sie, ob sie läuft und erreichbar ist."
+
+msgctxt "errors"
+msgid "Program na počítači konzole příkaz neprovedl."
+msgstr "Das Programm auf dem Konsolen-PC hat den Befehl nicht ausgeführt."
+
+msgid "Chyba při validaci dat"
+msgstr "Fehler bei der Datenprüfung"
+
+msgctxt "errors"
+msgid "Konzoli tohoto typu nový program ovládat neumí, ovládá se dosavadním způsobem. Program na ní může dál naslouchat."
+msgstr "Eine Konsole dieses Typs kann das neue Programm nicht steuern, sie wird wie bisher gesteuert. Das Programm kann an ihr weiterhin mithören."
+
+msgctxt "errors"
+msgid "Na nový program lze přepnout, až bude připojený."
+msgstr "Zum neuen Programm kann gewechselt werden, sobald es verbunden ist."
+
+msgctxt "errors"
+msgid "Program se nepodařilo připojit, obnovte stránku a zkuste to znovu."
+msgstr "Das Programm konnte nicht verbunden werden. Laden Sie die Seite neu und versuchen Sie es noch einmal."
+
+msgctxt "settings"
+msgid "Opravdu odpojit program? Pro nové připojení bude potřeba nový párovací soubor."
+msgstr "Das Programm wirklich trennen? Zum erneuten Verbinden ist eine neue Kopplungsdatei nötig."
+
+msgctxt "settings"
+msgid "Program na PC konzole"
+msgstr "Programm auf dem Konsolen-PC"
+
+msgctxt "settings"
+msgid "Konzole se ovládá novým programem, ale ten není připojený."
+msgstr "Die Konsole wird vom neuen Programm gesteuert, dieses ist aber nicht verbunden."
+
+msgctxt "settings"
+msgid "Zkontrolujte, že je počítač konzole zapnutý a program běží, nebo přepněte na dosavadní ovládání."
+msgstr "Prüfen Sie, ob der Konsolen-PC eingeschaltet ist und das Programm läuft, oder wechseln Sie zur bisherigen Steuerung."
+
+msgctxt "settings"
+msgid "Hodiny počítače konzole se od LAC liší o %d s. Časy v živém přenosu mohou být posunuté. Nastavte na obou počítačích čas podle internetu."
+msgstr "Die Uhr des Konsolen-PCs weicht um %d s von LAC ab. Die Zeiten der Live-Übertragung können verschoben sein. Stellen Sie auf beiden Rechnern die Zeit nach dem Internet ein."
+
+msgctxt "settings"
+msgid "připojen"
+msgstr "verbunden"
+
+msgctxt "settings"
+msgid "konzole"
+msgstr "Konsole"
+
+msgctxt "settings"
+msgid "nepřipojen"
+msgstr "nicht verbunden"
+
+msgctxt "settings"
+msgid "naposledy viděn"
+msgstr "zuletzt gesehen"
+
+msgctxt "settings"
+msgid "není registrován"
+msgstr "nicht registriert"
+
+msgctxt "settings"
+msgid "Výsledky čekající na odeslání:"
+msgstr "Ergebnisse, die auf das Senden warten:"
+
+msgctxt "settings"
+msgid "Odmítnuté soubory:"
+msgstr "Abgelehnte Dateien:"
+
+msgctxt "settings"
+msgid "Poslední výsledek:"
+msgstr "Letztes Ergebnis:"
+
+msgctxt "settings"
+msgid "odeslán"
+msgstr "gesendet"
+
+msgctxt "settings"
+msgid "čeká na odeslání"
+msgstr "wartet auf das Senden"
+
+msgctxt "settings"
+msgid "odeslání se opakuje"
+msgstr "Senden wird wiederholt"
+
+msgctxt "settings"
+msgid "odmítnut"
+msgstr "abgelehnt"
+
+msgctxt "settings"
+msgid "Ovládání konzole"
+msgstr "Steuerung der Konsole"
+
+msgctxt "settings"
+msgid "Dosavadní ovládání"
+msgstr "Bisherige Steuerung"
+
+msgctxt "settings"
+msgid "Nový program"
+msgstr "Neues Programm"
+
+msgctxt "settings"
+msgid "Přepnutí platí hned. Živý přenos a výsledky z programu fungují při obou volbách."
+msgstr "Die Umstellung gilt sofort. Live-Übertragung und Ergebnisse aus dem Programm funktionieren bei beiden Einstellungen."
+
+msgctxt "settings"
+msgid "Nový párovací soubor"
+msgstr "Neue Kopplungsdatei"
+
+msgctxt "settings"
+msgid "Připojit počítač konzole"
+msgstr "Konsolen-PC verbinden"
+
+msgctxt "settings"
+msgid "Adresa LAC, jak ji vidí počítač konzole"
+msgstr "Adresse von LAC, wie der Konsolen-PC sie erreicht"
+
+msgctxt "settings"
+msgid "Stáhnout"
+msgstr "Herunterladen"
+
+msgctxt "settings"
+msgid "Stažený archiv rozbalte na počítači konzole do vlastní složky, například C:\\lac-agent."
+msgstr "Entpacken Sie das heruntergeladene Archiv auf dem Konsolen-PC in einen eigenen Ordner, zum Beispiel C:\\lac-agent."
+
+msgctxt "settings"
+msgid "Na počítači konzole uložte program lac-agent.exe do vlastní složky, například C:\\lac-agent, a stažený soubor vložte k němu."
+msgstr "Legen Sie auf dem Konsolen-PC das Programm lac-agent.exe in einen eigenen Ordner, zum Beispiel C:\\lac-agent, und die heruntergeladene Datei daneben."
+
+msgctxt "settings"
+msgid "Přihlaste se do Windows uživatelem, pod kterým běží ovládání konzole, a spusťte lac-agent.exe. Okno napíše OK, nebo co je špatně."
+msgstr "Melden Sie sich in Windows mit dem Benutzer an, unter dem die Konsolensteuerung läuft, und starten Sie lac-agent.exe. Ein Fenster meldet OK oder den Fehler."
+
+msgctxt "settings"
+msgid "Obnovte tuto stránku. Program má být připojený."
+msgstr "Laden Sie diese Seite neu. Das Programm sollte verbunden sein."
+
+msgctxt "settings"
+msgid "Stažený soubor obsahuje přístupový klíč k LAC. Program si ho po nastavení smaže. Nikam ho neposílejte a kopie smažte."
+msgstr "Die heruntergeladene Datei enthält einen Zugangsschlüssel zu LAC. Das Programm löscht sie nach der Einrichtung. Senden Sie sie nirgendwohin und löschen Sie Kopien."
+
+msgctxt "settings"
+msgid "Odpojit program"
+msgstr "Programm trennen"
+
+msgctxt "settings"
+msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
+msgstr "Das verbundene Programm funktioniert erst wieder, wenn die neue Datei auf dem Konsolen-PC liegt. Die Steuerung wechselt zur bisherigen zurück. Fortfahren?"

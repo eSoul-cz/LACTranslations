@@ -2304,3 +2304,170 @@ msgstr "Zadajte názov skupiny."
 msgctxt "groups.points"
 msgid "b."
 msgstr "b."
+
+msgctxt "errors"
+msgid "Zadejte adresu LAC, například https://192.168.1.10."
+msgstr "Zadajte adresu LAC, napríklad https://192.168.1.10."
+
+msgctxt "errors"
+msgid "Adresa „localhost“ vede z počítače konzole na něj samotný. Zadejte adresu počítače s LAC v síti."
+msgstr "Adresa „localhost“ vedie z počítača konzoly na neho samotného. Zadajte adresu počítača s LAC v sieti."
+
+msgctxt "errors"
+msgid "Certifikát z nastavení LAC_AGENT_CA_FILE se nepodařilo přečíst."
+msgstr "Certifikát z nastavenia LAC_AGENT_CA_FILE sa nepodarilo prečítať."
+
+msgctxt "errors"
+msgid "Nepodařilo se spojit s programem na počítači konzole. Zkontrolujte, že je počítač zapnutý a program běží, nebo v Nastavení LG systémů přepněte na dosavadní ovládání."
+msgstr "Nepodarilo sa spojiť s programom na počítači konzoly. Skontrolujte, či je počítač zapnutý a program beží, alebo v Nastavení LG systémov prepnite na doterajšie ovládanie."
+
+msgctxt "errors"
+msgid "Nepodařilo se připojit k aplikaci LaserMaxxControl. Zkontrolujte, že je spuštěná a dostupná."
+msgstr "Nepodarilo sa pripojiť k aplikácii LaserMaxxControl. Skontrolujte, či je spustená a dostupná."
+
+msgctxt "errors"
+msgid "Program na počítači konzole příkaz neprovedl."
+msgstr "Program na počítači konzoly príkaz nevykonal."
+
+msgid "Chyba při validaci dat"
+msgstr "Chyba pri validácii dát"
+
+msgctxt "errors"
+msgid "Konzoli tohoto typu nový program ovládat neumí, ovládá se dosavadním způsobem. Program na ní může dál naslouchat."
+msgstr "Konzolu tohto typu nový program ovládať nevie, ovláda sa doterajším spôsobom. Program na nej môže ďalej načúvať."
+
+msgctxt "errors"
+msgid "Na nový program lze přepnout, až bude připojený."
+msgstr "Na nový program sa dá prepnúť, keď bude pripojený."
+
+msgctxt "errors"
+msgid "Program se nepodařilo připojit, obnovte stránku a zkuste to znovu."
+msgstr "Program sa nepodarilo pripojiť, obnovte stránku a skúste to znova."
+
+msgctxt "settings"
+msgid "Opravdu odpojit program? Pro nové připojení bude potřeba nový párovací soubor."
+msgstr "Naozaj odpojiť program? Na nové pripojenie bude potrebný nový párovací súbor."
+
+msgctxt "settings"
+msgid "Program na PC konzole"
+msgstr "Program na PC konzoly"
+
+msgctxt "settings"
+msgid "Konzole se ovládá novým programem, ale ten není připojený."
+msgstr "Konzola sa ovláda novým programom, ale ten nie je pripojený."
+
+msgctxt "settings"
+msgid "Zkontrolujte, že je počítač konzole zapnutý a program běží, nebo přepněte na dosavadní ovládání."
+msgstr "Skontrolujte, či je počítač konzoly zapnutý a program beží, alebo prepnite na doterajšie ovládanie."
+
+msgctxt "settings"
+msgid "Hodiny počítače konzole se od LAC liší o %d s. Časy v živém přenosu mohou být posunuté. Nastavte na obou počítačích čas podle internetu."
+msgstr "Hodiny počítača konzoly sa od LAC líšia o %d s. Časy v živom prenose môžu byť posunuté. Nastavte na oboch počítačoch čas podľa internetu."
+
+msgctxt "settings"
+msgid "připojen"
+msgstr "pripojený"
+
+msgctxt "settings"
+msgid "konzole"
+msgstr "konzola"
+
+msgctxt "settings"
+msgid "nepřipojen"
+msgstr "nepripojený"
+
+msgctxt "settings"
+msgid "naposledy viděn"
+msgstr "naposledy videný"
+
+msgctxt "settings"
+msgid "není registrován"
+msgstr "nie je registrovaný"
+
+msgctxt "settings"
+msgid "Výsledky čekající na odeslání:"
+msgstr "Výsledky čakajúce na odoslanie:"
+
+msgctxt "settings"
+msgid "Odmítnuté soubory:"
+msgstr "Odmietnuté súbory:"
+
+msgctxt "settings"
+msgid "Poslední výsledek:"
+msgstr "Posledný výsledok:"
+
+msgctxt "settings"
+msgid "odeslán"
+msgstr "odoslaný"
+
+msgctxt "settings"
+msgid "čeká na odeslání"
+msgstr "čaká na odoslanie"
+
+msgctxt "settings"
+msgid "odeslání se opakuje"
+msgstr "odosielanie sa opakuje"
+
+msgctxt "settings"
+msgid "odmítnut"
+msgstr "odmietnutý"
+
+msgctxt "settings"
+msgid "Ovládání konzole"
+msgstr "Ovládanie konzoly"
+
+msgctxt "settings"
+msgid "Dosavadní ovládání"
+msgstr "Doterajšie ovládanie"
+
+msgctxt "settings"
+msgid "Nový program"
+msgstr "Nový program"
+
+msgctxt "settings"
+msgid "Přepnutí platí hned. Živý přenos a výsledky z programu fungují při obou volbách."
+msgstr "Prepnutie platí hneď. Živý prenos a výsledky z programu fungujú pri oboch voľbách."
+
+msgctxt "settings"
+msgid "Nový párovací soubor"
+msgstr "Nový párovací súbor"
+
+msgctxt "settings"
+msgid "Připojit počítač konzole"
+msgstr "Pripojiť počítač konzoly"
+
+msgctxt "settings"
+msgid "Adresa LAC, jak ji vidí počítač konzole"
+msgstr "Adresa LAC, ako ju vidí počítač konzoly"
+
+msgctxt "settings"
+msgid "Stáhnout"
+msgstr "Stiahnuť"
+
+msgctxt "settings"
+msgid "Stažený archiv rozbalte na počítači konzole do vlastní složky, například C:\\lac-agent."
+msgstr "Stiahnutý archív rozbaľte na počítači konzoly do vlastného priečinka, napríklad C:\\lac-agent."
+
+msgctxt "settings"
+msgid "Na počítači konzole uložte program lac-agent.exe do vlastní složky, například C:\\lac-agent, a stažený soubor vložte k němu."
+msgstr "Na počítači konzoly uložte program lac-agent.exe do vlastného priečinka, napríklad C:\\lac-agent, a stiahnutý súbor vložte k nemu."
+
+msgctxt "settings"
+msgid "Přihlaste se do Windows uživatelem, pod kterým běží ovládání konzole, a spusťte lac-agent.exe. Okno napíše OK, nebo co je špatně."
+msgstr "Prihláste sa do Windows používateľom, pod ktorým beží ovládanie konzoly, a spustite lac-agent.exe. Okno napíše OK, alebo čo je zle."
+
+msgctxt "settings"
+msgid "Obnovte tuto stránku. Program má být připojený."
+msgstr "Obnovte túto stránku. Program má byť pripojený."
+
+msgctxt "settings"
+msgid "Stažený soubor obsahuje přístupový klíč k LAC. Program si ho po nastavení smaže. Nikam ho neposílejte a kopie smažte."
+msgstr "Stiahnutý súbor obsahuje prístupový kľúč k LAC. Program si ho po nastavení zmaže. Nikam ho neposielajte a kópie zmažte."
+
+msgctxt "settings"
+msgid "Odpojit program"
+msgstr "Odpojiť program"
+
+msgctxt "settings"
+msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
+msgstr "Pripojený program prestane fungovať, kým na počítači konzoly nebude nový súbor. Ovládanie sa vráti na doterajšie. Pokračovať?"
