@@ -3033,3 +3033,31 @@ msgstr "Disconnect the program"
 msgctxt "settings"
 msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
 msgstr "The connected program stops working until the new file is on the console PC. The control goes back to the previous one. Continue?"
+
+msgctxt "errors"
+msgid "Nejdřív program připojte."
+msgstr "Connect the program first."
+
+msgctxt "errors"
+msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
+msgstr "The program file of version %s is missing on LAC or does not match its checksum."
+
+msgctxt "settings"
+msgid "Verze programu na PC konzole"
+msgstr "Program version on the console PC"
+
+msgctxt "settings"
+msgid "neaktualizovat"
+msgstr "do not update"
+
+msgctxt "settings"
+msgid "soubor na LAC chybí"
+msgstr "file missing on LAC"
+
+msgctxt "settings"
+msgid "Nastavit verzi"
+msgstr "Set version"
+
+msgctxt "settings"
+msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
+msgstr "The program downloads and starts the chosen version by itself; during a game it waits for the game to end. If the new version does not work, it returns to the previous one."

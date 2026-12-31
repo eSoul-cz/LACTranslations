@@ -2461,3 +2461,31 @@ msgstr "Programm trennen"
 msgctxt "settings"
 msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
 msgstr "Das verbundene Programm funktioniert erst wieder, wenn die neue Datei auf dem Konsolen-PC liegt. Die Steuerung wechselt zur bisherigen zurück. Fortfahren?"
+
+msgctxt "errors"
+msgid "Nejdřív program připojte."
+msgstr "Verbinden Sie zuerst das Programm."
+
+msgctxt "errors"
+msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
+msgstr "Die Programmdatei der Version %s fehlt auf LAC oder stimmt nicht mit ihrer Prüfsumme überein."
+
+msgctxt "settings"
+msgid "Verze programu na PC konzole"
+msgstr "Programmversion auf dem Konsolen-PC"
+
+msgctxt "settings"
+msgid "neaktualizovat"
+msgstr "nicht aktualisieren"
+
+msgctxt "settings"
+msgid "soubor na LAC chybí"
+msgstr "Datei fehlt auf LAC"
+
+msgctxt "settings"
+msgid "Nastavit verzi"
+msgstr "Version festlegen"
+
+msgctxt "settings"
+msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
+msgstr "Das Programm lädt die gewählte Version selbst herunter und startet sie; während eines Spiels wartet es auf dessen Ende. Funktioniert die neue Version nicht, kehrt es zur vorherigen zurück."

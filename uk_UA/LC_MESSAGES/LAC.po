@@ -2471,3 +2471,31 @@ msgstr "Відключити програму"
 msgctxt "settings"
 msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
 msgstr "Підключена програма не працюватиме, доки на ПК консолі не буде нового файлу. Керування повернеться до попереднього. Продовжити?"
+
+msgctxt "errors"
+msgid "Nejdřív program připojte."
+msgstr "Спочатку підключіть програму."
+
+msgctxt "errors"
+msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
+msgstr "Файл програми версії %s відсутній у LAC або не відповідає контрольній сумі."
+
+msgctxt "settings"
+msgid "Verze programu na PC konzole"
+msgstr "Версія програми на ПК консолі"
+
+msgctxt "settings"
+msgid "neaktualizovat"
+msgstr "не оновлювати"
+
+msgctxt "settings"
+msgid "soubor na LAC chybí"
+msgstr "файл відсутній у LAC"
+
+msgctxt "settings"
+msgid "Nastavit verzi"
+msgstr "Встановити версію"
+
+msgctxt "settings"
+msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
+msgstr "Програма сама завантажує та запускає вибрану версію; під час гри чекає на її завершення. Якщо нова версія не працює, вона повертається до попередньої."

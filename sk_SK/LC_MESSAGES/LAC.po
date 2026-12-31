@@ -2471,3 +2471,31 @@ msgstr "Odpojiť program"
 msgctxt "settings"
 msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
 msgstr "Pripojený program prestane fungovať, kým na počítači konzoly nebude nový súbor. Ovládanie sa vráti na doterajšie. Pokračovať?"
+
+msgctxt "errors"
+msgid "Nejdřív program připojte."
+msgstr "Najprv program pripojte."
+
+msgctxt "errors"
+msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
+msgstr "Súbor programu verzie %s na LAC chýba alebo nesúhlasí s kontrolným súčtom."
+
+msgctxt "settings"
+msgid "Verze programu na PC konzole"
+msgstr "Verzia programu na PC konzoly"
+
+msgctxt "settings"
+msgid "neaktualizovat"
+msgstr "neaktualizovať"
+
+msgctxt "settings"
+msgid "soubor na LAC chybí"
+msgstr "súbor na LAC chýba"
+
+msgctxt "settings"
+msgid "Nastavit verzi"
+msgstr "Nastaviť verziu"
+
+msgctxt "settings"
+msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
+msgstr "Program si vybranú verziu stiahne a spustí sám, počas hry počká na jej koniec. Keď nová verzia nefunguje, vráti sa k predchádzajúcej."
