@@ -2461,3 +2461,51 @@ msgstr "Déconnecter le programme"
 msgctxt "settings"
 msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
 msgstr "Le programme connecté cessera de fonctionner tant que le nouveau fichier ne sera pas sur le PC de la console. Le contrôle revient à l’ancien. Continuer ?"
+
+msgctxt "errors"
+msgid "Nejdřív program připojte."
+msgstr "Connectez d’abord le programme."
+
+msgctxt "errors"
+msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
+msgstr "Le fichier du programme en version %s est absent de LAC ou ne correspond pas à sa somme de contrôle."
+
+msgctxt "settings"
+msgid "Verze programu na PC konzole"
+msgstr "Version du programme sur le PC de la console"
+
+msgctxt "settings"
+msgid "neaktualizovat"
+msgstr "ne pas mettre à jour"
+
+msgctxt "settings"
+msgid "soubor na LAC chybí"
+msgstr "fichier absent de LAC"
+
+msgctxt "settings"
+msgid "Nastavit verzi"
+msgstr "Définir la version"
+
+msgctxt "settings"
+msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
+msgstr "Le programme télécharge et lance lui-même la version choisie ; pendant une partie, il attend qu’elle se termine. Si la nouvelle version ne fonctionne pas, il revient à la précédente."
+
+msgctxt "settings"
+msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
+msgstr "Le fichier de la version choisie %s manque sur LAC ou ne correspond pas à sa somme de contrôle ; le programme ne la recevra pas et garde la sienne. Déposez de nouveau la version sur LAC ou choisissez-en une autre."
+
+msgctxt "settings"
+msgid "Program běží ve vybrané verzi %s."
+msgstr "Le programme tourne dans la version choisie %s."
+
+msgctxt "settings"
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "Le programme tourne encore dans la version %s ; la version choisie est %s. Il la télécharge seul : en général aussitôt, après la partie en cours le cas échéant, au plus tard dans les 6 heures. Rechargez la page pour voir l’état. S’il reste sur l’ancienne, la nouvelle version n’a pas fonctionné sur cet ordinateur."
+
+msgctxt "settings"
+msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
+msgstr "Le programme télécharge la version choisie %s dès qu’il est connecté : environ une minute après le démarrage de l’ordinateur, sinon au plus tard dans les 6 heures."
+
+msgctxt "settings"
+msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
+msgstr "Le programme tourne dans la version %s. LAC ne le met pas à jour tant que vous n’en choisissez pas une."
