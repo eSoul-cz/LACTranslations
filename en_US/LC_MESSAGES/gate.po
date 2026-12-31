@@ -589,3 +589,43 @@ msgstr "For the first screen. The message comes only when the screen stays activ
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr "Group ranking"
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr "Incomplete data since"
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr "Live data are approximate, not every hit arrives. The results after the game count."
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr "Feed interrupted, the agent does not answer"
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr "Feed interrupted, the agent has no connection to the console"
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr "No live score for this game"
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr "Hits"
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr "Hit"
+
+msgctxt "live"
+msgid "Body"
+msgstr "Points"
+
+msgctxt "live"
+msgid "Hráči"
+msgstr "Players"
+
+msgctxt "live"
+msgid "Hra"
+msgstr "Game"

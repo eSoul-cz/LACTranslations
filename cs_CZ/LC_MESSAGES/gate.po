@@ -589,3 +589,43 @@ msgstr "Platí pro první obrazovku. Zpráva se ukáže jen tehdy, když obrazov
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr "Pořadí skupiny"
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr "Neúplné údaje od"
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr "Přenos přerušen, agent neodpovídá"
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr "Přenos přerušen, agent nemá spojení s konzolí"
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr "U této hry se body živě nepočítají"
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr "Zásahy"
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr "Zasažen"
+
+msgctxt "live"
+msgid "Body"
+msgstr "Body"
+
+msgctxt "live"
+msgid "Hráči"
+msgstr "Hráči"
+
+msgctxt "live"
+msgid "Hra"
+msgstr "Hra"

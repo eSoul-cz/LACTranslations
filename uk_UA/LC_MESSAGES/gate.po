@@ -589,3 +589,43 @@ msgstr "Для першого екрана. Повідомлення з'явит
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr "Рейтинг групи"
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr "Неповні дані з"
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr "Живі дані орієнтовні, доходять не всі влучання. Дійсні результати після гри."
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr "Передачу перервано, агент не відповідає"
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr "Трансляцію перервано, агент не має зв’язку з консоллю"
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr "Для цієї гри бали наживо не рахуються"
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr "Влучання"
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr "Уражень"
+
+msgctxt "live"
+msgid "Body"
+msgstr "Очки"
+
+msgctxt "live"
+msgid "Hráči"
+msgstr "Гравці"
+
+msgctxt "live"
+msgid "Hra"
+msgstr "Гра"

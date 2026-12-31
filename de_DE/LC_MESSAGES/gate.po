@@ -589,3 +589,43 @@ msgstr "Gilt für den ersten Bildschirm. Die Meldung erscheint nur, wenn der Bil
 msgctxt "screens"
 msgid "Pořadí skupiny"
 msgstr "Rangliste der Gruppe"
+
+msgctxt "live"
+msgid "Neúplné údaje od"
+msgstr "Unvollständige Daten seit"
+
+msgctxt "live"
+msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
+msgstr "Live-Daten sind Näherungen, nicht jeder Treffer kommt an. Es gelten die Ergebnisse nach dem Spiel."
+
+msgctxt "live"
+msgid "Přenos přerušen, agent neodpovídá"
+msgstr "Übertragung unterbrochen, der Agent antwortet nicht"
+
+msgctxt "live"
+msgid "Přenos přerušen, agent nemá spojení s konzolí"
+msgstr "Übertragung unterbrochen, der Agent hat keine Verbindung zur Konsole"
+
+msgctxt "live"
+msgid "U této hry se body živě nepočítají"
+msgstr "Bei diesem Spiel gibt es keine Live-Punkte"
+
+msgctxt "live"
+msgid "Zásahy"
+msgstr "Treffer"
+
+msgctxt "live"
+msgid "Zasažen"
+msgstr "Getroffen"
+
+msgctxt "live"
+msgid "Body"
+msgstr "Punkte"
+
+msgctxt "live"
+msgid "Hráči"
+msgstr "Spieler"
+
+msgctxt "live"
+msgid "Hra"
+msgstr "Spiel"
