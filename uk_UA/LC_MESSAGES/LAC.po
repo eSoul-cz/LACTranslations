@@ -2509,13 +2509,33 @@ msgid "Program běží ve vybrané verzi %s."
 msgstr "Програма працює у вибраній версії %s."
 
 msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "Програма поки працює у версії %s, вибрана — %s. Вона завантажить її сама: зазвичай одразу, під час гри — після її завершення, щонайпізніше за 6 годин. Стан побачите після оновлення сторінки. Якщо залишиться стара, нова версія на цьому комп’ютері не запрацювала."
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "Програма поки працює у версії %s, вибрана — %s. Вона завантажить її сама, зазвичай одразу; якщо йде гра, зачекає й спробує пізніше. Якщо залишиться стара, нова версія на цьому комп’ютері не запрацювала."
 
 msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
-msgstr "Вибрану версію %s програма завантажить, коли підключиться: приблизно за хвилину після запуску комп’ютера, інакше щонайпізніше за 6 годин."
+msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
+msgstr "Вибрану версію %s програма завантажить, коли підключиться, зазвичай приблизно за хвилину після запуску комп’ютера."
 
 msgctxt "settings"
 msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
 msgstr "Програма працює у версії %s. Доки ви не виберете версію, LAC її не оновлює."
+
+msgctxt "errors"
+msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
+msgstr "Не вдалося прочитати папку з випусками програми, задану в LAC_AGENT_RELEASES."
+
+msgctxt "errors"
+msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
+msgstr "Вибір збережено, але програма зараз не встановлює цю версію. Її відповідь: %s"
+
+msgctxt "settings"
+msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
+msgstr "Версію %s не вдалося запустити, далі працює %s. Програма не пробуватиме її знову, виберіть іншу версію."
+
+msgctxt "settings"
+msgid "Nová verze se včas nespojila s LAC."
+msgstr "Нова версія не встигла зв’язатися з LAC."
+
+msgctxt "settings"
+msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
+msgstr "Нова версія кілька разів завершувала роботу, перш ніж зв’язатися з LAC."

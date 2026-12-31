@@ -2499,13 +2499,33 @@ msgid "Program běží ve vybrané verzi %s."
 msgstr "Le programme tourne dans la version choisie %s."
 
 msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "Le programme tourne encore dans la version %s ; la version choisie est %s. Il la télécharge seul : en général aussitôt, après la partie en cours le cas échéant, au plus tard dans les 6 heures. Rechargez la page pour voir l’état. S’il reste sur l’ancienne, la nouvelle version n’a pas fonctionné sur cet ordinateur."
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "Le programme tourne encore dans la version %s ; la version choisie est %s. Il la télécharge seul, en général aussitôt ; pendant une partie, il attend et réessaie plus tard. S’il reste sur l’ancienne, la nouvelle version n’a pas fonctionné sur cet ordinateur."
 
 msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
-msgstr "Le programme télécharge la version choisie %s dès qu’il est connecté : environ une minute après le démarrage de l’ordinateur, sinon au plus tard dans les 6 heures."
+msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
+msgstr "Le programme télécharge la version choisie %s dès qu’il est connecté, en général une minute environ après le démarrage de l’ordinateur."
 
 msgctxt "settings"
 msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
 msgstr "Le programme tourne dans la version %s. LAC ne le met pas à jour tant que vous n’en choisissez pas une."
+
+msgctxt "errors"
+msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
+msgstr "Impossible de lire le dossier des versions du programme indiqué dans LAC_AGENT_RELEASES."
+
+msgctxt "errors"
+msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
+msgstr "Le choix est enregistré, mais le programme n’installe pas la version pour le moment. Sa réponse : %s"
+
+msgctxt "settings"
+msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
+msgstr "La version %s n’a pas pu démarrer ; la %s continue de tourner. Le programme ne la réessaiera pas, choisissez une autre version."
+
+msgctxt "settings"
+msgid "Nová verze se včas nespojila s LAC."
+msgstr "La nouvelle version n’a pas joint LAC à temps."
+
+msgctxt "settings"
+msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
+msgstr "La nouvelle version s’est arrêtée plusieurs fois avant de joindre LAC."

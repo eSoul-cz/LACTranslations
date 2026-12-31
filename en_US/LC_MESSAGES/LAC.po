@@ -3071,13 +3071,33 @@ msgid "Program běží ve vybrané verzi %s."
 msgstr "The program runs the chosen version %s."
 
 msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "The program still runs version %s, the chosen one is %s. It downloads it by itself: usually at once, after a running game is over, within 6 hours at the latest. Reload the page to see the state. If it stays on the old one, the new version did not work on this computer."
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "The program still runs version %s, the chosen one is %s. It downloads it by itself, usually at once; while a game is running it waits and tries again later. If it stays on the old one, the new version did not work on this computer."
 
 msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
-msgstr "The program downloads the chosen version %s once it is connected: about a minute after the computer starts, otherwise within 6 hours at the latest."
+msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
+msgstr "The program downloads the chosen version %s once it is connected, usually about a minute after the computer starts."
 
 msgctxt "settings"
 msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
 msgstr "The program runs version %s. LAC does not update it until you choose one."
+
+msgctxt "errors"
+msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
+msgstr "The folder of the program's releases set in LAC_AGENT_RELEASES could not be read."
+
+msgctxt "errors"
+msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
+msgstr "The choice is saved, but the program is not installing the version now. Its reply: %s"
+
+msgctxt "settings"
+msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
+msgstr "Version %s could not be started; %s keeps running. The program will not try it again, choose another version."
+
+msgctxt "settings"
+msgid "Nová verze se včas nespojila s LAC."
+msgstr "The new version did not reach LAC in time."
+
+msgctxt "settings"
+msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
+msgstr "The new version kept stopping before it reached LAC."

@@ -2509,13 +2509,33 @@ msgid "Program běží ve vybrané verzi %s."
 msgstr "Program beží vo vybranej verzii %s."
 
 msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám: obvykle hned, při hře až po jejím konci, nejpozději do 6 hodin. Stav uvidíte po obnovení stránky. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "Program zatiaľ beží vo verzii %s, vybraná je %s. Stiahne si ju sám: zvyčajne hneď, počas hry až po jej konci, najneskôr do 6 hodín. Stav uvidíte po obnovení stránky. Ak zostane pri starej, nová verzia na tomto počítači nefungovala."
+msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
+msgstr "Program zatiaľ beží vo verzii %s, vybraná je %s. Stiahne si ju sám, zvyčajne hneď; keď beží hra, počká a skúsi to neskôr. Ak zostane pri starej, nová verzia na tomto počítači nefungovala."
 
 msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený: po spuštění počítače asi do minuty, jinak nejpozději do 6 hodin."
-msgstr "Vybranú verziu %s si program stiahne, keď bude pripojený: po spustení počítača asi do minúty, inak najneskôr do 6 hodín."
+msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
+msgstr "Vybranú verziu %s si program stiahne, keď bude pripojený, zvyčajne asi minútu po spustení počítača."
 
 msgctxt "settings"
 msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
 msgstr "Program beží vo verzii %s. Kým žiadnu nevyberiete, LAC ho neaktualizuje."
+
+msgctxt "errors"
+msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
+msgstr "Priečinok s vydaniami programu z nastavenia LAC_AGENT_RELEASES sa nepodarilo prečítať."
+
+msgctxt "errors"
+msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
+msgstr "Voľba je uložená, ale program verziu teraz neinštaluje. Jeho odpoveď: %s"
+
+msgctxt "settings"
+msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
+msgstr "Verziu %s sa nepodarilo spustiť, ďalej beží %s. Program ju znova neskúsi, vyberte inú verziu."
+
+msgctxt "settings"
+msgid "Nová verze se včas nespojila s LAC."
+msgstr "Nová verzia sa včas nespojila s LAC."
+
+msgctxt "settings"
+msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
+msgstr "Nová verzia sa opakovane ukončila skôr, než sa spojila s LAC."
