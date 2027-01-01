@@ -263,20 +263,20 @@ msgstr "%s zasiahol svojho spoluhráča %s viackrát (%d) ako ktorýkoľvek z je
 
 msgctxt "pod"
 msgid "%s jediný byl zasažen minou."
-msgstr ""
+msgstr "%s bol jediný zasiahnutý mínou."
 
 msgctxt "pod"
 msgid "%s jediná byla zasažena minou."
-msgstr ""
+msgstr "%s jediná bola zasiahnutá mínou."
 
 msgctxt "pod"
 msgid "%s jediné bylo zasaženo minou."
-msgstr ""
+msgstr "%s bolo jediné, ktoré zasiahla mína."
 
 msgctxt "user"
 msgid "%s proti %s většinou prohrává, ale teď jí porazila."
-msgstr ""
+msgstr "%s proti %s väčšinou prehráva, ale teraz ju porazila."
 
 msgctxt "pod"
 msgid "%s získal %.1fx tolik bonusů co ostatní."
-msgstr ""
+msgstr "%s získal %.1fx toľko bonusov ako ostatní."

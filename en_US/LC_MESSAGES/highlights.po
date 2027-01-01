@@ -271,12 +271,12 @@ msgstr ""
 
 msgctxt "pod"
 msgid "%s jediné bylo zasaženo minou."
-msgstr ""
+msgstr "%s was the only one to be hit by a pod."
 
 msgctxt "user"
 msgid "%s proti %s většinou prohrává, ale teď jí porazila."
-msgstr ""
+msgstr "Typically, %s loses to %s, but this time she has managed to defeat her."
 
 msgctxt "pod"
 msgid "%s získal %.1fx tolik bonusů co ostatní."
-msgstr ""
+msgstr "%s gained %.1fx as many powers as the others."

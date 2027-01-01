@@ -755,4 +755,4 @@ msgstr "Hrajte hru v deň svojich narodenín 4 rôzne roky."
 
 msgctxt "Páté narozeniny v aréně"
 msgid "Zahraj si hru na svoje narozeniny 5 různých let."
-msgstr ""
+msgstr "Zahraj si hru na svoje narodeniny v 5 rôznych rokoch."

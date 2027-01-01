@@ -258,4 +258,4 @@ msgid "ANIME"
 msgstr ""
 
 msgid "K-POP 1"
-msgstr ""
+msgstr "K-POP 1"

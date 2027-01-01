@@ -263,7 +263,7 @@ msgstr "%s a touché son coéquipier %s plus de fois (%d) que n'importe lequel d
 
 msgctxt "pod"
 msgid "%s získal %.1fx tolik bonusů co ostatní."
-msgstr ""
+msgstr "%s a reçu %.1fx autant de bonus que les autres."
 
 msgctxt "pod"
 msgid "%s jediný byl zasažen minou."
@@ -271,11 +271,11 @@ msgstr ""
 
 msgctxt "user"
 msgid "%s proti %s většinou prohrává, ale teď jí porazila."
-msgstr ""
+msgstr "%s contre %s elle perd généralement, mais cette fois-ci, elle l'a battue."
 
 msgctxt "pod"
 msgid "%s jediné bylo zasaženo minou."
-msgstr ""
+msgstr "%s a été le seul à être touché par une mine."
 
 msgctxt "pod"
 msgid "%s jediná byla zasažena minou."

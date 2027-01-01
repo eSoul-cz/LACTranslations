@@ -690,80 +690,80 @@ msgstr "agent"
 
 msgctxt "bonus"
 msgid "neviditelnost"
-msgstr ""
+msgstr "neviditeľnosť"
 
 msgctxt "group"
 msgid "Předchozí hra hráče %s"
-msgstr ""
+msgstr "Predchádzajúca hra hráča %s"
 
 msgctxt "group"
 msgid "Následující hra hráče %s"
-msgstr ""
+msgstr "Nasledujúca hra hráča %s"
 
 msgctxt "player.ranking.elo"
 msgid "Vysvětlení hodnocení"
-msgstr ""
+msgstr "Vysvetlenie hodnotenia"
 
 msgctxt "info"
 msgid "Hudební mód"
-msgstr ""
+msgstr "Hudobný mód"
 
 msgctxt "info"
 msgid "Skupina"
-msgstr ""
+msgstr "Skupina"
 
 msgid "Bodování"
-msgstr ""
+msgstr "Bodovanie"
 
 msgctxt "info"
 msgid "Body za výstřel"
-msgstr ""
+msgstr "Body na výstrel"
 
 msgctxt "bonus"
 msgid "samopal"
-msgstr ""
+msgstr "samopal"
 
 msgctxt "bonus"
 msgid "štít"
-msgstr ""
+msgstr "štít"
 
 msgid "Legenda"
-msgstr ""
+msgstr "Legenda"
 
 msgid "Skóre"
-msgstr ""
+msgstr "Skóre"
 
 msgid "Výstřely"
-msgstr ""
+msgstr "Výstrely"
 
 msgid "Zásahy"
-msgstr ""
+msgstr "Zásahy"
 
 msgid "Smrti"
-msgstr ""
+msgstr "Úmrtia"
 
 msgid "Analýza hry - zajímavosti"
-msgstr ""
+msgstr "Analýza hry - zaujímavé fakty"
 
 msgctxt "group"
 msgid "Předchozí hra"
-msgstr ""
+msgstr "Predchádzajúca hra"
 
 msgctxt "group"
 msgid "Následující hra"
-msgstr ""
+msgstr "Nasledujúca hra"
 
 msgid "Trofej"
 msgstr ""
 
 msgid "Herní úroveň"
-msgstr ""
+msgstr "Úroveň hry"
 
 msgid "Herní výkon"
 msgstr "Herný výkon"
 
 msgid "Výsledky týmů"
-msgstr ""
+msgstr "Výsledky tímov"
 
 msgctxt "hits"
 msgid "Zasáhlo si hráče"
@@ -775,59 +775,59 @@ msgstr ""
 
 msgctxt "hits"
 msgid "Hry proti dalším týmům"
-msgstr ""
+msgstr "Hry proti ďalším tímom"
 
 msgid "Fotky ze hry jsou nastaveny jako veřejné."
-msgstr ""
+msgstr "Fotografie z hry sú nastavené ako verejné."
 
 msgid "Fotky ze hry jsou nastaveny jako neveřejné. Pro zobrazení fotek je třeba přístup přes speciální odkaz, nebo přihlášení do LaserLigy."
-msgstr ""
+msgstr "Fotografie z hry sú nastavené ako neverejné. Ak si chcete pozrieť fotografie, musíte sa dostať cez špeciálny odkaz alebo sa prihlásiť do LaserLigy."
 
 msgid "Opravdu chcete zveřejnit fotky z této hry? Fotky uvidí kdokoliv, kdo si zobrazí výsledky této hry, ale nebude je moci stáhnout."
-msgstr ""
+msgstr "Naozaj chcete zverejniť obrázky z tejto hry? Každý, kto si pozrie výsledky tejto hry, bude môcť vidieť fotografie, ale nebude si ich môcť stiahnuť."
 
 msgid "Opravdu chcete zrušit zveřejnění fotek z této hry? Fotky uvidí jen hráči hry, nebo ten, kdo přejde na výsledky se speciálním odkazem."
-msgstr ""
+msgstr "Naozaj chcete zrušiť zverejnenie fotografií z tejto hry? Fotografie uvidia len hráči hry alebo tí, ktorí prejdú na výsledky pomocou špeciálneho odkazu."
 
 msgid "Stahování fotek může chvíli trvat. Pokud se stahování nespustí, počkejte několik minut a zkuste to znovu."
-msgstr ""
+msgstr "Sťahovanie fotografií môže chvíľu trvať. Ak sa sťahovanie nespustí, počkajte niekoľko minút a skúste to znova."
 
 msgid "Fotky"
-msgstr ""
+msgstr "Fotografie"
 
 msgid "Fotka ze hry %s"
-msgstr ""
+msgstr "Fotografia z hry %s"
 
 msgid "Stáhnout fotky"
-msgstr ""
+msgstr "Stiahnite si fotografie"
 
 msgid "Zveřejnit fotky"
-msgstr ""
+msgstr "Publikovanie fotografií"
 
 msgid "Umístění"
-msgstr ""
+msgstr "Umiestnenie"
 
 msgid "Zásahy spoluhráčů"
-msgstr ""
+msgstr "Zásahy spoluhráčov"
 
 msgid "K:D"
-msgstr ""
+msgstr "K:D"
 
 msgid "Přesnost"
-msgstr ""
+msgstr "Presnosť"
 
 msgid "Srovnání s protihráči"
-msgstr ""
+msgstr "Porovnanie so súpermi"
 
 msgctxt "bests"
 msgid "Zobrazit všechny trofeje"
-msgstr ""
+msgstr "Zobraziť všetky trofeje"
 
 msgid "Rozpad skóre a herní úrovně"
-msgstr ""
+msgstr "Rozdelenie skóre a hernej úrovne"
 
 msgid "Zohlednění vašich protihráčů. Pokud hrajete proti slabším, vaše herní úroveň se sníží. Naopak, pokud hrajete proti silným hráčům, vaše herní úroveň se zvýší."
-msgstr ""
+msgstr "Zohľadnenie súperov. Ak hráte proti slabším hráčom, vaša úroveň hry sa zníži. Naopak, ak hráte proti silným hráčom, vaša herná úroveň sa zvýši."
 
 msgid "Čas mrtvý"
 msgstr ""
@@ -846,86 +846,86 @@ msgstr[3] ""
 
 msgctxt "today"
 msgid "Klikněte níže na okénko pro zobrazení tabulky dnešního pořadí."
-msgstr ""
+msgstr "Kliknite nižšie na okienko pre zobrazenie tabuľky dnešného poradia."
 
 msgctxt "today"
 msgid "Zobrazit dnešní pořadí"
-msgstr ""
+msgstr "Zobraziť dnešné poradie"
 
 msgid "Umístění v žebříčku"
-msgstr ""
+msgstr "Umiestnenie v rebríčku"
 
 msgctxt "today"
 msgid "Klikněte níže na okénko pro zobrazení grafu vašeho umístění."
-msgstr ""
+msgstr "Kliknite nižšie na okienko pre zobrazenie grafu vášho umiestnenia."
 
 msgctxt "today"
 msgid "Zobrazit umístění"
-msgstr ""
+msgstr "Zobraziť umiestnenie"
 
 msgid "Zásahy:Smrti"
-msgstr ""
+msgstr "Zásahy:Úmrtia"
 
 msgid "Zrušit zveřejnění fotek"
-msgstr ""
+msgstr "Zrušenie zverejnenia fotografií"
 
 msgctxt "hits"
 msgid "Zásahy do týmů"
-msgstr ""
+msgstr "Zásahy do týmov"
 
 msgctxt "hits"
 msgid "Smrti od týmů"
-msgstr ""
+msgstr "Smrti od tímov"
 
 msgctxt "bests"
 msgid "Bohužel na tebe nesedí žádná z trofejí..."
-msgstr ""
+msgstr "Bohužiaľ na teba nesedí žiadna z trofejí..."
 
 msgid "Smrti od min"
-msgstr ""
+msgstr "Úmrtia z mín"
 
 msgctxt "achievements"
 msgid "Získaná ocenění"
-msgstr ""
+msgstr "Získané ocenenia"
 
 msgid "Bonusové skóre"
-msgstr ""
+msgstr "Bonusové skóre"
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus nepracuje se skórem, ale s herní úrovní hráče z dané hry."
-msgstr ""
+msgstr "Algoritmus nepracuje so skóre, ale s úrovňou hry hráča z hry."
 
 msgctxt "player.ranking.elo"
 msgid "Rozdíl k herní úrovni se počítá upraveným ELO algoritmem, který vyhodnocuje výsledky jednotlivých hráčů mezi sebou. Pro každého protihráče a spoluhráče vypočítá pravděpodobnost, že daného hráče porazíte a poté podle skutečných výsledků vás ohodnotí body. Porovnání se spoluhráči navíc nemá takovou váhu jako protihráči."
-msgstr ""
+msgstr "Rozdiel do hernej úrovne sa vypočítava pomocou upraveného algoritmu ELO, ktorý vyhodnocuje výsledky jednotlivých hráčov proti sebe. Pre každého súpera a spoluhráča vypočíta pravdepodobnosť porážky daného hráča a potom vám na základe skutočných výsledkov pridelí body. Porovnanie so spoluhráčmi navyše nemá takú váhu ako so súpermi."
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus zároveň přihlíží k vyrovnání týmů a pokud jsou týmy nevyrovnané, upraví své hodnoty."
-msgstr ""
+msgstr "Algoritmus berie do úvahy aj vyrovnanosť tímov a upravuje svoje hodnoty, ak sú tímy nevyrovnané."
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."
-msgstr ""
+msgstr "V nasledujúcom porovnaní je niekoľko hodnôt. Najdôležitejšia je však šanca na výhru a skutočný výsledok. Ak je skutočný výsledok väčší ako šanca na výhru, získate body. Ak je menší, body strácate. O tom, koľko bodov stratíte, rozhoduje rozdiel hodnôt šance na výhru a výsledku, ale aj koeficient výhry."
 
 msgctxt "player.ranking.elo"
 msgid "Srovnání s jednotlivými hráči"
-msgstr ""
+msgstr "Porovnanie s jednotlivými hráčmi"
 
 msgctxt "player.ranking.elo"
 msgid "Šance na výhru nad hráčem"
-msgstr ""
+msgstr "Šance na výhru proti hráčovi"
 
 msgctxt "player.ranking.elo"
 msgid "Reálný výsledek"
-msgstr ""
+msgstr "Skutočný výsledok"
 
 msgctxt "player.ranking.elo"
 msgid "Co to znamená?"
-msgstr ""
+msgstr "Čo to znamená?"
 
 msgctxt "player.ranking.elo"
 msgid "Hodnota blízká 100% znamená definitivní výhru.<br>Hodnota blízká 50% je remíza (totožná herní úroveň).<br>Hodnota 0% je definitivní prohra."
-msgstr ""
+msgstr "Hodnota blízka 100 % je definitívna výhra.<br>Hodnota blízka 50 % je remíza (identická úroveň hry).<br>Hodnota 0 % je definitívna prehra."
 
 msgctxt "player.ranking.elo"
 msgid "Koeficient výhry"
@@ -933,20 +933,20 @@ msgstr ""
 
 msgctxt "player.ranking.elo"
 msgid "Hodnota vypočítaná podle toho, jak jsou hráči vyrovnaní. Výsledná hodnota násobí počet bodů."
-msgstr ""
+msgstr "Hodnota vypočítaná na základe toho, ako sú hráči vyrovnaní. Výsledná hodnota sa vynásobí počtom bodov."
 
 msgctxt "player.ranking.elo"
 msgid "Získáno bodů z hráče"
-msgstr ""
+msgstr "Body získané od hráča"
 
 msgid "Stáhnout fotky manuálně"
-msgstr ""
+msgstr "Stiahnuť fotky ručne"
 
 msgid "Pokud se po chvíli stahování nespustí, zkuste použít následující odkaz:"
-msgstr ""
+msgstr "Ak sa po chvíli sťahovania nespustí, skúste použiť nasledujúci odkaz:"
 
 msgid "Postih za použití zbraně"
-msgstr ""
+msgstr "Trest za použitie zbrane"
 
 msgid "Hra nebyla nalezena"
 msgstr "Hra nebola nájdená"

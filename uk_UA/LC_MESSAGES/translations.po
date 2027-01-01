@@ -2855,187 +2855,187 @@ msgstr[2] ""
 msgstr[3] ""
 
 msgid "Plánované turnaje laser game"
-msgstr ""
+msgstr "Заплановані турніри з лазерної гри"
 
 msgid "Odehrané turnaje laser game"
-msgstr ""
+msgstr "Проведені турніри з лазер-гейму"
 
 msgid "Poměřte síly s dalšími hráči laser game! Následující turnaje jsou organizovány v arénách využívající Laser Ligu."
-msgstr ""
+msgstr "Зміряйте сили з іншими гравцями лазерної гри! Наступні турніри організовуються в аренах, що використовують Laser Liga."
 
 msgid "Poměřte síly s dalšími hráči laser game! Následující turnaje byli organizovány v arénách využívající Laser Ligu."
-msgstr ""
+msgstr "Зміряйте сили з іншими гравцями лазерної гри! Наступні турніри були організовані на аренах, що використовують Laser Liga."
 
 msgid "Aktuálně nějsou plánované žádné akce laser game"
-msgstr ""
+msgstr "Наразі не заплановано жодних заходів з лазерних ігор"
 
 msgctxt "pageTitles"
 msgid "Plánované turnaje"
-msgstr ""
+msgstr "Заплановані турніри"
 
 msgctxt "pageDescription"
 msgid "Turnaje plánované v laser arénách, které budou probíhat v následujících měsících."
-msgstr ""
+msgstr "Турніри, заплановані в лазерних аренах, які відбудуться в найближчі місяці."
 
 msgid "Proběhlé akce"
-msgstr ""
+msgstr "Минулі події"
 
 msgid "Proběhlé akce laser game"
-msgstr ""
+msgstr "Минулі заходи лазерної гри"
 
 msgctxt "pageTitles"
 msgid "Proběhlé akce"
-msgstr ""
+msgstr "Минулі події"
 
 msgctxt "pageDescription"
 msgid "Akce v laser arénách, které už proběhli."
-msgstr ""
+msgstr "Події в лазерних аренах, які вже відбулися."
 
 msgid "Druhého kola turnaje se celkem zůčastnilo 6 týmů. Nekteré týmy byli nové, ale většina se již účastnila na jaře. Všechny týmy získali body do celkové tabulky."
-msgstr ""
+msgstr "У другому раунді турніру загалом взяли участь 6 команд. Деякі команди були новими, але більшість уже брала участь навесні. Усі команди отримали очки до загальної таблиці."
 
 msgid "Proti prvnímu turnaji přibyly dva týmy - Čepička gang 2.0 a tým domažlické arény: Star Doms. První a druhé místo si potvrdili týmy MTF a PoCemKamDeš. Tým Farmáři nepříjmeně překvapil, jelikož místo minulého třetího místa skončil šestý. V celkové tabulce se ale nic nezměnilo a tým Farmáři se drží s náskokem 1 bod na třetím místě. Bude ale velmi záležet na výsledcích posledního turnaje."
-msgstr ""
+msgstr "Порівняно з першим турніром додалися дві команди — Čepička gang 2.0 та команда арени в Домажліце: Star Doms. Перше та друге місця підтвердили команди MTF та PoCemKamDeš. Команда Farmáři неприємно здивувала, оскільки замість минулого третього місця фінішувала шостою. У загальній таблиці, однак, нічого не змінилося, і команда Farmáři тримається з перевагою в 1 очко на третьому місці. Але багато чого залежатиме від результатів останнього турніру."
 
 msgid "Budeme se těšit na posledním kole na podzim 29.10.2023. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
-msgstr ""
+msgstr "З нетерпінням чекаємо на останній раунд восени 29.10.2023. Реєстрація вже відкрита, команди, які сплатили стартовий внесок, тренуються за 50 Kč / гравець, і тренування окупаються!"
 
 msgid "Celkem se zúčastnilo 10 týmů, kde většinu tvořili kroužkové děti z Písku a dokonce 2 týmy přijeli z Budějovické arény. Týmy se utkaly často ve velmi těsných (dokonce byla i jedna remíza) soubojích o medaile a body do celoroční soutěže. Každý tým měl alespoň dvě prohry a jednu výhru. Do soutěže se každému týmu započítají body podle jejich celkového umístění na jednotlivých turnajích. Ještě nás čekají 2, takže o vítězi poháru stále není rozhodnuto a může se stát cokoliv."
-msgstr ""
+msgstr "Загалом у змаганнях взяли участь 10 команд, більшість з яких складали діти з гуртка в Пісеку, а 2 команди навіть приїхали з Будейовіцької арени. Команди часто змагалися у дуже напружених (була навіть одна нічия) поєдинках за медалі та очки до річного заліку. Кожна команда мала щонайменше дві поразки та одну перемогу. У змаганнях кожній команді зараховуються очки відповідно до їхнього загального місця на окремих турнірах. На нас ще чекають 2, тож переможець кубка ще не визначений і може статися що завгодно."
 
 msgid "Je nutné zmínit, že o prvních třech pozicích rozhodovalo pouze nastřílené skóre. Bodově na tom byly týmy stejně! Mezi druhým a třetím místem byl rozdíl pouhé čtyři zásahy ze všech osmi her co týmy hráli."
-msgstr ""
+msgstr "Варто зазначити, що про перші три позиції вирішував лише настріляний рахунок. За очками команди мали однаковий результат! Між другим і третім місцем була різниця лише у чотири влучання в усіх восьми матчах, які команди зіграли."
 
 msgid "Atmosféra byla skvělá a my doufáme, že si to hráči užili, tak jako my. Budeme se těšit v létě 30.7.2023 na další kolo pokročilých. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
-msgstr ""
+msgstr "Атмосфера була чудова, і ми сподіваємося, що гравці отримали від цього таке ж задоволення, як і ми. З нетерпінням чекаємо на наступний раунд для досвідчених гравців, який відбудеться влітку 30.07.2023. Реєстрація вже відкрита, команди, які сплатили стартовий внесок, тренуються за 50 Kč / гравець, і тренування окупаються!"
 
 msgid "Druhého kola turnaje se zůčastnilo 8 týmů. "
-msgstr ""
+msgstr "У другому раунді турніру взяли участь 8 команд. "
 
 msgid "Proti prvnímu turnaji přibyl jeden polo-brněnsný tým: Co jste čekali?"
-msgstr ""
+msgstr "Порівняно з першим турніром додалася одна команда з Брно: Co jste čekali?"
 
 msgid "V porovnání s prvním kolem na jaře se týmy na prvních místech promíchali. První místo si odnesl s čistým štítem tým Stormtoopers, který byl minule třetí. Na druhém místě skončil tým Ambakatam, který byl minule první. Se stejným počtem bodů, ale nižším celkovým skóre byl budějický tým Štramáci B, kteří si oproti minule polepšili o 2 místa. Na čtvrtém místě skončil tým Encephalopathia spongiformis bovina, kterému se tentokrát tak nedařilo a propadli se o 2 místa."
-msgstr ""
+msgstr "У порівнянні з першим туром навесні команди на перших місцях помінялися місцями. Перше місце з чистим рахунком посіла команда Stormtoopers, яка минулого разу була третьою. На другому місці фінішувала команда Ambakatam, яка минулого разу була першою. З однаковою кількістю очок, але нижчим загальним рахунком, опинилася команда Štramáci B з Будейовице, яка порівняно з минулим разом піднялася на 2 місця. На четвертому місці фінішувала команда Encephalopathia spongiformis bovina, якій цього разу не так пощастило і вона опустилася на 2 місця."
 
 msgid "Celkové umístění v lize se moc nezměnilo. První místo drží Ambatakam, druhé a třetí se prohodilo - Stormtroopers a Encephalopathia spongiformis bovina. Na čtvrté místo se posununl tým Štramáci B."
-msgstr ""
+msgstr "Загальне розміщення в лізі майже не змінилося. Перше місце утримує Ambatakam, друге і третє помінялися місцями — Stormtroopers та Encephalopathia spongiformis bovina. На четверте місце піднялася команда Štramáci B."
 
 msgid "Budeme se těšit na posledním kole na podzim 26.11.2023. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
-msgstr ""
+msgstr "З нетерпінням чекаємо на останній раунд восени 26.11.2023. Реєстрація вже відкрита, команди, які сплатили стартовий внесок, тренуються за 50 Kč / гравець, і тренування окупаються!"
 
 msgid "Detail arény"
-msgstr ""
+msgstr "Деталі арени"
 
 msgid "Dnes se zatím nehrály žádné hry"
-msgstr ""
+msgstr "Сьогодні поки що не відбулося жодної гри"
 
 msgid "Žádní hráči neodpovídají filtrům"
-msgstr ""
+msgstr "Жоден гравець не відповідає фільтрам"
 
 msgid "Stahuji"
-msgstr ""
+msgstr "Завантажую"
 
 msgid "Umístění v žebříčku"
-msgstr ""
+msgstr "Рейтинг"
 
 msgid "Na ligu se nelze přihlásit."
-msgstr ""
+msgstr "До ліги неможливо зареєструватися."
 
 msgctxt "pageTitles"
 msgid "%s - Registrace na akci"
-msgstr ""
+msgstr "%s - Реєстрація на захід"
 
 msgctxt "pageDescription"
 msgid "Registrace na akci %s v %s."
-msgstr ""
+msgstr "Реєстрація на захід %s на %s."
 
 msgid "Registrace hráče"
-msgstr ""
+msgstr "Реєстрація гравця"
 
 msgid "Zrušeno"
-msgstr ""
+msgstr "Скасовано"
 
 msgid "Agent"
-msgstr ""
+msgstr "Агент"
 
 msgid "Neviditelnost"
-msgstr ""
+msgstr "Невидимість"
 
 msgid "Štít"
-msgstr ""
+msgstr "Щит"
 
 msgid "%s začala svou cestu laser game hráčky registrací do Laser ligy %s."
-msgstr ""
+msgstr "%s почала свій шлях у лазерних іграх з реєстрації в Laser Liga %s."
 
 msgid "Deathmatch"
-msgstr ""
+msgstr "Deathmatch"
 
 msgid "CSGO"
 msgstr ""
 
 msgid "T.M.A - solo"
-msgstr ""
+msgstr "T.M.A - соло"
 
 msgid "Team deathmatch"
 msgstr ""
 
 msgctxt "errors"
 msgid "E-mail nebo heslo není správné."
-msgstr ""
+msgstr "Електронна адреса або пароль неправильні."
 
 msgid "[LaserLiga] Obnova hesla"
-msgstr ""
+msgstr "[LaserLiga] Відновлення пароля"
 
 msgctxt "mails.reset"
 msgid "Žádost o obnovu hesla"
-msgstr ""
+msgstr "Запит на відновлення пароля"
 
 msgctxt "mail.reset"
 msgid "Zaznamenali jsme novou žádost o obnovu hesla."
-msgstr ""
+msgstr "Ми зареєстрували новий запит на відновлення пароля."
 
 msgctxt "mail.reset"
 msgid "Žádost je platná do: %s"
-msgstr ""
+msgstr "Заявка дійсна до: %s"
 
 msgctxt "mail.reset"
 msgid "Pro obnovu hesla klikněte na odkaz níže."
-msgstr ""
+msgstr "Щоб відновити пароль, натисніть на посилання нижче."
 
 msgctxt "mail.reset"
 msgid "Obnovit heslo"
-msgstr ""
+msgstr "Відновити пароль"
 
 msgid "Fotky byly úspěšně nahrány."
-msgstr ""
+msgstr "Фотографії успішно завантажено."
 
 msgid "Nahrát fotky"
-msgstr ""
+msgstr "Завантажити фотографії"
 
 msgctxt "actions"
 msgid "Nahrát"
-msgstr ""
+msgstr "Завантажити"
 
 msgid "Dodatečná zpráva"
-msgstr ""
+msgstr "Додаткове повідомлення"
 
 msgid "volitelné"
-msgstr ""
+msgstr "опціонально"
 
 msgid "Přidejte zprávu pro adresáta."
-msgstr ""
+msgstr "Додайте повідомлення для адресата."
 
 msgid "Podporuje <a href=\"%s\" target=\"_blank\">Markdown</a> formátování"
-msgstr ""
+msgstr "Підтримує форматування <a href=\"%s\" target=\"_blank\">Markdown</a>"
 
 msgctxt "mail"
 msgid "[%s] Vaše fotky ze hry %s"
-msgstr ""
+msgstr "[%s] Ваші фотографії з гри %s"
 
 msgctxt "mail"
 msgid "Vaše fotky ze hry %s"
-msgstr ""
+msgstr "Ваші фотографії з гри %s"
 
 msgid "Od té doby bohužel ještě nehrála ani jednu hru."
 msgstr ""

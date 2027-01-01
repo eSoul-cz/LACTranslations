@@ -2785,187 +2785,187 @@ msgstr[0] ""
 msgstr[1] ""
 
 msgid "Plánované turnaje laser game"
-msgstr ""
+msgstr "Geplante Laser-Game-Turniere"
 
 msgid "Odehrané turnaje laser game"
-msgstr ""
+msgstr "Abgeschlossene Laser-Game-Turniere"
 
 msgid "Poměřte síly s dalšími hráči laser game! Následující turnaje jsou organizovány v arénách využívající Laser Ligu."
-msgstr ""
+msgstr "Messen Sie Ihre Kräfte mit anderen Lasergame-Spielern! Die folgenden Turniere werden in Arenen organisiert, die die Laser Liga nutzen."
 
 msgid "Poměřte síly s dalšími hráči laser game! Následující turnaje byli organizovány v arénách využívající Laser Ligu."
-msgstr ""
+msgstr "Messen Sie Ihre Kräfte mit anderen Lasergame-Spielern! Die folgenden Turniere wurden in Arenen organisiert, die die Laser Liga nutzen."
 
 msgid "Aktuálně nějsou plánované žádné akce laser game"
-msgstr ""
+msgstr "Derzeit sind keine Lasergame-Veranstaltungen geplant."
 
 msgctxt "pageTitles"
 msgid "Plánované turnaje"
-msgstr ""
+msgstr "Geplante Turniere"
 
 msgctxt "pageDescription"
 msgid "Turnaje plánované v laser arénách, které budou probíhat v následujících měsících."
-msgstr ""
+msgstr "Turniere, die in den kommenden Monaten in den Laser-Arenen stattfinden sollen."
 
 msgid "Proběhlé akce"
-msgstr ""
+msgstr "Vergangene Veranstaltungen"
 
 msgid "Proběhlé akce laser game"
-msgstr ""
+msgstr "Vergangene Laser-Game-Veranstaltungen"
 
 msgctxt "pageTitles"
 msgid "Proběhlé akce"
-msgstr ""
+msgstr "Vergangene Veranstaltungen"
 
 msgctxt "pageDescription"
 msgid "Akce v laser arénách, které už proběhli."
-msgstr ""
+msgstr "Veranstaltungen in Laser-Arenen, die bereits stattgefunden haben."
 
 msgid "Druhého kola turnaje se celkem zůčastnilo 6 týmů. Nekteré týmy byli nové, ale většina se již účastnila na jaře. Všechny týmy získali body do celkové tabulky."
-msgstr ""
+msgstr "An der zweiten Runde des Turniers nahmen insgesamt 6 Teams teil. Einige Teams waren neu, aber die meisten hatten bereits im Frühjahr teilgenommen. Alle Teams sammelten Punkte für die Gesamtwertung."
 
 msgid "Proti prvnímu turnaji přibyly dva týmy - Čepička gang 2.0 a tým domažlické arény: Star Doms. První a druhé místo si potvrdili týmy MTF a PoCemKamDeš. Tým Farmáři nepříjmeně překvapil, jelikož místo minulého třetího místa skončil šestý. V celkové tabulce se ale nic nezměnilo a tým Farmáři se drží s náskokem 1 bod na třetím místě. Bude ale velmi záležet na výsledcích posledního turnaje."
-msgstr ""
+msgstr "Im Vergleich zum ersten Turnier sind zwei Teams hinzugekommen – Čepička Gang 2.0 und das Team der Domažlice-Arena: Star Doms. Die ersten beiden Plätze belegten erneut die Teams MTF und PoCemKamDeš. Das Team Farmáři sorgte für eine unangenehme Überraschung, da es statt des dritten Platzes aus dem letzten Turnier nun Sechster wurde. In der Gesamtwertung hat sich jedoch nichts geändert, und das Team Farmáři liegt weiterhin mit einem Punkt Vorsprung auf dem dritten Platz. Es wird jedoch sehr auf die Ergebnisse des letzten Turniers ankommen."
 
 msgid "Budeme se těšit na posledním kole na podzim 29.10.2023. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
-msgstr ""
+msgstr "Wir freuen uns auf die letzte Runde im Herbst am 29.10.2023. Die Anmeldungen sind bereits offen, Teams mit bezahltem Startgeld trainieren für 50 CZK pro Spieler und das Training zahlt sich aus!"
 
 msgid "Celkem se zúčastnilo 10 týmů, kde většinu tvořili kroužkové děti z Písku a dokonce 2 týmy přijeli z Budějovické arény. Týmy se utkaly často ve velmi těsných (dokonce byla i jedna remíza) soubojích o medaile a body do celoroční soutěže. Každý tým měl alespoň dvě prohry a jednu výhru. Do soutěže se každému týmu započítají body podle jejich celkového umístění na jednotlivých turnajích. Ještě nás čekají 2, takže o vítězi poháru stále není rozhodnuto a může se stát cokoliv."
-msgstr ""
+msgstr "Insgesamt nahmen 10 Teams teil, wobei die meisten aus Kindern des Vereins aus Písek bestanden und sogar 2 Teams aus der Budějovická-Arena angereist waren. Die Teams lieferten sich oft sehr knappe Duelle (es gab sogar ein Unentschieden) um Medaillen und Punkte für den Jahreswettbewerb. Jedes Team hatte mindestens zwei Niederlagen und einen Sieg. Für den Wettbewerb werden jedem Team Punkte entsprechend seiner Gesamtplatzierung bei den einzelnen Turnieren gutgeschrieben. Es stehen noch zwei Turniere aus, sodass der Gewinner des Pokals noch nicht feststeht und alles möglich ist."
 
 msgid "Je nutné zmínit, že o prvních třech pozicích rozhodovalo pouze nastřílené skóre. Bodově na tom byly týmy stejně! Mezi druhým a třetím místem byl rozdíl pouhé čtyři zásahy ze všech osmi her co týmy hráli."
-msgstr ""
+msgstr "Es muss erwähnt werden, dass über die ersten drei Plätze ausschließlich der erspielte Score entschied. Nach Wertungspunkten lagen die Teams gleichauf! Zwischen dem zweiten und dritten Platz lag ein Unterschied von nur vier Treffern aus allen acht Spielen, die die Teams bestritten haben."
 
 msgid "Atmosféra byla skvělá a my doufáme, že si to hráči užili, tak jako my. Budeme se těšit v létě 30.7.2023 na další kolo pokročilých. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
-msgstr ""
+msgstr "Die Atmosphäre war großartig und wir hoffen, dass die Spieler es genauso genossen haben wie wir. Wir freuen uns schon auf die nächste Runde der Fortgeschrittenen am 30.7.2023. Die Anmeldungen sind bereits offen, Teams mit bezahltem Startgeld trainieren für 50 CZK pro Spieler und das Training zahlt sich aus!"
 
 msgid "Druhého kola turnaje se zůčastnilo 8 týmů. "
-msgstr ""
+msgstr "An der zweiten Runde des Turniers nahmen 8 Mannschaften teil. "
 
 msgid "Proti prvnímu turnaji přibyl jeden polo-brněnsný tým: Co jste čekali?"
-msgstr ""
+msgstr "Im Vergleich zum ersten Turnier ist ein Team aus der Umgebung von Brünn hinzugekommen: Co jste čekali?"
 
 msgid "V porovnání s prvním kolem na jaře se týmy na prvních místech promíchali. První místo si odnesl s čistým štítem tým Stormtoopers, který byl minule třetí. Na druhém místě skončil tým Ambakatam, který byl minule první. Se stejným počtem bodů, ale nižším celkovým skóre byl budějický tým Štramáci B, kteří si oproti minule polepšili o 2 místa. Na čtvrtém místě skončil tým Encephalopathia spongiformis bovina, kterému se tentokrát tak nedařilo a propadli se o 2 místa."
-msgstr ""
+msgstr "Im Vergleich zur ersten Runde im Frühjahr hat sich die Reihenfolge der führenden Teams geändert. Den ersten Platz belegte mit einer makellosen Bilanz das Team Stormtoopers, das zuletzt Dritter war. Auf dem zweiten Platz landete das Team Ambakatam, das zuletzt Erster war. Mit derselben Punktzahl, aber einem niedrigeren Gesamtergebnis belegte das Team Štramáci B aus Budweis den dritten Platz, das sich im Vergleich zum letzten Mal um zwei Plätze verbessert hat. Auf dem vierten Platz landete das Team Encephalopathia spongiformis bovina, dem es diesmal nicht so gut lief und das zwei Plätze nach unten rutschte."
 
 msgid "Celkové umístění v lize se moc nezměnilo. První místo drží Ambatakam, druhé a třetí se prohodilo - Stormtroopers a Encephalopathia spongiformis bovina. Na čtvrté místo se posununl tým Štramáci B."
-msgstr ""
+msgstr "Die Gesamtplatzierung in der Liga hat sich kaum verändert. Den ersten Platz hält Ambatakam, der zweite und dritte Platz haben die Plätze getauscht – Stormtroopers und Encephalopathia spongiformis bovina. Auf den vierten Platz ist das Team Štramáci B vorgerückt."
 
 msgid "Budeme se těšit na posledním kole na podzim 26.11.2023. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
-msgstr ""
+msgstr "Wir freuen uns auf die letzte Runde im Herbst am 26.11.2023. Die Anmeldungen sind bereits offen, Teams mit bezahltem Startgeld trainieren für 50 CZK pro Spieler und das Training zahlt sich aus!"
 
 msgid "Detail arény"
-msgstr ""
+msgstr "Arena-Details"
 
 msgid "Dnes se zatím nehrály žádné hry"
-msgstr ""
+msgstr "Heute wurden bisher noch keine Spiele ausgetragen."
 
 msgid "Žádní hráči neodpovídají filtrům"
-msgstr ""
+msgstr "Es gibt keine Spieler, die den Filtern entsprechen"
 
 msgid "Stahuji"
-msgstr ""
+msgstr "Herunterladen"
 
 msgid "Umístění v žebříčku"
-msgstr ""
+msgstr "Rangliste"
 
 msgid "Na ligu se nelze přihlásit."
-msgstr ""
+msgstr "Eine Anmeldung zur Liga ist nicht möglich."
 
 msgctxt "pageTitles"
 msgid "%s - Registrace na akci"
-msgstr ""
+msgstr "%s - Anmeldung zur Veranstaltung"
 
 msgctxt "pageDescription"
 msgid "Registrace na akci %s v %s."
-msgstr ""
+msgstr "Anmeldung zur Veranstaltung %s in %s."
 
 msgid "Registrace hráče"
-msgstr ""
+msgstr "Spielerregistrierung"
 
 msgid "Zrušeno"
-msgstr ""
+msgstr "Abgebrochen"
 
 msgid "Agent"
-msgstr ""
+msgstr "Agent"
 
 msgid "Neviditelnost"
-msgstr ""
+msgstr "Unsichtbarkeit"
 
 msgid "Štít"
-msgstr ""
+msgstr "Schild"
 
 msgid "%s začala svou cestu laser game hráčky registrací do Laser ligy %s."
 msgstr ""
 
 msgid "Deathmatch"
-msgstr ""
+msgstr "Deathmatch"
 
 msgid "CSGO"
-msgstr ""
+msgstr "CSGO"
 
 msgid "T.M.A - solo"
-msgstr ""
+msgstr "T.M.A - solo"
 
 msgid "Team deathmatch"
-msgstr ""
+msgstr "Team Deathmatch"
 
 msgctxt "errors"
 msgid "E-mail nebo heslo není správné."
-msgstr ""
+msgstr "E-Mail-Adresse oder Passwort ist falsch."
 
 msgid "[LaserLiga] Obnova hesla"
-msgstr ""
+msgstr "[LaserLiga] Passwort zurücksetzen"
 
 msgctxt "mails.reset"
 msgid "Žádost o obnovu hesla"
-msgstr ""
+msgstr "Anfrage zur Passwortwiederherstellung"
 
 msgctxt "mail.reset"
 msgid "Zaznamenali jsme novou žádost o obnovu hesla."
-msgstr ""
+msgstr "Wir haben eine neue Anfrage zur Passwortzurücksetzung registriert."
 
 msgctxt "mail.reset"
 msgid "Žádost je platná do: %s"
-msgstr ""
+msgstr "Die Anfrage ist gültig bis: %s"
 
 msgctxt "mail.reset"
 msgid "Pro obnovu hesla klikněte na odkaz níže."
-msgstr ""
+msgstr "Um Ihr Passwort zurückzusetzen, klicken Sie bitte auf den untenstehenden Link."
 
 msgctxt "mail.reset"
 msgid "Obnovit heslo"
-msgstr ""
+msgstr "Passwort zurücksetzen"
 
 msgid "Fotky byly úspěšně nahrány."
-msgstr ""
+msgstr "Die Fotos wurden erfolgreich hochgeladen."
 
 msgid "Nahrát fotky"
-msgstr ""
+msgstr "Fotos hochladen"
 
 msgctxt "actions"
 msgid "Nahrát"
-msgstr ""
+msgstr "Hochladen"
 
 msgid "Dodatečná zpráva"
-msgstr ""
+msgstr "Zusätzliche Nachricht"
 
 msgid "volitelné"
-msgstr ""
+msgstr "optional"
 
 msgid "Přidejte zprávu pro adresáta."
-msgstr ""
+msgstr "Fügen Sie eine Nachricht für den Empfänger hinzu."
 
 msgid "Podporuje <a href=\"%s\" target=\"_blank\">Markdown</a> formátování"
-msgstr ""
+msgstr "Unterstützt <a href=\"%s\" target=\"_blank\">Markdown</a> -Formatierung"
 
 msgctxt "mail"
 msgid "[%s] Vaše fotky ze hry %s"
-msgstr ""
+msgstr "[%s] Deine Fotos aus dem Spiel %s"
 
 msgctxt "mail"
 msgid "Vaše fotky ze hry %s"
-msgstr ""
+msgstr "Deine Fotos aus dem Spiel %s"
 
 msgid "Od té doby bohužel ještě nehrála ani jednu hru."
 msgstr ""

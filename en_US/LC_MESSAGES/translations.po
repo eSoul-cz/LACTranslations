@@ -2801,7 +2801,7 @@ msgstr ""
 
 msgctxt "pageTitles"
 msgid "Plánované turnaje"
-msgstr ""
+msgstr "Planned tournaments"
 
 msgctxt "pageDescription"
 msgid "Turnaje plánované v laser arénách, které budou probíhat v následujících měsících."
@@ -2867,7 +2867,7 @@ msgid "Stahuji"
 msgstr ""
 
 msgid "Umístění v žebříčku"
-msgstr ""
+msgstr "Leaderboard ranking"
 
 msgid "Na ligu se nelze přihlásit."
 msgstr ""
@@ -2887,28 +2887,28 @@ msgid "Zrušeno"
 msgstr ""
 
 msgid "Agent"
-msgstr ""
+msgstr "Spy"
 
 msgid "Neviditelnost"
-msgstr ""
+msgstr "Invisibility"
 
 msgid "Štít"
-msgstr ""
+msgstr "Shield"
 
 msgid "%s začala svou cestu laser game hráčky registrací do Laser ligy %s."
 msgstr ""
 
 msgid "Deathmatch"
-msgstr ""
+msgstr "Deathmatch"
 
 msgid "CSGO"
-msgstr ""
+msgstr "CSGO"
 
 msgid "T.M.A - solo"
-msgstr ""
+msgstr "T.M.A - solo"
 
 msgid "Team deathmatch"
-msgstr ""
+msgstr "Team Deathmatch"
 
 msgctxt "errors"
 msgid "E-mail nebo heslo není správné."
@@ -2945,7 +2945,7 @@ msgstr ""
 
 msgctxt "actions"
 msgid "Nahrát"
-msgstr ""
+msgstr "Upload"
 
 msgid "Dodatečná zpráva"
 msgstr ""
@@ -3000,40 +3000,40 @@ msgid "Neplatný požadavek pro obnovu hesla."
 msgstr ""
 
 msgid "Kámen, Nůžky, Papír"
-msgstr ""
+msgstr "Rock, Paper, Scissors"
 
 msgid "Zombie"
-msgstr ""
+msgstr "Zombie"
 
 msgid "Revolver"
-msgstr ""
+msgstr "Revolver"
 
 msgid "Last man standing"
-msgstr ""
+msgstr "Last man standing"
 
 msgid "Barvičky"
-msgstr ""
+msgstr "Color madness"
 
 msgid "Chraň VIP"
-msgstr ""
+msgstr "Protect the VIP"
 
 msgid "Slepá bába"
-msgstr ""
+msgstr "Blind man's buff"
 
 msgid "Survival"
-msgstr ""
+msgstr "Survival"
 
 msgid "Gladiátor"
-msgstr ""
+msgstr "Gladiator"
 
 msgid "Zavřít"
 msgstr ""
 
 msgid "Předchozí"
-msgstr ""
+msgstr "Previous"
 
 msgid "Další"
-msgstr ""
+msgstr "Next"
 
 msgid "Tituly"
 msgstr ""
@@ -3051,10 +3051,10 @@ msgid "Kód avatara"
 msgstr ""
 
 msgid "Styl"
-msgstr ""
+msgstr "Style"
 
 msgid "Apokalypsa"
-msgstr ""
+msgstr "Apocalypse"
 
 msgid "Portvdit e-mail"
 msgstr ""
@@ -3074,7 +3074,7 @@ msgid "Odhlášení bylo úspěšné."
 msgstr ""
 
 msgid "Nová hra"
-msgstr ""
+msgstr "New game"
 
 msgid "Vybavení"
 msgstr ""
@@ -3083,7 +3083,7 @@ msgid "Číslo souboru"
 msgstr ""
 
 msgid "Životy"
-msgstr ""
+msgstr "Lives"
 
 msgid "Náboje"
 msgstr ""
@@ -3101,7 +3101,7 @@ msgid "Respawn"
 msgstr ""
 
 msgid "Bodování"
-msgstr ""
+msgstr "Scoring"
 
 msgid "Skóre za zásah"
 msgstr ""
@@ -3172,16 +3172,16 @@ msgid "URL nemá správný formát"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "Základny"
-msgstr ""
+msgstr "Base defence"
 
 msgid "Marco polo"
-msgstr ""
+msgstr "Marco polo"
 
 msgid "Team Revolver"
-msgstr ""
+msgstr "Team Revolver"
 
 msgctxt "errors"
 msgid "Požadavek neexistuje"
@@ -3265,10 +3265,10 @@ msgid "Vybrat jazyk"
 msgstr ""
 
 msgid "Naposledy uloženo:"
-msgstr ""
+msgstr "Last saved:"
 
 msgid "nikdy"
-msgstr ""
+msgstr "never"
 
 msgid "Povoleno"
 msgstr ""
@@ -3364,7 +3364,7 @@ msgid "Uživatelé arény"
 msgstr ""
 
 msgid "Kód hráče"
-msgstr ""
+msgstr "Player's code"
 
 msgid "Role"
 msgstr ""
@@ -3403,7 +3403,7 @@ msgid "Markdown formát"
 msgstr ""
 
 msgid "Uložit"
-msgstr ""
+msgstr "Save"
 
 msgctxt "blog"
 msgid "Stav"
@@ -3441,11 +3441,11 @@ msgstr ""
 
 msgctxt "pageTitles"
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgctxt "pageDescription"
 msgid "test"
-msgstr ""
+msgstr "test"
 
 msgctxt "time"
 msgid "%d min"
@@ -3548,7 +3548,7 @@ msgstr ""
 
 msgctxt "blog"
 msgid "Upravit"
-msgstr ""
+msgstr "Edit"
 
 msgid "Přidat článek"
 msgstr ""
