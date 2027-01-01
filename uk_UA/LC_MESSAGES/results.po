@@ -905,74 +905,74 @@ msgid "Umístění v žebříčku"
 msgstr "Рейтинг"
 
 msgid "Stahování fotek může chvíli trvat. Pokud se stahování nespustí, počkejte několik minut a zkuste to znovu."
-msgstr ""
+msgstr "Завантаження фотографій може зайняти деякий час. Якщо завантаження не розпочнеться, зачекайте кілька хвилин і спробуйте ще раз."
 
 msgid "Smrti od min"
-msgstr ""
+msgstr "Смерть від мін"
 
 msgctxt "achievements"
 msgid "Získaná ocenění"
-msgstr ""
+msgstr "Отримані нагороди"
 
 msgid "Bonusové skóre"
-msgstr ""
+msgstr "Бонусний рахунок"
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus nepracuje se skórem, ale s herní úrovní hráče z dané hry."
-msgstr ""
+msgstr "Алгоритм працює не з рахунком, а з рівнем гри гравця у грі."
 
 msgctxt "player.ranking.elo"
 msgid "Rozdíl k herní úrovni se počítá upraveným ELO algoritmem, který vyhodnocuje výsledky jednotlivých hráčů mezi sebou. Pro každého protihráče a spoluhráče vypočítá pravděpodobnost, že daného hráče porazíte a poté podle skutečných výsledků vás ohodnotí body. Porovnání se spoluhráči navíc nemá takovou váhu jako protihráči."
-msgstr ""
+msgstr "Різниця з ігровим рівнем обчислюється за допомогою модифікованого алгоритму ELO, який оцінює результати кожного гравця проти кожного. Для кожного опонента і товариша по команді він обчислює ймовірність перемоги над цим гравцем, а потім виставляє вам бали, виходячи з фактичних результатів. Причому порівняння з партнерами по команді не має такої ваги, як з опонентами."
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus zároveň přihlíží k vyrovnání týmů a pokud jsou týmy nevyrovnané, upraví své hodnoty."
-msgstr ""
+msgstr "Алгоритм також враховує вирівнювання команд і коригує свої значення, якщо команди не вирівняні."
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."
-msgstr ""
+msgstr "У наведеному нижче порівнянні є кілька значень. Але найважливішими є шанс на перемогу та реальний результат. Якщо реальний результат більший за шанс на перемогу, ви отримуєте бали. Якщо менше - ви втрачаєте бали. Скільки балів ви втрачаєте, визначається різницею значень шансів на перемогу і результату, а також коефіцієнтом виграшу."
 
 msgctxt "player.ranking.elo"
 msgid "Srovnání s jednotlivými hráči"
-msgstr ""
+msgstr "Порівняння з окремими гравцями"
 
 msgctxt "player.ranking.elo"
 msgid "Šance na výhru nad hráčem"
-msgstr ""
+msgstr "Шанси на перемогу над гравцем"
 
 msgctxt "player.ranking.elo"
 msgid "Reálný výsledek"
-msgstr ""
+msgstr "Реальний результат"
 
 msgctxt "player.ranking.elo"
 msgid "Co to znamená?"
-msgstr ""
+msgstr "Що це означає?"
 
 msgctxt "player.ranking.elo"
 msgid "Hodnota blízká 100% znamená definitivní výhru.<br>Hodnota blízká 50% je remíza (totožná herní úroveň).<br>Hodnota 0% je definitivní prohra."
-msgstr ""
+msgstr "Значення, близьке до 100%, означає однозначну перемогу.<br>Значення, близьке до 50%, означає нічию (однаковий рівень гри).<br>Значення 0% означає однозначну поразку."
 
 msgctxt "player.ranking.elo"
 msgid "Koeficient výhry"
-msgstr ""
+msgstr "Коефіцієнт виграшу"
 
 msgctxt "player.ranking.elo"
 msgid "Hodnota vypočítaná podle toho, jak jsou hráči vyrovnaní. Výsledná hodnota násobí počet bodů."
-msgstr ""
+msgstr "Значення, розраховане відповідно до того, наскільки збалансовані гравці. Отримане значення множиться на кількість балів."
 
 msgctxt "player.ranking.elo"
 msgid "Získáno bodů z hráče"
-msgstr ""
+msgstr "Очки, отримані від гравців"
 
 msgid "Stáhnout fotky manuálně"
-msgstr ""
+msgstr "Завантажити фотографії вручну"
 
 msgid "Pokud se po chvíli stahování nespustí, zkuste použít následující odkaz:"
-msgstr ""
+msgstr "Якщо після деякого часу завантаження не запуститься, спробуйте скористатися наступним посиланням:"
 
 msgid "Postih za použití zbraně"
-msgstr ""
+msgstr "Штраф за використання зброї"
 
 msgid "Hra nebyla nalezena"
 msgstr "Гру не знайдено"

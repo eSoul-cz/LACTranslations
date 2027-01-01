@@ -263,20 +263,20 @@ msgstr "%s вдарив свого товариша по команді %s бі�
 
 msgctxt "pod"
 msgid "%s jediný byl zasažen minou."
-msgstr ""
+msgstr "%s єдиний був уражений міною."
 
 msgctxt "pod"
 msgid "%s jediná byla zasažena minou."
-msgstr ""
+msgstr "%s єдина була уражена міною."
 
 msgctxt "pod"
 msgid "%s jediné bylo zasaženo minou."
-msgstr ""
+msgstr "%s був єдиним, хто підірвався на міні."
 
 msgctxt "user"
 msgid "%s proti %s většinou prohrává, ale teď jí porazila."
-msgstr ""
+msgstr "%s проти %s зазвичай програє, але зараз її перемогла."
 
 msgctxt "pod"
 msgid "%s získal %.1fx tolik bonusů co ostatní."
-msgstr ""
+msgstr "%s отримав %.1fx більше бонусів, ніж інші."

@@ -255,7 +255,7 @@ msgid "Kroužkový playlist"
 msgstr ""
 
 msgid "ANIME"
-msgstr ""
+msgstr "ANIME"
 
 msgid "K-POP 1"
-msgstr ""
+msgstr "K-POP 1"

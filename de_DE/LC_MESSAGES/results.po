@@ -891,74 +891,74 @@ msgid "Umístění v žebříčku"
 msgstr "Rangliste"
 
 msgid "Stahování fotek může chvíli trvat. Pokud se stahování nespustí, počkejte několik minut a zkuste to znovu."
-msgstr ""
+msgstr "Das Herunterladen der Fotos kann eine Weile dauern. Wenn der Download nicht startet, warte bitte ein paar Minuten und versuche es erneut."
 
 msgid "Smrti od min"
-msgstr ""
+msgstr "Todesfälle durch Minen"
 
 msgctxt "achievements"
 msgid "Získaná ocenění"
-msgstr ""
+msgstr "Erhaltene Auszeichnungen"
 
 msgid "Bonusové skóre"
-msgstr ""
+msgstr "Bonuspunkte"
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus nepracuje se skórem, ale s herní úrovní hráče z dané hry."
-msgstr ""
+msgstr "Der Algorithmus arbeitet nicht mit der Punktzahl, sondern mit der Spielstärke des Spielers aus dem Spiel."
 
 msgctxt "player.ranking.elo"
 msgid "Rozdíl k herní úrovni se počítá upraveným ELO algoritmem, který vyhodnocuje výsledky jednotlivých hráčů mezi sebou. Pro každého protihráče a spoluhráče vypočítá pravděpodobnost, že daného hráče porazíte a poté podle skutečných výsledků vás ohodnotí body. Porovnání se spoluhráči navíc nemá takovou váhu jako protihráči."
-msgstr ""
+msgstr "Der Unterschied zum Spielniveau wird durch einen modifizierten ELO-Algorithmus berechnet, der die Ergebnisse der einzelnen Spieler gegeneinander auswertet. Für jeden Gegner und Mannschaftskameraden berechnet er die Wahrscheinlichkeit, diesen Spieler zu schlagen, und bewertet Sie dann auf der Grundlage der tatsächlichen Ergebnisse. Außerdem fällt der Vergleich mit den Mitspielern nicht so stark ins Gewicht wie der mit den Gegnern."
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus zároveň přihlíží k vyrovnání týmů a pokud jsou týmy nevyrovnané, upraví své hodnoty."
-msgstr ""
+msgstr "Der Algorithmus berücksichtigt auch die Ausrichtung der Teams und passt seine Werte an, wenn die Teams nicht ausgerichtet sind."
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."
-msgstr ""
+msgstr "Bei dem folgenden Vergleich gibt es mehrere Werte. Aber der wichtigste ist die Gewinnchance und das tatsächliche Ergebnis. Wenn das tatsächliche Ergebnis größer ist als die Gewinnchance, erhält man Punkte. Ist es kleiner, verlieren Sie Punkte. Wie viele Punkte Sie verlieren, hängt von der Differenz zwischen den Werten der Gewinnchancen und des Ergebnisses, aber auch vom Gewinnkoeffizienten ab."
 
 msgctxt "player.ranking.elo"
 msgid "Srovnání s jednotlivými hráči"
-msgstr ""
+msgstr "Vergleich mit einzelnen Spielern"
 
 msgctxt "player.ranking.elo"
 msgid "Šance na výhru nad hráčem"
-msgstr ""
+msgstr "Gewinnchancen gegen einen Spieler"
 
 msgctxt "player.ranking.elo"
 msgid "Reálný výsledek"
-msgstr ""
+msgstr "Echtes Ergebnis"
 
 msgctxt "player.ranking.elo"
 msgid "Co to znamená?"
-msgstr ""
+msgstr "Was bedeutet das?"
 
 msgctxt "player.ranking.elo"
 msgid "Hodnota blízká 100% znamená definitivní výhru.<br>Hodnota blízká 50% je remíza (totožná herní úroveň).<br>Hodnota 0% je definitivní prohra."
-msgstr ""
+msgstr "Ein Wert nahe 100% ist ein sicherer Sieg.<br>Ein Wert nahe 50% ist ein Unentschieden (identisches Spielniveau).<br>Ein Wert von 0% ist ein sicherer Verlust."
 
 msgctxt "player.ranking.elo"
 msgid "Koeficient výhry"
-msgstr ""
+msgstr "Gewinnkoeffizient"
 
 msgctxt "player.ranking.elo"
 msgid "Hodnota vypočítaná podle toho, jak jsou hráči vyrovnaní. Výsledná hodnota násobí počet bodů."
-msgstr ""
+msgstr "Der Wert errechnet sich danach, wie ausgeglichen die Spieler sind. Der resultierende Wert multipliziert mit der Anzahl der Punkte."
 
 msgctxt "player.ranking.elo"
 msgid "Získáno bodů z hráče"
-msgstr ""
+msgstr "Von Spielern erzielte Punkte"
 
 msgid "Stáhnout fotky manuálně"
-msgstr ""
+msgstr "Fotos manuell herunterladen"
 
 msgid "Pokud se po chvíli stahování nespustí, zkuste použít následující odkaz:"
-msgstr ""
+msgstr "Wenn es nach einer Weile des Herunterladens nicht startet, versuche es mit dem folgenden Link:"
 
 msgid "Postih za použití zbraně"
-msgstr ""
+msgstr "Strafe für den Einsatz einer Waffe"
 
 msgid "Hra nebyla nalezena"
 msgstr "Spiel nicht gefunden"

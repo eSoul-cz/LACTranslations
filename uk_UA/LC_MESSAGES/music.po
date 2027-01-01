@@ -225,22 +225,22 @@ msgid "Strážci galaxie"
 msgstr ""
 
 msgid "Cyber Laser Showdown"
-msgstr ""
+msgstr "Кібер-лазерне протистояння"
 
 msgid "Lasermaxx"
-msgstr ""
+msgstr "Lasermaxx"
 
 msgid "Requiem for a dream"
-msgstr ""
+msgstr "Реквієм за мрією"
 
 msgid "Piráti z Karibiku"
-msgstr ""
+msgstr "Пірати Карибського моря"
 
 msgid "Anime"
-msgstr ""
+msgstr "Аніме"
 
 msgid "Anime 2"
-msgstr ""
+msgstr "Аніме 2"
 
 msgid "Dwarven metal"
 msgstr ""
@@ -249,13 +249,13 @@ msgid "Albatroz"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Тест"
 
 msgid "Kroužkový playlist"
 msgstr ""
 
 msgid "ANIME"
-msgstr ""
+msgstr "АНІМЕ"
 
 msgid "K-POP 1"
-msgstr ""
+msgstr "K-POP 1"
