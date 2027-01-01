@@ -917,7 +917,7 @@ msgstr "At the same time, the algorithm considers the teams' strength balance an
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."
-msgstr "Several values are involved in the following comparison, but the most important factors are the probability of winning and the actual result. You earn points if the actual result is greater than the probability of winning. Conversely, if the exact result is lower, you lose points. The number of points lost is determined by the difference between the probability of winning and the actual result, along with the winning coefficient."
+msgstr "Several values are involved in the following comparison, but the most important factors are the probability of winning and the actual result. You earn points if the actual result is greater than the probability of winning. Conversely, if the actual result is lower, you lose points. The number of points lost is determined by the difference between the probability of winning and the actual result, along with the winning coefficient."
 
 msgctxt "player.ranking.elo"
 msgid "Srovnání s jednotlivými hráči"
@@ -929,7 +929,7 @@ msgstr "Probability of winning"
 
 msgctxt "player.ranking.elo"
 msgid "Reálný výsledek"
-msgstr "Exact result"
+msgstr "Actual result"
 
 msgctxt "player.ranking.elo"
 msgid "Co to znamená?"

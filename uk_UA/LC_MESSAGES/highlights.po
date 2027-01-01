@@ -271,7 +271,7 @@ msgstr "%s єдина була уражена міною."
 
 msgctxt "pod"
 msgid "%s jediné bylo zasaženo minou."
-msgstr "%s був єдиним, хто підірвався на міні."
+msgstr "%s було єдиним, кого уразила міна."
 
 msgctxt "user"
 msgid "%s proti %s většinou prohrává, ale teď jí porazila."

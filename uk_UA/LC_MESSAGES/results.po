@@ -908,7 +908,7 @@ msgid "Stahování fotek může chvíli trvat. Pokud se stahování nespustí, p
 msgstr "Завантаження фотографій може зайняти деякий час. Якщо завантаження не розпочнеться, зачекайте кілька хвилин і спробуйте ще раз."
 
 msgid "Smrti od min"
-msgstr "Смерть від мін"
+msgstr "Смерті від мін"
 
 msgctxt "achievements"
 msgid "Získaná ocenění"
@@ -927,7 +927,7 @@ msgstr "Різниця з ігровим рівнем обчислюється �
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus zároveň přihlíží k vyrovnání týmů a pokud jsou týmy nevyrovnané, upraví své hodnoty."
-msgstr "Алгоритм також враховує вирівнювання команд і коригує свої значення, якщо команди не вирівняні."
+msgstr "Алгоритм також враховує збалансованість команд і коригує свої значення, якщо команди не збалансовані."
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."
@@ -963,7 +963,7 @@ msgstr "Значення, розраховане відповідно до то�
 
 msgctxt "player.ranking.elo"
 msgid "Získáno bodů z hráče"
-msgstr "Очки, отримані від гравців"
+msgstr "Очки, отримані від гравця"
 
 msgid "Stáhnout fotky manuálně"
 msgstr "Завантажити фотографії вручну"

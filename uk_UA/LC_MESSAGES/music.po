@@ -225,7 +225,7 @@ msgid "Strážci galaxie"
 msgstr ""
 
 msgid "Cyber Laser Showdown"
-msgstr "Кібер-лазерне протистояння"
+msgstr ""
 
 msgid "Lasermaxx"
 msgstr "Lasermaxx"

@@ -913,7 +913,7 @@ msgstr "La différence de niveau de jeu est calculée par un algorithme ELO modi
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus zároveň přihlíží k vyrovnání týmů a pokud jsou týmy nevyrovnané, upraví své hodnoty."
-msgstr "L'algorithme tient également compte de l'alignement des équipes et ajuste ses valeurs si les équipes ne sont pas alignées."
+msgstr "L'algorithme tient également compte de l'équilibre des équipes et ajuste ses valeurs si les équipes ne sont pas équilibrées."
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."
@@ -949,7 +949,7 @@ msgstr "Valeur calculée en fonction de l'équilibre des joueurs. La valeur obte
 
 msgctxt "player.ranking.elo"
 msgid "Získáno bodů z hráče"
-msgstr "Points marqués par les joueurs"
+msgstr "Points issus de la comparaison avec le joueur"
 
 msgid "Stáhnout fotky manuálně"
 msgstr "Télécharger les photos manuellement"

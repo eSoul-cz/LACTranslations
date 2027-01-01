@@ -763,7 +763,7 @@ msgid "Herní výkon"
 msgstr "Herný výkon"
 
 msgid "Výsledky týmů"
-msgstr "Výsledky tímu"
+msgstr "Výsledky tímov"
 
 msgctxt "hits"
 msgid "Zasáhlo si hráče"
@@ -808,7 +808,7 @@ msgid "Umístění"
 msgstr "Umiestnenie"
 
 msgid "Zásahy spoluhráčů"
-msgstr "Zasahovanie spoluhráčov"
+msgstr "Zásahy spoluhráčov"
 
 msgid "K:D"
 msgstr "K:D"
@@ -824,13 +824,13 @@ msgid "Zobrazit všechny trofeje"
 msgstr "Zobraziť všetky trofeje"
 
 msgid "Rozpad skóre a herní úrovně"
-msgstr "Rozdelenie skóre a herné úrovne"
+msgstr "Rozdelenie skóre a hernej úrovne"
 
 msgid "Zohlednění vašich protihráčů. Pokud hrajete proti slabším, vaše herní úroveň se sníží. Naopak, pokud hrajete proti silným hráčům, vaše herní úroveň se zvýší."
 msgstr "Zohľadnenie súperov. Ak hráte proti slabším hráčom, vaša úroveň hry sa zníži. Naopak, ak hráte proti silným hráčom, vaša herná úroveň sa zvýši."
 
 msgid "Čas mrtvý"
-msgstr "Mŕtvy čas"
+msgstr ""
 
 msgctxt "player"
 msgid "%d zabití"
@@ -864,7 +864,7 @@ msgid "Zobrazit umístění"
 msgstr "Zobraziť umiestnenie"
 
 msgid "Zásahy:Smrti"
-msgstr "Hity:Úmrtia"
+msgstr "Zásahy:Úmrtia"
 
 msgid "Zrušit zveřejnění fotek"
 msgstr "Zrušenie zverejnenia fotografií"
@@ -901,7 +901,7 @@ msgstr "Rozdiel do hernej úrovne sa vypočítava pomocou upraveného algoritmu 
 
 msgctxt "player.ranking.elo"
 msgid "Algoritmus zároveň přihlíží k vyrovnání týmů a pokud jsou týmy nevyrovnané, upraví své hodnoty."
-msgstr "Algoritmus berie do úvahy aj zarovnanie tímov a upravuje svoje hodnoty, ak sú tímy nezarovnané."
+msgstr "Algoritmus berie do úvahy aj vyrovnanosť tímov a upravuje svoje hodnoty, ak sú tímy nevyrovnané."
 
 msgctxt "player.ranking.elo"
 msgid "V následujícím srovnání je několik hodnot. Nejdůležitější je ale šance na výhru a reálný výsledek. Pokud je reálný výsledek větší než šance na výhru, body získáváte. Pokud je menší, body ztrácíte. Jak moc bodů ztratíte určuje rozdíl v hodnotách šance na výhru a výsledku, ale i koeficient výhry."

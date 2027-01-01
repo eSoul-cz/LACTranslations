@@ -2945,7 +2945,7 @@ msgstr ""
 
 msgctxt "actions"
 msgid "Nahrát"
-msgstr "Load"
+msgstr "Upload"
 
 msgid "Dodatečná zpráva"
 msgstr ""

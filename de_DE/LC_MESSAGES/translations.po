@@ -2834,7 +2834,7 @@ msgid "Celkem se zúčastnilo 10 týmů, kde většinu tvořili kroužkové dět
 msgstr "Insgesamt nahmen 10 Teams teil, wobei die meisten aus Kindern des Vereins aus Písek bestanden und sogar 2 Teams aus der Budějovická-Arena angereist waren. Die Teams lieferten sich oft sehr knappe Duelle (es gab sogar ein Unentschieden) um Medaillen und Punkte für den Jahreswettbewerb. Jedes Team hatte mindestens zwei Niederlagen und einen Sieg. Für den Wettbewerb werden jedem Team Punkte entsprechend seiner Gesamtplatzierung bei den einzelnen Turnieren gutgeschrieben. Es stehen noch zwei Turniere aus, sodass der Gewinner des Pokals noch nicht feststeht und alles möglich ist."
 
 msgid "Je nutné zmínit, že o prvních třech pozicích rozhodovalo pouze nastřílené skóre. Bodově na tom byly týmy stejně! Mezi druhým a třetím místem byl rozdíl pouhé čtyři zásahy ze všech osmi her co týmy hráli."
-msgstr "Es muss erwähnt werden, dass die ersten drei Plätze ausschließlich durch die erzielten Tore entschieden wurden. In der Punktzahl lagen die Teams gleichauf! Zwischen dem zweiten und dritten Platz lag ein Unterschied von nur vier Treffern aus allen acht Spielen, die die Teams bestritten haben."
+msgstr "Es muss erwähnt werden, dass über die ersten drei Plätze ausschließlich der erspielte Score entschied. Nach Wertungspunkten lagen die Teams gleichauf! Zwischen dem zweiten und dritten Platz lag ein Unterschied von nur vier Treffern aus allen acht Spielen, die die Teams bestritten haben."
 
 msgid "Atmosféra byla skvělá a my doufáme, že si to hráči užili, tak jako my. Budeme se těšit v létě 30.7.2023 na další kolo pokročilých. Přihlášky jsou už otevřené, týmy se zaplaceným startovným trénují za 50 Kč / Hráč a trénink se vyplácí!"
 msgstr "Die Atmosphäre war großartig und wir hoffen, dass die Spieler es genauso genossen haben wie wir. Wir freuen uns schon auf die nächste Runde der Fortgeschrittenen am 30.7.2023. Die Anmeldungen sind bereits offen, Teams mit bezahltem Startgeld trainieren für 50 CZK pro Spieler und das Training zahlt sich aus!"
@@ -2843,7 +2843,7 @@ msgid "Druhého kola turnaje se zůčastnilo 8 týmů. "
 msgstr "An der zweiten Runde des Turniers nahmen 8 Mannschaften teil. "
 
 msgid "Proti prvnímu turnaji přibyl jeden polo-brněnsný tým: Co jste čekali?"
-msgstr "Im Vergleich zum ersten Turnier ist ein Team aus der Umgebung von Brünn hinzugekommen: Was habt ihr erwartet?"
+msgstr "Im Vergleich zum ersten Turnier ist ein Team aus der Umgebung von Brünn hinzugekommen: Co jste čekali?"
 
 msgid "V porovnání s prvním kolem na jaře se týmy na prvních místech promíchali. První místo si odnesl s čistým štítem tým Stormtoopers, který byl minule třetí. Na druhém místě skončil tým Ambakatam, který byl minule první. Se stejným počtem bodů, ale nižším celkovým skóre byl budějický tým Štramáci B, kteří si oproti minule polepšili o 2 místa. Na čtvrtém místě skončil tým Encephalopathia spongiformis bovina, kterému se tentokrát tak nedařilo a propadli se o 2 místa."
 msgstr "Im Vergleich zur ersten Runde im Frühjahr hat sich die Reihenfolge der führenden Teams geändert. Den ersten Platz belegte mit einer makellosen Bilanz das Team Stormtoopers, das zuletzt Dritter war. Auf dem zweiten Platz landete das Team Ambakatam, das zuletzt Erster war. Mit derselben Punktzahl, aber einem niedrigeren Gesamtergebnis belegte das Team Štramáci B aus Budweis den dritten Platz, das sich im Vergleich zum letzten Mal um zwei Plätze verbessert hat. Auf dem vierten Platz landete das Team Encephalopathia spongiformis bovina, dem es diesmal nicht so gut lief und das zwei Plätze nach unten rutschte."
@@ -2878,7 +2878,7 @@ msgstr "%s - Anmeldung zur Veranstaltung"
 
 msgctxt "pageDescription"
 msgid "Registrace na akci %s v %s."
-msgstr "Anmeldung zur Veranstaltung %s unter %s."
+msgstr "Anmeldung zur Veranstaltung %s in %s."
 
 msgid "Registrace hráče"
 msgstr "Spielerregistrierung"

@@ -2922,10 +2922,10 @@ msgid "Druhého kola turnaje se zůčastnilo 8 týmů. "
 msgstr "Druhého kola turnaja sa zúčastnilo 8 tímov. "
 
 msgid "Proti prvnímu turnaji přibyl jeden polo-brněnsný tým: Co jste čekali?"
-msgstr "Oproti prvému turnaju pribudol jeden tím z okolia Brna: Čo ste čakali?"
+msgstr "Oproti prvému turnaju pribudol jeden tím z okolia Brna: Co jste čekali?"
 
 msgid "V porovnání s prvním kolem na jaře se týmy na prvních místech promíchali. První místo si odnesl s čistým štítem tým Stormtoopers, který byl minule třetí. Na druhém místě skončil tým Ambakatam, který byl minule první. Se stejným počtem bodů, ale nižším celkovým skóre byl budějický tým Štramáci B, kteří si oproti minule polepšili o 2 místa. Na čtvrtém místě skončil tým Encephalopathia spongiformis bovina, kterému se tentokrát tak nedařilo a propadli se o 2 místa."
-msgstr "V porovnaní s prvým kolom na jar sa tímy na prvých miestach prehodili. Prvé miesto si odniesol s čistým štítom tím Stormtoopers, ktorý bol minule tretí. Na druhom mieste skončil tím Ambakatam, ktorý bol minule prvý. S rovnakým počtom bodov, ale nižším celkovým skóre, skončil budějický tím Štramáci B, ktorý si oproti minulej sezóne polepšil o 2 miesta. Na štvrtom mieste skončil tím Encephalopathia spongiformis bovina, ktorému sa tentoraz až tak nedarilo a prepadol o 2 miesta."
+msgstr "V porovnaní s prvým kolom na jar sa tímy na prvých miestach prehodili. Prvé miesto si odniesol s čistým štítom tím Stormtoopers, ktorý bol minule tretí. Na druhom mieste skončil tím Ambakatam, ktorý bol minule prvý. S rovnakým počtom bodov, ale nižším celkovým skóre, skončil budějický tím Štramáci B, ktorý si oproti minulému kolu polepšil o 2 miesta. Na štvrtom mieste skončil tím Encephalopathia spongiformis bovina, ktorému sa tentoraz až tak nedarilo a prepadol o 2 miesta."
 
 msgid "Celkové umístění v lize se moc nezměnilo. První místo drží Ambatakam, druhé a třetí se prohodilo - Stormtroopers a Encephalopathia spongiformis bovina. Na čtvrté místo se posununl tým Štramáci B."
 msgstr "Celkové umiestnenie v lige sa príliš nezmenilo. Prvé miesto si drží Ambatakam, druhé a tretie si vymenili Stormtroopers a Encephalopathia spongiformis bovina. Na štvrté miesto sa posunul tím Štramáci B."
