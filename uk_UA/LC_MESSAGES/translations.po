@@ -3824,3 +3824,26 @@ msgstr "Ви вийшли з системи на всіх інших прист�
 
 msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr "З міркувань безпеки ми завершили всі ваші входи. Будь ласка, увійдіть знову."
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr "Ім’я «%1$s» у групі вже хтось має. Додайте першу літеру прізвища (наприклад, «%1$s K.») або напишіть прізвисько."
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr "Ім’я «%s» у групі вже хтось має. Якщо це ви, ви вже в групі. Якщо ні, скажіть персоналу."
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr "Це ім’я в групі вже хтось має. Видаліть цей запис і додайтеся знову з літерою прізвища або з прізвиськом."
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr "Нове ім’я в групі вже хтось має."
+
+msgid "Celá skupina"
+msgstr "Уся група"
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr "Лише для перегляду. Змінювати можна тільки те, що ви додали з цього телефона."
+
+msgid "zatím nikdo"
+msgstr "поки що нікого"

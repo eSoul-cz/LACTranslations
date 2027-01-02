@@ -3936,3 +3936,26 @@ msgstr "Neplatný požadavek."
 
 msgid "Úroveň hráče"
 msgstr "Úroveň hráče"
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr "Nové jméno už ve skupině někdo má."
+
+msgid "Celá skupina"
+msgstr "Celá skupina"
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+
+msgid "zatím nikdo"
+msgstr "zatím nikdo"

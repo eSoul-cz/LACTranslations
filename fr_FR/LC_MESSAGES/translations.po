@@ -3754,3 +3754,26 @@ msgstr "Vous avez été déconnecté sur tous les autres appareils."
 
 msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr "Pour des raisons de sécurité, nous avons mis fin à toutes vos connexions. Veuillez vous reconnecter."
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr "Quelqu’un du groupe s’appelle déjà « %1$s ». Ajoutez la première lettre de votre nom de famille (par exemple « %1$s K. ») ou saisissez un surnom."
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr "Quelqu’un du groupe s’appelle déjà « %s ». Si c’est vous, vous êtes déjà dans le groupe. Sinon, prévenez le personnel."
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr "Quelqu’un du groupe porte déjà ce nom. Retirez cette entrée et inscrivez-vous de nouveau avec une lettre de votre nom de famille ou avec un surnom."
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr "Quelqu’un du groupe porte déjà le nouveau nom."
+
+msgid "Celá skupina"
+msgstr "Tout le groupe"
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr "À consulter seulement. Vous ne pouvez modifier que ce que vous avez ajouté depuis ce téléphone."
+
+msgid "zatím nikdo"
+msgstr "personne pour l’instant"
