@@ -441,10 +441,6 @@ msgid "Odpojen"
 msgstr "Від'єднано"
 
 msgctxt "live"
-msgid "Bez agenta"
-msgstr "Без агента"
-
-msgctxt "live"
 msgid "Zásahy v přenosu"
 msgstr "Влучання в трансляції"
 
@@ -599,14 +595,6 @@ msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výs
 msgstr "Живі дані орієнтовні, доходять не всі влучання. Дійсні результати після гри."
 
 msgctxt "live"
-msgid "Přenos přerušen, agent neodpovídá"
-msgstr "Передачу перервано, агент не відповідає"
-
-msgctxt "live"
-msgid "Přenos přerušen, agent nemá spojení s konzolí"
-msgstr "Трансляцію перервано, агент не має зв’язку з консоллю"
-
-msgctxt "live"
 msgid "U této hry se body živě nepočítají"
 msgstr "Для цієї гри бали наживо не рахуються"
 
@@ -629,3 +617,15 @@ msgstr "Гравці"
 msgctxt "live"
 msgid "Hra"
 msgstr "Гра"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl neodpovídá"
+msgstr "Трансляцію перервано, LMXControl не відповідає"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl nemá spojení s konzolí"
+msgstr "Трансляцію перервано, LMXControl не має звʼязку з консоллю"
+
+msgctxt "live"
+msgid "Bez LMXControl"
+msgstr "Без LMXControl"

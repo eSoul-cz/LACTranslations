@@ -441,10 +441,6 @@ msgid "Odpojen"
 msgstr "Disconnected"
 
 msgctxt "live"
-msgid "Bez agenta"
-msgstr "No agent"
-
-msgctxt "live"
 msgid "Zásahy v přenosu"
 msgstr "Hits in the feed"
 
@@ -599,14 +595,6 @@ msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výs
 msgstr "Live data are approximate, not every hit arrives. The results after the game count."
 
 msgctxt "live"
-msgid "Přenos přerušen, agent neodpovídá"
-msgstr "Feed interrupted, the agent does not answer"
-
-msgctxt "live"
-msgid "Přenos přerušen, agent nemá spojení s konzolí"
-msgstr "Feed interrupted, the agent has no connection to the console"
-
-msgctxt "live"
 msgid "U této hry se body živě nepočítají"
 msgstr "No live score for this game"
 
@@ -629,3 +617,15 @@ msgstr "Players"
 msgctxt "live"
 msgid "Hra"
 msgstr "Game"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl neodpovídá"
+msgstr "Feed interrupted, LMXControl does not answer"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl nemá spojení s konzolí"
+msgstr "Feed interrupted, LMXControl has no connection to the console"
+
+msgctxt "live"
+msgid "Bez LMXControl"
+msgstr "Without LMXControl"

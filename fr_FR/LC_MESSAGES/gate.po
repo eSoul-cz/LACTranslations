@@ -441,10 +441,6 @@ msgid "Odpojen"
 msgstr "Déconnecté"
 
 msgctxt "live"
-msgid "Bez agenta"
-msgstr "Pas d'agent"
-
-msgctxt "live"
 msgid "Zásahy v přenosu"
 msgstr "Touches dans la transmission"
 
@@ -599,14 +595,6 @@ msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výs
 msgstr "Les données en direct sont indicatives, toutes les touches n’arrivent pas. Les résultats après la partie font foi."
 
 msgctxt "live"
-msgid "Přenos přerušen, agent neodpovídá"
-msgstr "Flux interrompu, l’agent ne répond pas"
-
-msgctxt "live"
-msgid "Přenos přerušen, agent nemá spojení s konzolí"
-msgstr "Transmission interrompue, l’agent n’est pas connecté à la console"
-
-msgctxt "live"
 msgid "U této hry se body živě nepočítají"
 msgstr "Pas de score en direct pour cette partie"
 
@@ -629,3 +617,15 @@ msgstr "Joueurs"
 msgctxt "live"
 msgid "Hra"
 msgstr "Partie"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl neodpovídá"
+msgstr "Transmission interrompue, LMXControl ne répond pas"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl nemá spojení s konzolí"
+msgstr "Transmission interrompue, LMXControl n’a pas de liaison avec la console"
+
+msgctxt "live"
+msgid "Bez LMXControl"
+msgstr "Sans LMXControl"

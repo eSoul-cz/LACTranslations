@@ -441,10 +441,6 @@ msgid "Odpojen"
 msgstr "Odpojen"
 
 msgctxt "live"
-msgid "Bez agenta"
-msgstr "Bez agenta"
-
-msgctxt "live"
 msgid "Zásahy v přenosu"
 msgstr "Zásahy v přenosu"
 
@@ -599,14 +595,6 @@ msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výs
 msgstr "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výsledky po hře."
 
 msgctxt "live"
-msgid "Přenos přerušen, agent neodpovídá"
-msgstr "Přenos přerušen, agent neodpovídá"
-
-msgctxt "live"
-msgid "Přenos přerušen, agent nemá spojení s konzolí"
-msgstr "Přenos přerušen, agent nemá spojení s konzolí"
-
-msgctxt "live"
 msgid "U této hry se body živě nepočítají"
 msgstr "U této hry se body živě nepočítají"
 
@@ -629,3 +617,15 @@ msgstr "Hráči"
 msgctxt "live"
 msgid "Hra"
 msgstr "Hra"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl neodpovídá"
+msgstr "Přenos přerušen, LMXControl neodpovídá"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl nemá spojení s konzolí"
+msgstr "Přenos přerušen, LMXControl nemá spojení s konzolí"
+
+msgctxt "live"
+msgid "Bez LMXControl"
+msgstr "Bez LMXControl"
