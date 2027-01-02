@@ -633,3 +633,12 @@ msgstr "Program na PC konzoly to teraz nevykoná. Skontrolujte, že konzola bež
 
 msgid "Do konzole se právě zapisuje."
 msgstr "Do konzoly sa práve zapisuje."
+
+msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+msgstr "Program na to nestihol zareagovať, nič sa nestalo. Skúste to znova."
+
+msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+msgstr "Pody sa medzitým zmenili. Skontrolujte ich a potvrďte znova."
+
+msgid "Nejdřív potvrďte pody v aréně."
+msgstr "Najprv potvrďte pody v aréne."

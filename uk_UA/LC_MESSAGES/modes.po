@@ -633,3 +633,12 @@ msgstr "Програма на ПК консолі зараз не може це 
 
 msgid "Do konzole se právě zapisuje."
 msgstr "Зараз триває запис у консоль."
+
+msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+msgstr "Програма не встигла відреагувати, нічого не сталося. Спробуйте ще раз."
+
+msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+msgstr "Поди тим часом змінилися. Перевірте й підтвердьте їх знову."
+
+msgid "Nejdřív potvrďte pody v aréně."
+msgstr "Спершу підтвердьте поди на арені."

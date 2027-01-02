@@ -633,3 +633,12 @@ msgstr "The program on the console PC cannot do it now. Check that the console i
 
 msgid "Do konzole se právě zapisuje."
 msgstr "The console is being written right now."
+
+msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+msgstr "The program did not get to it in time, nothing happened. Try again."
+
+msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+msgstr "The pods changed meanwhile. Check and confirm them again."
+
+msgid "Nejdřív potvrďte pody v aréně."
+msgstr "Confirm the pods in the arena first."

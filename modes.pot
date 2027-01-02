@@ -628,3 +628,12 @@ msgstr ""
 
 msgid "Do konzole se právě zapisuje."
 msgstr ""
+
+msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+msgstr ""
+
+msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+msgstr ""
+
+msgid "Nejdřív potvrďte pody v aréně."
+msgstr ""
