@@ -560,9 +560,6 @@ msgstr ""
 msgid "V konzoli je všechno aktuální."
 msgstr ""
 
-msgid "Některý pojmenovaný mód se jmenuje stejně jako mód ručně vytvořený v konzoli. Přejmenujte jeden z nich."
-msgstr ""
-
 msgid "Nastavit z LAC jde jen konzoli EVO-6."
 msgstr ""
 
@@ -600,4 +597,31 @@ msgid "Pod %d: číslo na konzoli je od 0 do 99."
 msgstr ""
 
 msgid "Automatické nastavení u tohoto systému zatím zapnout nejde."
+msgstr ""
+
+msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+msgstr ""
+
+msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+msgstr ""
+
+msgid "Od zálohy se v konzoli změnilo: %s. Nic se nezapsalo ani nesmazalo. Zálohujte konzoli znovu a projděte kroky."
+msgstr ""
+
+msgid "V konzoli jsou ručně vytvořené módy se stejným názvem, jaký by dostaly módy z LAC: %s. LAC je bez vás nepřepíše. Nechte je smazat, nebo je v konzoli přejmenujte a zálohujte znovu, nebo přejmenujte pojmenovaný mód v LAC."
+msgstr ""
+
+msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+msgstr ""
+
+msgid "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+msgstr ""
+
+msgid "V konzoli u něj chybí, jaký je to druh hry."
+msgstr ""
+
+msgid "Žádný mód z LAC není tenhle druh hry."
+msgstr ""
+
+msgid "Žádný mód z LAC se nehraje úplně stejně."
 msgstr ""

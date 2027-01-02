@@ -565,9 +565,6 @@ msgstr "The console is not set up from LAC yet."
 msgid "V konzoli je všechno aktuální."
 msgstr "Everything in the console is up to date."
 
-msgid "Některý pojmenovaný mód se jmenuje stejně jako mód ručně vytvořený v konzoli. Přejmenujte jeden z nich."
-msgstr "A named mode has the same name as a mode made by hand in the console. Rename one of them."
-
 msgid "Nastavit z LAC jde jen konzoli EVO-6."
 msgstr "Only an EVO-6 console can be set up from LAC."
 
@@ -606,3 +603,30 @@ msgstr "Pod %d: the number in the console is from 0 to 99."
 
 msgid "Automatické nastavení u tohoto systému zatím zapnout nejde."
 msgstr "Automatic setting cannot be switched on for this system yet."
+
+msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+msgstr "The chosen console mode is a different kind of game than the mode it should be a version of. Choose another."
+
+msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+msgstr "First fill in the settings which pods the arena has."
+
+msgid "Od zálohy se v konzoli změnilo: %s. Nic se nezapsalo ani nesmazalo. Zálohujte konzoli znovu a projděte kroky."
+msgstr "Changed in the console since the backup: %s. Nothing was written or deleted. Back the console up again and go through the steps."
+
+msgid "V konzoli jsou ručně vytvořené módy se stejným názvem, jaký by dostaly módy z LAC: %s. LAC je bez vás nepřepíše. Nechte je smazat, nebo je v konzoli přejmenujte a zálohujte znovu, nebo přejmenujte pojmenovaný mód v LAC."
+msgstr "The console has hand-made modes with the names LAC modes would get: %s. LAC does not overwrite them without you. Have them deleted, or rename them in the console and back it up again, or rename the named mode in LAC."
+
+msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+msgstr "LAC cannot build the console's list from the modes: two have the same name, or there are too many. Change the named modes."
+
+msgid "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+msgstr "Several modes play the same (%s); LAC picks none."
+
+msgid "V konzoli u něj chybí, jaký je to druh hry."
+msgstr "The console does not say what kind of game it is."
+
+msgid "Žádný mód z LAC není tenhle druh hry."
+msgstr "No LAC mode is this kind of game."
+
+msgid "Žádný mód z LAC se nehraje úplně stejně."
+msgstr "No LAC mode plays exactly the same."

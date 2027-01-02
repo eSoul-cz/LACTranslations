@@ -565,9 +565,6 @@ msgstr "Консоль ще не налаштовано з LAC."
 msgid "V konzoli je všechno aktuální."
 msgstr "У консолі все актуальне."
 
-msgid "Některý pojmenovaný mód se jmenuje stejně jako mód ručně vytvořený v konzoli. Přejmenujte jeden z nich."
-msgstr "Іменований режим називається так само, як режим, створений у консолі вручну. Перейменуйте один із них."
-
 msgid "Nastavit z LAC jde jen konzoli EVO-6."
 msgstr "З LAC можна налаштувати лише консоль EVO-6."
 
@@ -606,3 +603,30 @@ msgstr "Под %d: номер у консолі від 0 до 99."
 
 msgid "Automatické nastavení u tohoto systému zatím zapnout nejde."
 msgstr "Автоматичне налаштування для цієї системи поки не можна увімкнути."
+
+msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+msgstr "Вибраний режим консолі — інший вид гри, ніж режим, версією якого він має бути. Виберіть інший."
+
+msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+msgstr "Спершу вкажіть у налаштуваннях, які поди є на арені."
+
+msgid "Od zálohy se v konzoli změnilo: %s. Nic se nezapsalo ani nesmazalo. Zálohujte konzoli znovu a projděte kroky."
+msgstr "Від часу копії в консолі змінилося: %s. Нічого не записано й не видалено. Зробіть копію консолі знову та пройдіть кроки."
+
+msgid "V konzoli jsou ručně vytvořené módy se stejným názvem, jaký by dostaly módy z LAC: %s. LAC je bez vás nepřepíše. Nechte je smazat, nebo je v konzoli přejmenujte a zálohujte znovu, nebo přejmenujte pojmenovaný mód v LAC."
+msgstr "У консолі є створені вручну режими з назвами, які отримали б режими LAC: %s. Без вас LAC їх не перезапише. Видаліть їх, або перейменуйте в консолі та зробіть копію знову, або перейменуйте іменований режим у LAC."
+
+msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+msgstr "LAC не може скласти з режимів список для консолі: два називаються однаково або їх забагато. Змініть іменовані режими."
+
+msgid "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+msgstr "Кілька режимів граються однаково (%s), LAC не вибирає жодного."
+
+msgid "V konzoli u něj chybí, jaký je to druh hry."
+msgstr "У консолі не вказано, що це за вид гри."
+
+msgid "Žádný mód z LAC není tenhle druh hry."
+msgstr "Жоден режим LAC не є таким видом гри."
+
+msgid "Žádný mód z LAC se nehraje úplně stejně."
+msgstr "Жоден режим LAC не грається так само."

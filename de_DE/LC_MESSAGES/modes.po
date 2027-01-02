@@ -565,9 +565,6 @@ msgstr "Die Konsole ist noch nicht aus LAC eingerichtet."
 msgid "V konzoli je všechno aktuální."
 msgstr "In der Konsole ist alles aktuell."
 
-msgid "Některý pojmenovaný mód se jmenuje stejně jako mód ručně vytvořený v konzoli. Přejmenujte jeden z nich."
-msgstr "Ein benannter Modus heißt wie ein von Hand angelegter Modus in der Konsole. Benennen Sie einen um."
-
 msgid "Nastavit z LAC jde jen konzoli EVO-6."
 msgstr "Aus LAC lässt sich nur eine EVO-6-Konsole einrichten."
 
@@ -606,3 +603,30 @@ msgstr "Pod %d: Die Nummer in der Konsole liegt zwischen 0 und 99."
 
 msgid "Automatické nastavení u tohoto systému zatím zapnout nejde."
 msgstr "Die Automatik lässt sich für dieses System noch nicht einschalten."
+
+msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+msgstr "Der gewählte Konsolenmodus ist eine andere Spielart als der Modus, dessen Version er sein soll. Wählen Sie einen anderen."
+
+msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+msgstr "Tragen Sie zuerst in den Einstellungen ein, welche Pods die Arena hat."
+
+msgid "Od zálohy se v konzoli změnilo: %s. Nic se nezapsalo ani nesmazalo. Zálohujte konzoli znovu a projděte kroky."
+msgstr "Seit der Sicherung in der Konsole geändert: %s. Nichts wurde geschrieben oder gelöscht. Sichern Sie die Konsole erneut und gehen Sie die Schritte durch."
+
+msgid "V konzoli jsou ručně vytvořené módy se stejným názvem, jaký by dostaly módy z LAC: %s. LAC je bez vás nepřepíše. Nechte je smazat, nebo je v konzoli přejmenujte a zálohujte znovu, nebo přejmenujte pojmenovaný mód v LAC."
+msgstr "In der Konsole gibt es von Hand angelegte Modi mit den Namen, die LAC-Modi bekämen: %s. LAC überschreibt sie nicht ohne Sie. Lassen Sie sie löschen, oder benennen Sie sie in der Konsole um und sichern erneut, oder benennen Sie den benannten Modus in LAC um."
+
+msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+msgstr "LAC kann aus den Modi keine Liste für die Konsole bauen: Zwei heißen gleich oder es sind zu viele. Ändern Sie die benannten Modi."
+
+msgid "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+msgstr "Mehrere Modi spielen sich gleich (%s); LAC wählt keinen."
+
+msgid "V konzoli u něj chybí, jaký je to druh hry."
+msgstr "In der Konsole fehlt die Angabe, welche Spielart es ist."
+
+msgid "Žádný mód z LAC není tenhle druh hry."
+msgstr "Kein LAC-Modus ist diese Spielart."
+
+msgid "Žádný mód z LAC se nehraje úplně stejně."
+msgstr "Kein LAC-Modus spielt sich genau gleich."
