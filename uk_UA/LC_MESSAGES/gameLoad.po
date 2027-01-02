@@ -34,17 +34,17 @@ msgstr "Гру не завантажено в консоль."
 msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
 msgstr "Консоль саме завантажує гру, грає або отримує результати. Зачекайте, доки вона закінчить, і спробуйте ще раз."
 
-msgid "Program na počítači konzole neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
-msgstr "Програма на комп’ютері консолі не працює або не має з’єднання. Перевірте комп’ютер консолі."
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "LMXControl не працює або не має з’єднання. Перевірте комп’ютер консолі."
 
-msgid "Konzoli teď neovládá program na jejím počítači. Nahrajte hru znovu."
-msgstr "Зараз консоллю не керує програма на її комп’ютері. Завантажте гру ще раз."
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr "Зараз LMXControl не керує консоллю. Завантажте гру ще раз."
 
 msgid "Nahrajte hru znovu z formuláře."
 msgstr "Завантажте гру ще раз із форми."
 
-msgid "Program na počítači konzole teď nastavení zapsat neumí."
-msgstr "Програма на комп’ютері консолі зараз не може записати налаштування."
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr "LMXControl зараз не може записати налаштування."
 
 msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
 msgstr "Консоль надто довго була зайнята іншим записом. Спробуйте ще раз."

@@ -34,17 +34,17 @@ msgstr "Hra sa do konzoly nenačítala."
 msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
 msgstr "Konzola práve nahráva hru, hrá alebo sťahuje výsledky. Počkajte, kým skončí, a skúste to znova."
 
-msgid "Program na počítači konzole neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
-msgstr "Program na počítači konzoly nebeží, alebo je bez spojenia. Skontrolujte počítač konzoly."
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "LMXControl nebeží, alebo je bez spojenia. Skontrolujte počítač konzoly."
 
-msgid "Konzoli teď neovládá program na jejím počítači. Nahrajte hru znovu."
-msgstr "Konzolu teraz neovláda program na jej počítači. Nahrajte hru znova."
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr "Konzolu teraz neovláda LMXControl. Nahrajte hru znova."
 
 msgid "Nahrajte hru znovu z formuláře."
 msgstr "Nahrajte hru znova z formulára."
 
-msgid "Program na počítači konzole teď nastavení zapsat neumí."
-msgstr "Program na počítači konzoly teraz nastavenie zapísať nevie."
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr "LMXControl teraz nastavenie zapísať nevie."
 
 msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
 msgstr "Konzola bola príliš dlho zaneprázdnená iným zápisom. Skúste to znova."

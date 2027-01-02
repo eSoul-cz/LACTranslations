@@ -34,17 +34,17 @@ msgstr "La partie n'a pas été chargée dans la console."
 msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
 msgstr "La console charge une partie, joue ou télécharge des résultats. Attendez qu'elle ait fini, puis réessayez."
 
-msgid "Program na počítači konzole neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
-msgstr "Le programme du PC de la console ne tourne pas ou n'a pas de connexion. Vérifiez le PC de la console."
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "LMXControl ne tourne pas ou n'a pas de connexion. Vérifiez le PC de la console."
 
-msgid "Konzoli teď neovládá program na jejím počítači. Nahrajte hru znovu."
-msgstr "La console n'est pas pilotée par le programme de son PC pour le moment. Rechargez la partie."
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr "LMXControl ne pilote pas la console pour le moment. Rechargez la partie."
 
 msgid "Nahrajte hru znovu z formuláře."
 msgstr "Rechargez la partie depuis le formulaire."
 
-msgid "Program na počítači konzole teď nastavení zapsat neumí."
-msgstr "Le programme du PC de la console ne peut pas écrire de réglages pour le moment."
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr "LMXControl ne peut pas écrire de réglages pour le moment."
 
 msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
 msgstr "La console est restée trop longtemps occupée par une autre écriture. Réessayez."
