@@ -144,3 +144,21 @@ msgstr ""
 msgctxt "Základny"
 msgid "Strategická hra, kdy 2 týmy bojují proti sobě o zničení základny druhého týmu."
 msgstr ""
+
+msgid "S minami"
+msgstr "S minami"
+
+msgid "13 minut"
+msgstr "13 minut"
+
+msgid "13 minut s minami"
+msgstr "13 minut s minami"
+
+msgid "10 minut"
+msgstr "10 minut"
+
+msgid "10 minut s minami"
+msgstr "10 minut s minami"
+
+msgid "Prohozené strany"
+msgstr "Prohozené strany"
