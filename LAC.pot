@@ -3111,3 +3111,27 @@ msgstr ""
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr ""
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr ""
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr ""
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr ""
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr ""
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr ""
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr ""
