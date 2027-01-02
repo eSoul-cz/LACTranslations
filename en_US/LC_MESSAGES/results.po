@@ -1029,3 +1029,48 @@ msgstr "The game already has a game mode"
 #, php-format
 msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
 msgstr "The game was shorter than %d minutes, so it does not change the player's ranking."
+
+msgctxt "setup"
+msgid "Ano"
+msgstr "Yes"
+
+msgctxt "setup"
+msgid "Ne"
+msgstr "No"
+
+msgctxt "setup"
+msgid "Nepočítá se do žebříčku"
+msgstr "Does not count for the ranking"
+
+msgctxt "setup"
+msgid "tento herní mód se do žebříčku nepočítá"
+msgstr "this game mode does not count for the ranking"
+
+msgctxt "setup"
+msgid "tato varianta módu se do žebříčku nepočítá"
+msgstr "this variant of the mode does not count for the ranking"
+
+msgctxt "setup"
+msgid "hra spuštěná na konzoli neodpovídá žádnému hernímu módu"
+msgstr "the game started on the console matches no game mode"
+
+msgctxt "setup"
+msgid "pody hrály jinak, než mód určuje"
+msgstr "the pods played differently from what the mode sets"
+
+#, c-format
+msgctxt "setup"
+msgid "jiné nastavení: %s"
+msgstr "different setting: %s"
+
+msgctxt "setup"
+msgid "mód neznámý"
+msgstr "unknown mode"
+
+msgctxt "setup"
+msgid "Herní mód není známý, vyberte ho v seznamu her."
+msgstr "The game mode is unknown, choose it in the list of games."
+
+msgctxt "setup"
+msgid "Nastavení"
+msgstr "Settings"

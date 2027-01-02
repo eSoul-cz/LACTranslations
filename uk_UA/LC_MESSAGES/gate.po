@@ -633,3 +633,15 @@ msgstr "Трансляцію перервано, LMXControl не має звʼя
 msgctxt "live"
 msgid "Bez LMXControl"
 msgstr "Без LMXControl"
+
+msgctxt "live"
+msgid "Závěr hry: zásahy se počítají dvojnásobně"
+msgstr "Кінець гри: влучання рахуються подвійно"
+
+msgctxt "live"
+msgid "Závěr hry: všichni mají bazuku"
+msgstr "Кінець гри: усі мають базуку"
+
+msgctxt "live"
+msgid "Závěr hry: platí zvláštní pravidla"
+msgstr "Кінець гри: діють особливі правила"

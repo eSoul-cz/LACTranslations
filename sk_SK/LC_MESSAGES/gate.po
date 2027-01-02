@@ -633,3 +633,15 @@ msgstr "Prenos prerušený, LMXControl nemá spojenie s konzolou"
 msgctxt "live"
 msgid "Bez LMXControl"
 msgstr "Bez LMXControl"
+
+msgctxt "live"
+msgid "Závěr hry: zásahy se počítají dvojnásobně"
+msgstr "Záver hry: zásahy sa počítajú dvojnásobne"
+
+msgctxt "live"
+msgid "Závěr hry: všichni mají bazuku"
+msgstr "Záver hry: všetci majú bazuku"
+
+msgctxt "live"
+msgid "Závěr hry: platí zvláštní pravidla"
+msgstr "Záver hry: platia osobitné pravidlá"

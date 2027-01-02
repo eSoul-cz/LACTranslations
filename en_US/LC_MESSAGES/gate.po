@@ -633,3 +633,15 @@ msgstr "Feed interrupted, LMXControl has no connection to the console"
 msgctxt "live"
 msgid "Bez LMXControl"
 msgstr "Without LMXControl"
+
+msgctxt "live"
+msgid "Závěr hry: zásahy se počítají dvojnásobně"
+msgstr "Final minutes: hits count double"
+
+msgctxt "live"
+msgid "Závěr hry: všichni mají bazuku"
+msgstr "Final minutes: everyone has a bazooka"
+
+msgctxt "live"
+msgid "Závěr hry: platí zvláštní pravidla"
+msgstr "Final minutes: special rules apply"

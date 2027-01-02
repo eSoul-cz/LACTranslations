@@ -633,3 +633,15 @@ msgstr ""
 msgctxt "live"
 msgid "Bez LMXControl"
 msgstr ""
+
+msgctxt "live"
+msgid "Závěr hry: zásahy se počítají dvojnásobně"
+msgstr ""
+
+msgctxt "live"
+msgid "Závěr hry: všichni mají bazuku"
+msgstr ""
+
+msgctxt "live"
+msgid "Závěr hry: platí zvláštní pravidla"
+msgstr ""
