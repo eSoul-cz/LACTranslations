@@ -1039,3 +1039,7 @@ msgstr "Рахунки команд відрізняються від суми �
 
 msgid "Hra už herní mód má"
 msgstr "Гра вже має режим"
+
+#, php-format
+msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
+msgstr "Гра тривала менше %d хвилин, тому ігровий рівень не змінюється."

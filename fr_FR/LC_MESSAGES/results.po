@@ -1025,3 +1025,7 @@ msgstr "Les scores des équipes diffèrent de la somme de leurs joueurs de %s et
 
 msgid "Hra už herní mód má"
 msgstr "La partie a déjà un mode de jeu"
+
+#, php-format
+msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
+msgstr "La partie a duré moins de %d minutes, le niveau de jeu ne change donc pas."
