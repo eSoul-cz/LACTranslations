@@ -3101,3 +3101,27 @@ msgstr "The new version did not reach LAC in time."
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr "The new version kept stopping before it reached LAC."
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr "An EVO-5 console sends no hits or scores during a game. The program controls it only when the console's signals agree; otherwise it does nothing and says why. After the console starts, the first game has to be set up at the console."
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr "idle"
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr "armed"
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr "playing"
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr "downloading results"
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr "state unknown"

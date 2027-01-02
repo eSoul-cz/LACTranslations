@@ -629,3 +629,7 @@ msgstr "Hráči"
 msgctxt "live"
 msgid "Hra"
 msgstr "Hra"
+
+msgctxt "live"
+msgid "Tato konzole během hry neposílá zásahy ani body. Výsledky uvidíte po hře."
+msgstr "Táto konzola počas hry neposiela zásahy ani body. Výsledky uvidíte po hre."

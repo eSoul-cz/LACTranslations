@@ -2539,3 +2539,27 @@ msgstr "Нова версія не встигла зв’язатися з LAC."
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr "Нова версія кілька разів завершувала роботу, перш ніж зв’язатися з LAC."
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr "Консоль EVO-5 під час гри не передає ні влучань, ні очок. Програма керує нею лише тоді, коли сигнали консолі збігаються; інакше нічого не робить і пояснює чому. Після запуску консолі першу гру треба підготувати на консолі."
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr "вільна"
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr "готова"
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr "триває гра"
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr "завантажує результати"
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr "стан невідомий"

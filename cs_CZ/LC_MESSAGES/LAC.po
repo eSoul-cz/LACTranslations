@@ -3111,3 +3111,27 @@ msgstr "Nová verze se včas nespojila s LAC."
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr "volná"
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr "nachystaná"
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr "hraje"
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr "stahuje výsledky"
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr "stav neznámý"
