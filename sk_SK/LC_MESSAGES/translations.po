@@ -3824,3 +3824,26 @@ msgstr "Boli ste odhlásení na všetkých ostatných zariadeniach."
 
 msgid "Z bezpečnostních důvodů jsme ukončili všechna vaše přihlášení. Přihlaste se prosím znovu."
 msgstr "Z bezpečnostných dôvodov sme ukončili všetky vaše prihlásenia. Prihláste sa, prosím, znova."
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr "Meno „%1$s“ už v skupine niekto má. Pridajte k nemu prvé písmeno priezviska (napríklad „%1$s K.“), alebo napíšte prezývku."
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr "Meno „%s“ už v skupine niekto má. Ak ste to vy, v skupine už ste. Ak nie, povedzte obsluhe."
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr "Meno už v skupine niekto má. Odstráňte tento záznam a pridajte sa znova s písmenom priezviska alebo s prezývkou."
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr "Nové meno už v skupine niekto má."
+
+msgid "Celá skupina"
+msgstr "Celá skupina"
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr "Len na nahliadnutie. Meniť môžete len to, čo ste pridali z tohto telefónu."
+
+msgid "zatím nikdo"
+msgstr "zatiaľ nikto"

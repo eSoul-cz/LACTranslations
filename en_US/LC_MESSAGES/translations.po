@@ -3866,3 +3866,26 @@ msgstr "Invalid request."
 
 msgid "Úroveň hráče"
 msgstr "Player level"
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr "Somebody in the group is already called “%1$s”. Add the first letter of your surname (say “%1$s K.”), or type a nickname."
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr "Somebody in the group is already called “%s”. If that is you, you are in the group already. If not, tell the staff."
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr "Somebody in the group already has this name. Remove this entry and add yourself again with a letter of your surname or with a nickname."
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr "Somebody in the group already has the new name."
+
+msgid "Celá skupina"
+msgstr "The whole group"
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr "Only to look at. You can change only what you added from this phone."
+
+msgid "zatím nikdo"
+msgstr "nobody yet"

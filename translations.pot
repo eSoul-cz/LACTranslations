@@ -3936,3 +3936,26 @@ msgstr ""
 
 msgid "Úroveň hráče"
 msgstr ""
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr ""
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr ""
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr ""
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr ""
+
+msgid "Celá skupina"
+msgstr ""
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr ""
+
+msgid "zatím nikdo"
+msgstr ""
