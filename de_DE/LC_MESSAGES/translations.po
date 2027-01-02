@@ -3777,3 +3777,12 @@ msgstr "Nur zum Ansehen. Ändern kannst du nur, was du mit diesem Handy hinzugef
 
 msgid "zatím nikdo"
 msgstr "noch niemand"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "Die Anmeldung zu diesem Turnier ist nicht geöffnet."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "Die Anmeldung zu dieser Liga ist nicht geöffnet."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "Die Anmeldung zu dieser Veranstaltung ist nicht geöffnet."

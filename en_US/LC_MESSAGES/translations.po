@@ -3889,3 +3889,12 @@ msgstr "Only to look at. You can change only what you added from this phone."
 
 msgid "zatím nikdo"
 msgstr "nobody yet"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "Registration for this tournament is not open."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "Registration for this league is not open."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "Registration for this event is not open."

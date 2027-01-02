@@ -3777,3 +3777,12 @@ msgstr "À consulter seulement. Vous ne pouvez modifier que ce que vous avez ajo
 
 msgid "zatím nikdo"
 msgstr "personne pour l’instant"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "Les inscriptions à ce tournoi ne sont pas ouvertes."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "Les inscriptions à cette ligue ne sont pas ouvertes."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "Les inscriptions à cet événement ne sont pas ouvertes."

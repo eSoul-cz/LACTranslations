@@ -3959,3 +3959,12 @@ msgstr ""
 
 msgid "zatím nikdo"
 msgstr ""
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr ""
+
+msgid "Registrace do této ligy není otevřená."
+msgstr ""
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr ""

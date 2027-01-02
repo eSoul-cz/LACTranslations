@@ -3847,3 +3847,12 @@ msgstr "Len na nahliadnutie. Meniť môžete len to, čo ste pridali z tohto tel
 
 msgid "zatím nikdo"
 msgstr "zatiaľ nikto"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "Registrácia na tento turnaj nie je otvorená."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "Registrácia do tejto ligy nie je otvorená."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "Registrácia na túto akciu nie je otvorená."

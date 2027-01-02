@@ -3847,3 +3847,12 @@ msgstr "Лише для перегляду. Змінювати можна тіл
 
 msgid "zatím nikdo"
 msgstr "поки що нікого"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "Реєстрація на цей турнір не відкрита."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "Реєстрація до цієї ліги не відкрита."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "Реєстрація на цю подію не відкрита."
