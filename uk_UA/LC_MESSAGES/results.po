@@ -1043,3 +1043,48 @@ msgstr "Гра вже має режим"
 #, php-format
 msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
 msgstr "Гра тривала менше %d хвилин, тому ігровий рівень не змінюється."
+
+msgctxt "setup"
+msgid "Ano"
+msgstr "Так"
+
+msgctxt "setup"
+msgid "Ne"
+msgstr "Ні"
+
+msgctxt "setup"
+msgid "Nepočítá se do žebříčku"
+msgstr "Не враховується в рейтингу"
+
+msgctxt "setup"
+msgid "tento herní mód se do žebříčku nepočítá"
+msgstr "цей режим гри не враховується в рейтингу"
+
+msgctxt "setup"
+msgid "tato varianta módu se do žebříčku nepočítá"
+msgstr "цей варіант режиму не враховується в рейтингу"
+
+msgctxt "setup"
+msgid "hra spuštěná na konzoli neodpovídá žádnému hernímu módu"
+msgstr "гра, запущена на консолі, не відповідає жодному режиму гри"
+
+msgctxt "setup"
+msgid "pody hrály jinak, než mód určuje"
+msgstr "поди грали не так, як задає режим"
+
+#, c-format
+msgctxt "setup"
+msgid "jiné nastavení: %s"
+msgstr "інші налаштування: %s"
+
+msgctxt "setup"
+msgid "mód neznámý"
+msgstr "режим невідомий"
+
+msgctxt "setup"
+msgid "Herní mód není známý, vyberte ho v seznamu her."
+msgstr "Режим гри невідомий, виберіть його у списку ігор."
+
+msgctxt "setup"
+msgid "Nastavení"
+msgstr "Налаштування"
