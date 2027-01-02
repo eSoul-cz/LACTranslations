@@ -619,3 +619,12 @@ msgstr ""
 
 msgid "Žádný mód z LAC se nehraje úplně stejně."
 msgstr ""
+
+msgid "V konzoli se mezitím něco změnilo. Zjistěte znovu, co se obnoví."
+msgstr ""
+
+msgid "Program na PC konzole to teď neprovede. Zkontrolujte, že konzole běží."
+msgstr ""
+
+msgid "Do konzole se právě zapisuje."
+msgstr ""

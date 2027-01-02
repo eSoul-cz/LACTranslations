@@ -624,3 +624,12 @@ msgstr "Kein LAC-Modus ist diese Spielart."
 
 msgid "Žádný mód z LAC se nehraje úplně stejně."
 msgstr "Kein LAC-Modus spielt sich genau gleich."
+
+msgid "V konzoli se mezitím něco změnilo. Zjistěte znovu, co se obnoví."
+msgstr "In der Konsole hat sich inzwischen etwas geändert. Prüfen Sie erneut, was wiederhergestellt wird."
+
+msgid "Program na PC konzole to teď neprovede. Zkontrolujte, že konzole běží."
+msgstr "Das Programm auf dem Konsolen-PC kann das jetzt nicht. Prüfen Sie, dass die Konsole läuft."
+
+msgid "Do konzole se právě zapisuje."
+msgstr "In die Konsole wird gerade geschrieben."
