@@ -3319,3 +3319,51 @@ msgstr ""
 msgctxt "errors"
 msgid "LMXControl není připojený. Zkontrolujte, že na počítači konzole běží a je dostupný."
 msgstr ""
+
+msgctxt "errors"
+msgid "LMXControl konzoli nevrátil starému ovládání, proto zůstává připojený. Zkuste to znovu, až nebude nic dělat. Když to nejde, ukončete LMXControl na počítači konzole, spusťte tam LMXControl.exe restore-old a odpojte ho potom."
+msgstr ""
+
+msgctxt "errors"
+msgid "LMXControl teď konzoli neovládá, proto ji odsud ukončit ani spustit nejde."
+msgstr ""
+
+msgctxt "settings"
+msgid "Konzoli teď ovládá:"
+msgstr ""
+
+msgctxt "settings"
+msgid "LMXControl konzoli ještě nevrátil, protože s ní něco dělal nebo neodpověděl. LAC ho o to bude žádat, dokud ji nevrátí. Když to trvá, spusťte na počítači konzole LMXControl.exe restore-old."
+msgstr ""
+
+msgctxt "settings"
+msgid "LMXControl není připojený, takže konzoli teď neovládá nikdo. Zapněte počítač konzole; když to nepomůže, spusťte na něm LMXControl.exe restore-old a přepněte na dosavadní ovládání."
+msgstr ""
+
+msgctxt "settings"
+msgid "Na počítači konzole běží starý LMXControl, takže konzoli ovládá on. Přepněte na dosavadní ovládání a potom znovu na LMXControl."
+msgstr ""
+
+msgctxt "settings"
+msgid "Na počítači konzole neběží starý LMXControl a nový konzoli neovládá. Spusťte tam starý LMXControl, nebo přepněte na LMXControl."
+msgstr ""
+
+msgctxt "settings"
+msgid "Opravdu odpojit LMXControl? Konzoli nejdřív vrátí starému ovládání. Když není připojený, spusťte na počítači konzole LMXControl.exe restore-old. Pro nové připojení bude potřeba nový párovací soubor."
+msgstr ""
+
+msgctxt "settings"
+msgid "Připojený LMXControl přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Když program není připojený, spusťte na počítači konzole LMXControl.exe restore-old. Pokračovat?"
+msgstr ""
+
+msgctxt "settings"
+msgid "Starý LMXControl se na počítači konzole nevrátil. Spusťte tam LMXControl.exe restore-old, nebo přepněte na LMXControl."
+msgstr ""
+
+msgctxt "settings"
+msgid "nikdo"
+msgstr ""
+
+msgctxt "settings"
+msgid "starý LMXControl na počítači konzole"
+msgstr ""
