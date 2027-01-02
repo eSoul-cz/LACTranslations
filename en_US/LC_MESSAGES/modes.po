@@ -610,12 +610,6 @@ msgstr "The chosen console mode is a different kind of game than the mode it sho
 msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
 msgstr "First fill in the settings which pods the arena has."
 
-msgid "Od zálohy se v konzoli změnilo: %s. Nic se nezapsalo ani nesmazalo. Zálohujte konzoli znovu a projděte kroky."
-msgstr "Changed in the console since the backup: %s. Nothing was written or deleted. Back the console up again and go through the steps."
-
-msgid "V konzoli jsou ručně vytvořené módy se stejným názvem, jaký by dostaly módy z LAC: %s. LAC je bez vás nepřepíše. Nechte je smazat, nebo je v konzoli přejmenujte a zálohujte znovu, nebo přejmenujte pojmenovaný mód v LAC."
-msgstr "The console has hand-made modes with the names LAC modes would get: %s. LAC does not overwrite them without you. Have them deleted, or rename them in the console and back it up again, or rename the named mode in LAC."
-
 msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
 msgstr "LAC cannot build the console's list from the modes: two have the same name, or there are too many. Change the named modes."
 
