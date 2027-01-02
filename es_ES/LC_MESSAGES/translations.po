@@ -2769,3 +2769,26 @@ msgstr "¡Se han añadido fotos a tu juego de %s!"
 
 msgid "%s score"
 msgstr "%s puntuación"
+
+#, php-format
+msgid "Jméno „%1$s“ už ve skupině někdo má. Přidejte k němu první písmeno příjmení (třeba „%1$s K.“), nebo napište přezdívku."
+msgstr "En el grupo ya hay alguien que se llama «%1$s». Añade la primera letra de tu apellido (por ejemplo, «%1$s K.») o escribe un apodo."
+
+#, php-format
+msgid "Jméno „%s“ už ve skupině někdo má. Pokud jste to vy, už ve skupině jste. Pokud ne, řekněte obsluze."
+msgstr "En el grupo ya hay alguien que se llama «%s». Si eres tú, ya estás en el grupo. Si no, avisa al personal."
+
+msgid "Jméno už ve skupině někdo má. Odeberte tento záznam a přidejte se znovu s písmenem příjmení nebo s přezdívkou."
+msgstr "En el grupo ya hay alguien con este nombre. Quita esta entrada y vuelve a apuntarte con una letra de tu apellido o con un apodo."
+
+msgid "Nové jméno už ve skupině někdo má."
+msgstr "Ya hay alguien en el grupo con el nombre nuevo."
+
+msgid "Celá skupina"
+msgstr "Todo el grupo"
+
+msgid "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto telefonu."
+msgstr "Solo para consultar. Solo puedes cambiar lo que has añadido desde este teléfono."
+
+msgid "zatím nikdo"
+msgstr "todavía nadie"

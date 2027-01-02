@@ -2460,7 +2460,7 @@ msgstr "Ergebnisse warten noch auf das Senden an LAC."
 
 msgctxt "settings"
 msgid "Čeká, až konzole ohlásí, že je v klidu. Na počítači konzole musí běžet ovládání konzole."
-msgstr "Wartet, bis die Konsole meldet, dass sie bereit ist. Auf dem Konsolen-PC muss die Konsolensteuerung laufen."
+msgstr "Wartet, bis die Konsole meldet, dass sie im Leerlauf ist. Auf dem Konsolen-PC muss die Konsolensteuerung laufen."
 
 msgctxt "settings"
 msgid "Stejný přístupový klíč používají dva programy."
@@ -2468,7 +2468,7 @@ msgstr "Zwei Programme verwenden denselben Zugriffsschlüssel."
 
 msgctxt "settings"
 msgid "Dnes se už hrálo: aktualizace začne po dvou hodinách bez hry, nebo po příštím spuštění počítače konzole."
-msgstr "Es wurde schon gespielt: Die Aktualisierung beginnt nach zwei Stunden ohne Spiel oder nach dem nächsten Start des Konsolen-PCs."
+msgstr "Heute wurde schon gespielt: Die Aktualisierung beginnt nach zwei Stunden ohne Spiel oder nach dem nächsten Start des Konsolen-PCs."
 
 msgctxt "settings"
 msgid "Aktualizace začne po několika minutách klidu."
@@ -2513,6 +2513,30 @@ msgstr "Erneut versuchen"
 msgctxt "settings"
 msgid "Verzi nikdo nevybírá: LMXControl vždy přejde na tu, která patří k nainstalované verzi LAC, jen když se nehraje."
 msgstr "Niemand wählt die Version: LMXControl wechselt immer zu der, die zum installierten LAC gehört, und nur wenn nicht gespielt wird."
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr "Eine EVO-5-Konsole sendet während des Spiels weder Treffer noch Punkte. Das Programm steuert sie nur, wenn ihre Signale übereinstimmen; sonst tut es nichts und sagt, warum. Nach dem Start der Konsole muss das erste Spiel an der Konsole vorbereitet werden."
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr "frei"
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr "bereit"
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr "läuft"
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr "lädt Ergebnisse"
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr "Zustand unbekannt"
 
 msgctxt "settings"
 msgid "LMXControl na počítači konzole"

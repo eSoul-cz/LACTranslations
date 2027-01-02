@@ -619,6 +619,10 @@ msgid "Hra"
 msgstr "Partida"
 
 msgctxt "live"
+msgid "Tato konzole během hry neposílá zásahy ani body. Výsledky uvidíte po hře."
+msgstr "Esta consola no envía impactos ni puntos durante la partida. Verá los resultados al terminar."
+
+msgctxt "live"
 msgid "Přenos přerušen, LMXControl neodpovídá"
 msgstr "Transmisión interrumpida, LMXControl no responde"
 
