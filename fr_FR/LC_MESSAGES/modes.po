@@ -642,3 +642,9 @@ msgstr "Les bornes ont changé entre-temps. Vérifiez-les et confirmez à nouvea
 
 msgid "Nejdřív potvrďte pody v aréně."
 msgstr "Confirmez d’abord les bornes de l’arène."
+
+msgid "Název nesmí obsahovat slovo „turnaj“: tak se značí turnajové módy, které LAC nemění."
+msgstr "Le nom ne doit pas contenir le mot « turnaj » : il désigne les modes de tournoi, que LAC ne modifie pas."
+
+msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
+msgstr "La console n’a pas pu être démarrée. Démarrez-la sur le PC de la console."

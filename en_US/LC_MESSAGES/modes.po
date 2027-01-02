@@ -642,3 +642,9 @@ msgstr "The pods changed meanwhile. Check and confirm them again."
 
 msgid "Nejdřív potvrďte pody v aréně."
 msgstr "Confirm the pods in the arena first."
+
+msgid "Název nesmí obsahovat slovo „turnaj“: tak se značí turnajové módy, které LAC nemění."
+msgstr "The name must not contain the word “turnaj”: that marks the tournament modes, which LAC does not change."
+
+msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
+msgstr "The console could not be started. Start it on the console PC."
