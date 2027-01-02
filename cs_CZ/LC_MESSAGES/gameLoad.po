@@ -16,6 +16,9 @@ msgstr "Úpravy hry teď do konzole zapsat nejde, hra se nenačetla."
 msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
 msgstr "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
 
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "Tahle hra se do konzole nenačte, nahradila ji novější."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 

@@ -16,6 +16,9 @@ msgstr "The game's changes cannot be written into the console now; the game was 
 msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
 msgstr "Loading the game was cancelled before it reached the console."
 
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "This game will not be loaded into the console, a newer one replaced it."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "The game's settings were not written into the console and the game was not loaded."
 

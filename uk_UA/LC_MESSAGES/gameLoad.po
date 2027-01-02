@@ -16,6 +16,9 @@ msgstr "Зараз зміни гри не вдається записати в �
 msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
 msgstr "Завантаження гри скасовано ще до того, як воно дійшло до консолі."
 
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "Ця гра не завантажиться в консоль, її замінила новіша."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Налаштування гри не записано в консоль, і гру не завантажено."
 

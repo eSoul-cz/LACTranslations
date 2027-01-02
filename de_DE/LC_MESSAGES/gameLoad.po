@@ -16,6 +16,9 @@ msgstr "Die Anpassungen des Spiels lassen sich jetzt nicht in die Konsole schrei
 msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
 msgstr "Das Laden des Spiels wurde abgebrochen, bevor es die Konsole erreicht hat."
 
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "Dieses Spiel wird nicht in die Konsole geladen, ein neueres hat es ersetzt."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Die Spieleinstellungen wurden nicht in die Konsole geschrieben und das Spiel wurde nicht geladen."
 

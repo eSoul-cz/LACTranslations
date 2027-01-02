@@ -16,6 +16,9 @@ msgstr "Ahora no se pueden escribir en la consola los cambios de la partida; la 
 msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
 msgstr "La carga de la partida se canceló antes de llegar a la consola."
 
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "Esta partida no se cargará en la consola, la ha sustituido una más nueva."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Los ajustes de la partida no se han escrito en la consola y la partida no se ha cargado."
 
