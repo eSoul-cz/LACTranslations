@@ -642,3 +642,9 @@ msgstr "Die Pods haben sich inzwischen geändert. Prüfen und bestätigen Sie si
 
 msgid "Nejdřív potvrďte pody v aréně."
 msgstr "Bestätigen Sie zuerst die Pods in der Arena."
+
+msgid "Název nesmí obsahovat slovo „turnaj“: tak se značí turnajové módy, které LAC nemění."
+msgstr "Der Name darf das Wort „turnaj“ nicht enthalten: So sind die Turniermodi gekennzeichnet, die LAC nicht ändert."
+
+msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
+msgstr "Die Konsole konnte nicht gestartet werden. Starten Sie sie auf dem Konsolen-PC."

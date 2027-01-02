@@ -2616,12 +2616,12 @@ msgid "IMPORT SE POVEDL, pokračujte krokem 6"
 msgstr "IMPORT SE POVEDL, pokračujte krokem 6"
 
 msgctxt "cutover"
-msgid "IMPORT SELHAL, aplikaci nespouštějte: opravte chybu výše a spusťte řádek znovu"
-msgstr "IMPORT SELHAL, aplikaci nespouštějte: opravte chybu výše a spusťte řádek znovu"
+msgid "IMPORT SELHAL, aplikaci nespouštějte: opravte chybu výše a spusťte řádek znovu (selže-li stejný soubor i podruhé, pokračujte krokem 6)"
+msgstr "IMPORT SELHAL, aplikaci nespouštějte: opravte chybu výše a spusťte řádek znovu (selže-li stejný soubor i podruhé, pokračujte krokem 6)"
 
 msgctxt "cutover"
-msgid "6. Jen po úspěšném importu vraťte značky odeslání (import je smazal) a teprve potom aplikaci spusťte: %s"
-msgstr "6. Jen po úspěšném importu vraťte značky odeslání (import je smazal) a teprve potom aplikaci spusťte: %s"
+msgid "6. Jen po úspěšném importu (nebo když stejný soubor v kroku 5 selhal i podruhé) vraťte značky odeslání (import je smazal) a teprve potom aplikaci spusťte: %s"
+msgstr "6. Jen po úspěšném importu (nebo když stejný soubor v kroku 5 selhal i podruhé) vraťte značky odeslání (import je smazal) a teprve potom aplikaci spusťte: %s"
 
 msgctxt "cutover"
 msgid "HOTOVO, stará verze běží"
