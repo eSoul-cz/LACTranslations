@@ -19,6 +19,9 @@ msgstr "Das Laden des Spiels wurde abgebrochen, bevor es die Konsole erreicht ha
 msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
 msgstr "Dieses Spiel wird nicht in die Konsole geladen, ein neueres hat es ersetzt."
 
+msgid "Čekající hra se nenahraje."
+msgstr "Das wartende Spiel wird nicht geladen."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Die Spieleinstellungen wurden nicht in die Konsole geschrieben und das Spiel wurde nicht geladen."
 

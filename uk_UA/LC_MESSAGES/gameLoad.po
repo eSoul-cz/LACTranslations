@@ -19,6 +19,9 @@ msgstr "Завантаження гри скасовано ще до того, �
 msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
 msgstr "Ця гра не завантажиться в консоль, її замінила новіша."
 
+msgid "Čekající hra se nenahraje."
+msgstr "Гра, що чекала, не завантажиться."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Налаштування гри не записано в консоль, і гру не завантажено."
 

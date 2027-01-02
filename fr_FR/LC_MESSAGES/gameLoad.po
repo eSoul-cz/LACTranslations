@@ -19,6 +19,9 @@ msgstr "Le chargement de la partie a été annulé avant d'atteindre la console.
 msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
 msgstr "Cette partie ne sera pas chargée dans la console, une plus récente l'a remplacée."
 
+msgid "Čekající hra se nenahraje."
+msgstr "La partie en attente ne sera pas chargée."
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr "Les réglages de la partie n'ont pas été écrits dans la console et la partie n'a pas été chargée."
 

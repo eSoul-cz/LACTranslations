@@ -16,6 +16,9 @@ msgstr ""
 msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
 msgstr ""
 
+msgid "Čekající hra se nenahraje."
+msgstr ""
+
 msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
 msgstr ""
 
