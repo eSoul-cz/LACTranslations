@@ -642,3 +642,9 @@ msgstr "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
 
 msgid "Nejdřív potvrďte pody v aréně."
 msgstr "Nejdřív potvrďte pody v aréně."
+
+msgid "Název nesmí obsahovat slovo „turnaj“: tak se značí turnajové módy, které LAC nemění."
+msgstr "Název nesmí obsahovat slovo „turnaj“: tak se značí turnajové módy, které LAC nemění."
+
+msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
+msgstr "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
