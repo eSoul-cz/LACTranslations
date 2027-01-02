@@ -2470,57 +2470,9 @@ msgctxt "errors"
 msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
 msgstr "Die Programmdatei der Version %s fehlt auf LAC oder stimmt nicht mit ihrer Prüfsumme überein."
 
-msgctxt "settings"
-msgid "Verze programu na PC konzole"
-msgstr "Programmversion auf dem Konsolen-PC"
-
-msgctxt "settings"
-msgid "neaktualizovat"
-msgstr "nicht aktualisieren"
-
-msgctxt "settings"
-msgid "soubor na LAC chybí"
-msgstr "Datei fehlt auf LAC"
-
-msgctxt "settings"
-msgid "Nastavit verzi"
-msgstr "Version festlegen"
-
-msgctxt "settings"
-msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
-msgstr "Das Programm lädt die gewählte Version selbst herunter und startet sie; während eines Spiels wartet es auf dessen Ende. Funktioniert die neue Version nicht, kehrt es zur vorherigen zurück."
-
-msgctxt "settings"
-msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
-msgstr "Die Datei der gewählten Version %s fehlt auf LAC oder passt nicht zur Prüfsumme, das Programm erhält sie nicht und bleibt bei seiner. Legen Sie das Release erneut auf LAC ab oder wählen Sie eine andere Version."
-
-msgctxt "settings"
-msgid "Program běží ve vybrané verzi %s."
-msgstr "Das Programm läuft in der gewählten Version %s."
-
-msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "Das Programm läuft noch in Version %s, gewählt ist %s. Es lädt sie selbst herunter, meist sofort; läuft gerade ein Spiel, wartet es und versucht es später. Bleibt es bei der alten, hat die neue Version auf diesem Rechner nicht funktioniert."
-
-msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
-msgstr "Die gewählte Version %s lädt das Programm herunter, sobald es verbunden ist, meist etwa eine Minute nach dem Start des Rechners."
-
-msgctxt "settings"
-msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
-msgstr "Das Programm läuft in Version %s. Solange Sie keine wählen, aktualisiert LAC es nicht."
-
 msgctxt "errors"
 msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
 msgstr "Der in LAC_AGENT_RELEASES angegebene Ordner mit den Programmversionen konnte nicht gelesen werden."
-
-msgctxt "errors"
-msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
-msgstr "Die Auswahl ist gespeichert, aber das Programm installiert die Version jetzt nicht. Seine Antwort: %s"
-
-msgctxt "settings"
-msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
-msgstr "Version %s ließ sich nicht starten, es läuft weiter %s. Das Programm versucht sie nicht noch einmal, wählen Sie eine andere Version."
 
 msgctxt "settings"
 msgid "Nová verze se včas nespojila s LAC."
@@ -2529,6 +2481,106 @@ msgstr "Die neue Version hat LAC nicht rechtzeitig erreicht."
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr "Die neue Version wurde wiederholt beendet, bevor sie LAC erreichte."
+
+msgctxt "settings"
+msgid "Verze LMXControl"
+msgstr "LMXControl-Version"
+
+msgctxt "settings"
+msgid "Běží na PC konzole"
+msgstr "Läuft auf dem Konsolen-PC"
+
+msgctxt "settings"
+msgid "Patří k této verzi LAC"
+msgstr "Gehört zu dieser LAC-Version"
+
+msgctxt "settings"
+msgid "K této verzi LAC zatím žádná verze LMXControl nepatří, LMXControl se neaktualizuje."
+msgstr "Zu dieser LAC-Version gehört noch keine LMXControl-Version, LMXControl wird nicht aktualisiert."
+
+msgctxt "settings"
+msgid "Po připojení LMXControl sám přejde na verzi, která patří k této verzi LAC."
+msgstr "Nach dem Verbinden wechselt LMXControl selbst zu der Version, die zu dieser LAC-Version gehört."
+
+msgctxt "settings"
+msgid "LMXControl je ve správné verzi."
+msgstr "LMXControl hat die richtige Version."
+
+msgctxt "settings"
+msgid "Aktualizuje se. LMXControl si stahuje novou verzi a restartuje se, obvykle do minuty."
+msgstr "Wird aktualisiert. LMXControl lädt die neue Version herunter und startet neu, meist innerhalb einer Minute."
+
+msgctxt "settings"
+msgid "LMXControl není připojený. Aktualizuje se v klidné chvíli po připojení."
+msgstr "LMXControl ist nicht verbunden. Es wird nach dem Verbinden in einem ruhigen Moment aktualisiert."
+
+msgctxt "settings"
+msgid "Čeká na klidnou chvíli."
+msgstr "Wartet auf einen ruhigen Moment."
+
+msgctxt "settings"
+msgid "Na konzoli je nahraná, připravená nebo rozehraná hra, nebo se stahují její výsledky."
+msgstr "Auf der Konsole ist ein Spiel geladen, scharfgeschaltet oder läuft, oder seine Ergebnisse werden heruntergeladen."
+
+msgctxt "settings"
+msgid "Výsledky ještě čekají na odeslání do LAC."
+msgstr "Ergebnisse warten noch auf das Senden an LAC."
+
+msgctxt "settings"
+msgid "Čeká, až konzole ohlásí, že je v klidu. Na počítači konzole musí běžet ovládání konzole."
+msgstr "Wartet, bis die Konsole meldet, dass sie im Leerlauf ist. Auf dem Konsolen-PC muss die Konsolensteuerung laufen."
+
+msgctxt "settings"
+msgid "Stejný přístupový klíč používají dva programy."
+msgstr "Zwei Programme verwenden denselben Zugriffsschlüssel."
+
+msgctxt "settings"
+msgid "Dnes se už hrálo: aktualizace začne po dvou hodinách bez hry, nebo po příštím spuštění počítače konzole."
+msgstr "Heute wurde schon gespielt: Die Aktualisierung beginnt nach zwei Stunden ohne Spiel oder nach dem nächsten Start des Konsolen-PCs."
+
+msgctxt "settings"
+msgid "Aktualizace začne po několika minutách klidu."
+msgstr "Die Aktualisierung beginnt nach einigen ruhigen Minuten."
+
+msgctxt "settings"
+msgid "Tato verze LMXControl se neumí sama aktualizovat (vývojová nebo příliš stará). Stáhněte níže nový párovací soubor a nahraďte jím LMXControl na počítači konzole."
+msgstr "Dieses LMXControl kann sich nicht selbst aktualisieren (Entwicklungs- oder zu alte Version). Laden Sie unten eine neue Kopplungsdatei herunter und ersetzen Sie damit LMXControl auf dem Konsolen-PC."
+
+msgctxt "settings"
+msgid "Soubor LMXControl verze %s na LAC chybí nebo je poškozený. LMXControl zůstává u verze, kterou má."
+msgstr "Die LMXControl-Datei der Version %s fehlt auf LAC oder ist beschädigt. LMXControl behält seine Version."
+
+msgctxt "settings"
+msgid "Aktualizace na verzi %s se nepovedla."
+msgstr "Die Aktualisierung auf Version %s ist fehlgeschlagen."
+
+msgctxt "settings"
+msgid "Nová verze nefungovala a LMXControl se vrátil k předchozí."
+msgstr "Die neue Version hat nicht funktioniert, LMXControl ist zur vorherigen zurückgekehrt."
+
+msgctxt "settings"
+msgid "LMXControl si ji stáhl, ale dál běží ta předchozí."
+msgstr "LMXControl hat sie heruntergeladen, es läuft aber weiter die vorherige."
+
+msgctxt "settings"
+msgid "LMXControl na žádost o aktualizaci neodpověděl. Když nepomůže ani další pokus, stáhněte nový párovací soubor a nahraďte LMXControl na počítači konzole."
+msgstr "LMXControl hat auf die Aufforderung zur Aktualisierung nicht geantwortet. Hilft auch ein neuer Versuch nicht, laden Sie eine neue Kopplungsdatei herunter und ersetzen Sie LMXControl auf dem Konsolen-PC."
+
+msgctxt "settings"
+msgid "Odpověď LMXControl: %s"
+msgstr "Antwort von LMXControl: %s"
+
+msgctxt "settings"
+msgid "LAC to samo znovu nezkouší."
+msgstr "LAC versucht es nicht von selbst erneut."
+
+msgctxt "settings"
+msgid "Zkusit znovu"
+msgstr "Erneut versuchen"
+
+msgctxt "settings"
+msgid "Verzi nikdo nevybírá: LMXControl vždy přejde na tu, která patří k nainstalované verzi LAC, jen když se nehraje."
+msgstr "Niemand wählt die Version: LMXControl wechselt immer zu der, die zum installierten LAC gehört, und nur wenn nicht gespielt wird."
 
 msgctxt "settings"
 msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."

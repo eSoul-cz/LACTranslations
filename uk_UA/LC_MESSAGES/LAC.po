@@ -2480,57 +2480,9 @@ msgctxt "errors"
 msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
 msgstr "Файл програми версії %s відсутній у LAC або не відповідає контрольній сумі."
 
-msgctxt "settings"
-msgid "Verze programu na PC konzole"
-msgstr "Версія програми на ПК консолі"
-
-msgctxt "settings"
-msgid "neaktualizovat"
-msgstr "не оновлювати"
-
-msgctxt "settings"
-msgid "soubor na LAC chybí"
-msgstr "файл відсутній у LAC"
-
-msgctxt "settings"
-msgid "Nastavit verzi"
-msgstr "Встановити версію"
-
-msgctxt "settings"
-msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
-msgstr "Програма сама завантажує та запускає вибрану версію; під час гри чекає на її завершення. Якщо нова версія не працює, вона повертається до попередньої."
-
-msgctxt "settings"
-msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
-msgstr "Файл вибраної версії %s на LAC відсутній або не збігається з контрольною сумою, програма її не отримає й залишиться на своїй. Завантажте випуск на LAC знову або виберіть іншу версію."
-
-msgctxt "settings"
-msgid "Program běží ve vybrané verzi %s."
-msgstr "Програма працює у вибраній версії %s."
-
-msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "Програма поки працює у версії %s, вибрана — %s. Вона завантажить її сама, зазвичай одразу; якщо йде гра, зачекає й спробує пізніше. Якщо залишиться стара, нова версія на цьому комп’ютері не запрацювала."
-
-msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
-msgstr "Вибрану версію %s програма завантажить, коли підключиться, зазвичай приблизно за хвилину після запуску комп’ютера."
-
-msgctxt "settings"
-msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
-msgstr "Програма працює у версії %s. Доки ви не виберете версію, LAC її не оновлює."
-
 msgctxt "errors"
 msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
 msgstr "Не вдалося прочитати папку з випусками програми, задану в LAC_AGENT_RELEASES."
-
-msgctxt "errors"
-msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
-msgstr "Вибір збережено, але програма зараз не встановлює цю версію. Її відповідь: %s"
-
-msgctxt "settings"
-msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
-msgstr "Версію %s не вдалося запустити, далі працює %s. Програма не пробуватиме її знову, виберіть іншу версію."
 
 msgctxt "settings"
 msgid "Nová verze se včas nespojila s LAC."
@@ -2539,6 +2491,106 @@ msgstr "Нова версія не встигла зв’язатися з LAC."
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr "Нова версія кілька разів завершувала роботу, перш ніж зв’язатися з LAC."
+
+msgctxt "settings"
+msgid "Verze LMXControl"
+msgstr "Версія LMXControl"
+
+msgctxt "settings"
+msgid "Běží na PC konzole"
+msgstr "Працює на ПК консолі"
+
+msgctxt "settings"
+msgid "Patří k této verzi LAC"
+msgstr "Відповідає цій версії LAC"
+
+msgctxt "settings"
+msgid "K této verzi LAC zatím žádná verze LMXControl nepatří, LMXControl se neaktualizuje."
+msgstr "Цій версії LAC ще не відповідає жодна версія LMXControl, LMXControl не оновлюється."
+
+msgctxt "settings"
+msgid "Po připojení LMXControl sám přejde na verzi, která patří k této verzi LAC."
+msgstr "Після підключення LMXControl сам перейде на версію, що відповідає цій версії LAC."
+
+msgctxt "settings"
+msgid "LMXControl je ve správné verzi."
+msgstr "LMXControl має правильну версію."
+
+msgctxt "settings"
+msgid "Aktualizuje se. LMXControl si stahuje novou verzi a restartuje se, obvykle do minuty."
+msgstr "Оновлюється. LMXControl завантажує нову версію та перезапускається, зазвичай протягом хвилини."
+
+msgctxt "settings"
+msgid "LMXControl není připojený. Aktualizuje se v klidné chvíli po připojení."
+msgstr "LMXControl не підключений. Він оновиться у спокійний момент після підключення."
+
+msgctxt "settings"
+msgid "Čeká na klidnou chvíli."
+msgstr "Очікує на спокійний момент."
+
+msgctxt "settings"
+msgid "Na konzoli je nahraná, připravená nebo rozehraná hra, nebo se stahují její výsledky."
+msgstr "На консолі завантажена, підготовлена або триває гра, або завантажуються її результати."
+
+msgctxt "settings"
+msgid "Výsledky ještě čekají na odeslání do LAC."
+msgstr "Результати ще очікують надсилання до LAC."
+
+msgctxt "settings"
+msgid "Čeká, až konzole ohlásí, že je v klidu. Na počítači konzole musí běžet ovládání konzole."
+msgstr "Очікує, доки консоль повідомить, що вона в режимі очікування. На ПК консолі має працювати керування консоллю."
+
+msgctxt "settings"
+msgid "Stejný přístupový klíč používají dva programy."
+msgstr "Один ключ доступу використовують дві програми."
+
+msgctxt "settings"
+msgid "Dnes se už hrálo: aktualizace začne po dvou hodinách bez hry, nebo po příštím spuštění počítače konzole."
+msgstr "Сьогодні вже грали: оновлення почнеться після двох годин без гри або після наступного запуску ПК консолі."
+
+msgctxt "settings"
+msgid "Aktualizace začne po několika minutách klidu."
+msgstr "Оновлення почнеться після кількох хвилин спокою."
+
+msgctxt "settings"
+msgid "Tato verze LMXControl se neumí sama aktualizovat (vývojová nebo příliš stará). Stáhněte níže nový párovací soubor a nahraďte jím LMXControl na počítači konzole."
+msgstr "Ця версія LMXControl не вміє оновлюватися сама (розробницька або застара). Завантажте нижче новий файл сполучення й замініть ним LMXControl на ПК консолі."
+
+msgctxt "settings"
+msgid "Soubor LMXControl verze %s na LAC chybí nebo je poškozený. LMXControl zůstává u verze, kterou má."
+msgstr "Файл LMXControl версії %s на LAC відсутній або пошкоджений. LMXControl залишається зі своєю версією."
+
+msgctxt "settings"
+msgid "Aktualizace na verzi %s se nepovedla."
+msgstr "Оновлення до версії %s не вдалося."
+
+msgctxt "settings"
+msgid "Nová verze nefungovala a LMXControl se vrátil k předchozí."
+msgstr "Нова версія не працювала, і LMXControl повернувся до попередньої."
+
+msgctxt "settings"
+msgid "LMXControl si ji stáhl, ale dál běží ta předchozí."
+msgstr "LMXControl її завантажив, але досі працює попередня."
+
+msgctxt "settings"
+msgid "LMXControl na žádost o aktualizaci neodpověděl. Když nepomůže ani další pokus, stáhněte nový párovací soubor a nahraďte LMXControl na počítači konzole."
+msgstr "LMXControl не відповів на запит про оновлення. Якщо повторна спроба не допоможе, завантажте новий файл сполучення й замініть LMXControl на ПК консолі."
+
+msgctxt "settings"
+msgid "Odpověď LMXControl: %s"
+msgstr "Відповідь LMXControl: %s"
+
+msgctxt "settings"
+msgid "LAC to samo znovu nezkouší."
+msgstr "LAC не повторює спробу самостійно."
+
+msgctxt "settings"
+msgid "Zkusit znovu"
+msgstr "Спробувати ще раз"
+
+msgctxt "settings"
+msgid "Verzi nikdo nevybírá: LMXControl vždy přejde na tu, která patří k nainstalované verzi LAC, jen když se nehraje."
+msgstr "Версію ніхто не обирає: LMXControl завжди переходить на ту, що відповідає встановленому LAC, і лише коли не грають."
 
 msgctxt "settings"
 msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
