@@ -2737,3 +2737,51 @@ msgstr "LMXControl ist nicht verbunden. Prüfen Sie, ob der Konsolen-PC eingesch
 msgctxt "errors"
 msgid "LMXControl není připojený. Zkontrolujte, že na počítači konzole běží a je dostupný."
 msgstr "LMXControl ist nicht verbunden. Prüfen Sie, ob es auf dem Konsolen-PC läuft und erreichbar ist."
+
+msgctxt "errors"
+msgid "LMXControl konzoli nevrátil starému ovládání, proto zůstává připojený. Zkuste to znovu, až nebude nic dělat. Když to nejde, ukončete LMXControl na počítači konzole, spusťte tam LMXControl.exe restore-old a odpojte ho potom."
+msgstr "LMXControl hat die Konsole nicht an die bisherige Steuerung zurückgegeben und bleibt deshalb verbunden. Versuchen Sie es erneut, wenn es nichts tut. Geht das nicht, beenden Sie LMXControl auf dem Konsolen-PC, führen Sie dort LMXControl.exe restore-old aus und trennen Sie es danach."
+
+msgctxt "errors"
+msgid "LMXControl teď konzoli neovládá, proto ji odsud ukončit ani spustit nejde."
+msgstr "LMXControl steuert die Konsole derzeit nicht, daher lässt sie sich von hier weder beenden noch starten."
+
+msgctxt "settings"
+msgid "Konzoli teď ovládá:"
+msgstr "Die Konsole steuert jetzt:"
+
+msgctxt "settings"
+msgid "LMXControl konzoli ještě nevrátil, protože s ní něco dělal nebo neodpověděl. LAC ho o to bude žádat, dokud ji nevrátí. Když to trvá, spusťte na počítači konzole LMXControl.exe restore-old."
+msgstr "LMXControl hat die Konsole noch nicht zurückgegeben, weil es gerade damit beschäftigt war oder nicht geantwortet hat. LAC fragt so lange, bis es sie zurückgibt. Dauert das, führen Sie auf dem Konsolen-PC LMXControl.exe restore-old aus."
+
+msgctxt "settings"
+msgid "LMXControl není připojený, takže konzoli teď neovládá nikdo. Zapněte počítač konzole; když to nepomůže, spusťte na něm LMXControl.exe restore-old a přepněte na dosavadní ovládání."
+msgstr "LMXControl ist nicht verbunden, daher steuert derzeit niemand die Konsole. Schalten Sie den Konsolen-PC ein; hilft das nicht, führen Sie dort LMXControl.exe restore-old aus und schalten Sie auf die bisherige Steuerung um."
+
+msgctxt "settings"
+msgid "Na počítači konzole běží starý LMXControl, takže konzoli ovládá on. Přepněte na dosavadní ovládání a potom znovu na LMXControl."
+msgstr "Auf dem Konsolen-PC läuft das alte LMXControl, also steuert es die Konsole. Schalten Sie auf die bisherige Steuerung und dann wieder auf LMXControl um."
+
+msgctxt "settings"
+msgid "Na počítači konzole neběží starý LMXControl a nový konzoli neovládá. Spusťte tam starý LMXControl, nebo přepněte na LMXControl."
+msgstr "Auf dem Konsolen-PC läuft das alte LMXControl nicht und das neue steuert die Konsole nicht. Starten Sie dort das alte LMXControl oder schalten Sie auf LMXControl um."
+
+msgctxt "settings"
+msgid "Opravdu odpojit LMXControl? Konzoli nejdřív vrátí starému ovládání. Když není připojený, spusťte na počítači konzole LMXControl.exe restore-old. Pro nové připojení bude potřeba nový párovací soubor."
+msgstr "LMXControl wirklich trennen? Es gibt die Konsole zuerst an die alte Steuerung zurück. Ist es nicht verbunden, führen Sie auf dem Konsolen-PC LMXControl.exe restore-old aus. Für eine neue Verbindung wird eine neue Kopplungsdatei benötigt."
+
+msgctxt "settings"
+msgid "Připojený LMXControl přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Když program není připojený, spusťte na počítači konzole LMXControl.exe restore-old. Pokračovat?"
+msgstr "Das verbundene LMXControl funktioniert nicht mehr, bis die neue Datei auf dem Konsolen-PC liegt. Die Steuerung wechselt zur bisherigen. Ist das Programm nicht verbunden, führen Sie auf dem Konsolen-PC LMXControl.exe restore-old aus. Fortfahren?"
+
+msgctxt "settings"
+msgid "Starý LMXControl se na počítači konzole nevrátil. Spusťte tam LMXControl.exe restore-old, nebo přepněte na LMXControl."
+msgstr "Das alte LMXControl ist auf dem Konsolen-PC nicht zurückgekehrt. Führen Sie dort LMXControl.exe restore-old aus oder schalten Sie auf LMXControl um."
+
+msgctxt "settings"
+msgid "nikdo"
+msgstr "niemand"
+
+msgctxt "settings"
+msgid "starý LMXControl na počítači konzole"
+msgstr "das alte LMXControl auf dem Konsolen-PC"

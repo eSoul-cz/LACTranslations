@@ -2737,3 +2737,51 @@ msgstr "LMXControl n’est pas connecté. Vérifiez que le PC de la console est 
 msgctxt "errors"
 msgid "LMXControl není připojený. Zkontrolujte, že na počítači konzole běží a je dostupný."
 msgstr "LMXControl n’est pas connecté. Vérifiez qu’il tourne sur le PC de la console et qu’il est joignable."
+
+msgctxt "errors"
+msgid "LMXControl konzoli nevrátil starému ovládání, proto zůstává připojený. Zkuste to znovu, až nebude nic dělat. Když to nejde, ukončete LMXControl na počítači konzole, spusťte tam LMXControl.exe restore-old a odpojte ho potom."
+msgstr "LMXControl n'a pas rendu la console à l'ancien contrôle, il reste donc connecté. Réessayez quand il ne fait rien. Si cela ne marche pas, quittez LMXControl sur le PC de la console, lancez-y LMXControl.exe restore-old puis déconnectez-le."
+
+msgctxt "errors"
+msgid "LMXControl teď konzoli neovládá, proto ji odsud ukončit ani spustit nejde."
+msgstr "LMXControl ne pilote pas la console pour le moment, elle ne peut donc être ni arrêtée ni démarrée d'ici."
+
+msgctxt "settings"
+msgid "Konzoli teď ovládá:"
+msgstr "La console est pilotée par :"
+
+msgctxt "settings"
+msgid "LMXControl konzoli ještě nevrátil, protože s ní něco dělal nebo neodpověděl. LAC ho o to bude žádat, dokud ji nevrátí. Když to trvá, spusťte na počítači konzole LMXControl.exe restore-old."
+msgstr "LMXControl n'a pas encore rendu la console, parce qu'il faisait quelque chose avec elle ou n'a pas répondu. LAC le redemandera jusqu'à ce qu'il la rende. Si cela dure, lancez LMXControl.exe restore-old sur le PC de la console."
+
+msgctxt "settings"
+msgid "LMXControl není připojený, takže konzoli teď neovládá nikdo. Zapněte počítač konzole; když to nepomůže, spusťte na něm LMXControl.exe restore-old a přepněte na dosavadní ovládání."
+msgstr "LMXControl n'est pas connecté, personne ne pilote donc la console pour le moment. Allumez le PC de la console ; si cela ne suffit pas, lancez-y LMXControl.exe restore-old et revenez à l'ancien contrôle."
+
+msgctxt "settings"
+msgid "Na počítači konzole běží starý LMXControl, takže konzoli ovládá on. Přepněte na dosavadní ovládání a potom znovu na LMXControl."
+msgstr "L'ancien LMXControl tourne sur le PC de la console, c'est donc lui qui la pilote. Revenez à l'ancien contrôle puis de nouveau à LMXControl."
+
+msgctxt "settings"
+msgid "Na počítači konzole neběží starý LMXControl a nový konzoli neovládá. Spusťte tam starý LMXControl, nebo přepněte na LMXControl."
+msgstr "L'ancien LMXControl ne tourne pas sur le PC de la console et le nouveau ne la pilote pas. Lancez-y l'ancien LMXControl ou passez à LMXControl."
+
+msgctxt "settings"
+msgid "Opravdu odpojit LMXControl? Konzoli nejdřív vrátí starému ovládání. Když není připojený, spusťte na počítači konzole LMXControl.exe restore-old. Pro nové připojení bude potřeba nový párovací soubor."
+msgstr "Voulez-vous vraiment déconnecter LMXControl ? Il rend d'abord la console à l'ancien contrôle. S'il n'est pas connecté, lancez LMXControl.exe restore-old sur le PC de la console. Une nouvelle connexion demandera un nouveau fichier d'appairage."
+
+msgctxt "settings"
+msgid "Připojený LMXControl přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Když program není připojený, spusťte na počítači konzole LMXControl.exe restore-old. Pokračovat?"
+msgstr "Le LMXControl connecté cessera de fonctionner tant que le PC de la console n'aura pas le nouveau fichier. Le contrôle revient à l'ancien. Si le programme n'est pas connecté, lancez LMXControl.exe restore-old sur le PC de la console. Continuer ?"
+
+msgctxt "settings"
+msgid "Starý LMXControl se na počítači konzole nevrátil. Spusťte tam LMXControl.exe restore-old, nebo přepněte na LMXControl."
+msgstr "L'ancien LMXControl n'est pas revenu sur le PC de la console. Lancez-y LMXControl.exe restore-old ou passez à LMXControl."
+
+msgctxt "settings"
+msgid "nikdo"
+msgstr "personne"
+
+msgctxt "settings"
+msgid "starý LMXControl na počítači konzole"
+msgstr "l'ancien LMXControl sur le PC de la console"
