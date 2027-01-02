@@ -633,3 +633,15 @@ msgstr "Transmission interrompue, LMXControl n’a pas de liaison avec la consol
 msgctxt "live"
 msgid "Bez LMXControl"
 msgstr "Sans LMXControl"
+
+msgctxt "live"
+msgid "Závěr hry: zásahy se počítají dvojnásobně"
+msgstr "Fin de partie : les touches comptent double"
+
+msgctxt "live"
+msgid "Závěr hry: všichni mají bazuku"
+msgstr "Fin de partie : tout le monde a un bazooka"
+
+msgctxt "live"
+msgid "Závěr hry: platí zvláštní pravidla"
+msgstr "Fin de partie : des règles spéciales s’appliquent"

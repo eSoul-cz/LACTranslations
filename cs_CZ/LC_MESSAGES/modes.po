@@ -1,0 +1,644 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;\n"
+"X-Domain: modes\n"
+
+msgid "Pod %d: co dělá"
+msgstr "Pod %d: co dělá"
+
+msgid "Pod %d: čí je"
+msgstr "Pod %d: čí je"
+
+msgid "Miny"
+msgstr "Miny"
+
+msgid "Druh hry"
+msgstr "Druh hry"
+
+msgid "Zásahy spoluhráčů"
+msgstr "Zásahy spoluhráčů"
+
+msgid "Příprava před startem"
+msgstr "Příprava před startem"
+
+msgid "Délka hry"
+msgstr "Délka hry"
+
+msgid "Doběh po konci hry"
+msgstr "Doběh po konci hry"
+
+msgid "Životy"
+msgstr "Životy"
+
+msgid "Náboje"
+msgstr "Náboje"
+
+msgid "Přebíjení"
+msgstr "Přebíjení"
+
+msgid "Nastavení zásobníků (číslo konzole)"
+msgstr "Nastavení zásobníků (číslo konzole)"
+
+msgid "Zásobníky jen v počítadle vesty"
+msgstr "Zásobníky jen v počítadle vesty"
+
+msgid "Zásobníky se mění samy"
+msgstr "Zásobníky se mění samy"
+
+msgid "Body za zásah soupeře"
+msgstr "Body za zásah soupeře"
+
+msgid "Body za zásah spoluhráče"
+msgstr "Body za zásah spoluhráče"
+
+msgid "Body, když hráče zasáhne soupeř"
+msgstr "Body, když hráče zasáhne soupeř"
+
+msgid "Body, když hráče zasáhne spoluhráč"
+msgstr "Body, když hráče zasáhne spoluhráč"
+
+msgid "Body za zásah minou"
+msgstr "Body za zásah minou"
+
+msgid "Body za výstřel"
+msgstr "Body za výstřel"
+
+msgid "Body za bonus Kulomet"
+msgstr "Body za bonus Kulomet"
+
+msgid "Body za bonus Neviditelnost"
+msgstr "Body za bonus Neviditelnost"
+
+msgid "Body za bonus Štít"
+msgstr "Body za bonus Štít"
+
+msgid "Body za bonus Agent"
+msgstr "Body za bonus Agent"
+
+msgid "Body za bonus"
+msgstr "Body za bonus"
+
+msgid "Body za trest"
+msgstr "Body za trest"
+
+msgid "Rekord zobrazený na konzoli"
+msgstr "Rekord zobrazený na konzoli"
+
+msgid "Bonus za přesnost"
+msgstr "Bonus za přesnost"
+
+msgid "Bonus za přesnost: od kolika procent"
+msgstr "Bonus za přesnost: od kolika procent"
+
+msgid "Bonus za přesnost: body"
+msgstr "Bonus za přesnost: body"
+
+msgid "Bonus pro nejslabší"
+msgstr "Bonus pro nejslabší"
+
+msgid "Bonus pro nejslabší: body"
+msgstr "Bonus pro nejslabší: body"
+
+msgid "Bonus za aktivitu"
+msgstr "Bonus za aktivitu"
+
+msgid "Bonus za aktivitu: body"
+msgstr "Bonus za aktivitu: body"
+
+msgid "Bonus za vyřazení"
+msgstr "Bonus za vyřazení"
+
+msgid "Bonus za vyřazení: body"
+msgstr "Bonus za vyřazení: body"
+
+msgid "Návrat do hry po zásahu"
+msgstr "Návrat do hry po zásahu"
+
+msgid "Návrat hráče bez životů"
+msgstr "Návrat hráče bez životů"
+
+msgid "Životy po návratu"
+msgstr "Životy po návratu"
+
+msgid "Pauza před návratem"
+msgstr "Pauza před návratem"
+
+msgid "Rychlost spouště"
+msgstr "Rychlost spouště"
+
+msgid "Střelba drženou spouští"
+msgstr "Střelba drženou spouští"
+
+msgid "Střílí i přední tlačítko"
+msgstr "Střílí i přední tlačítko"
+
+msgid "Kulomet střílí dvojitě"
+msgstr "Kulomet střílí dvojitě"
+
+msgid "Náboje za zásah"
+msgstr "Náboje za zásah"
+
+msgid "Životy za zásah"
+msgstr "Životy za zásah"
+
+msgid "Jak dlouho platí zisk za zásah"
+msgstr "Jak dlouho platí zisk za zásah"
+
+msgid "VIP hráči"
+msgstr "VIP hráči"
+
+msgid "Životy VIP"
+msgstr "Životy VIP"
+
+msgid "Náboje VIP"
+msgstr "Náboje VIP"
+
+msgid "Zasažený VIP končí"
+msgstr "Zasažený VIP končí"
+
+msgid "S VIP vypadne celý tým"
+msgstr "S VIP vypadne celý tým"
+
+msgid "Body za zásah VIP"
+msgstr "Body za zásah VIP"
+
+msgid "VIP nezraní spoluhráči"
+msgstr "VIP nezraní spoluhráči"
+
+msgid "VIP střílí kulometem"
+msgstr "VIP střílí kulometem"
+
+msgid "VIP má vlastní dobu návratu"
+msgstr "VIP má vlastní dobu návratu"
+
+msgid "Návrat VIP po zásahu"
+msgstr "Návrat VIP po zásahu"
+
+msgid "Zombíci"
+msgstr "Zombíci"
+
+msgid "Číslo barvy zombíků"
+msgstr "Číslo barvy zombíků"
+
+msgid "Životy zombíka"
+msgstr "Životy zombíka"
+
+msgid "Náboje zombíka"
+msgstr "Náboje zombíka"
+
+msgid "Zásahy k nakažení"
+msgstr "Zásahy k nakažení"
+
+msgid "Zombíci se zvláštními schopnostmi"
+msgstr "Zombíci se zvláštními schopnostmi"
+
+msgid "Přebarvování hráčů"
+msgstr "Přebarvování hráčů"
+
+msgid "Zásahy k přebarvení"
+msgstr "Zásahy k přebarvení"
+
+msgid "Bonus za sérii zásahů"
+msgstr "Bonus za sérii zásahů"
+
+msgid "Kolik zásahů v řadě"
+msgstr "Kolik zásahů v řadě"
+
+msgid "Které bonusy série dává (číslo konzole)"
+msgstr "Které bonusy série dává (číslo konzole)"
+
+msgid "Pomoc vybraným hráčům"
+msgstr "Pomoc vybraným hráčům"
+
+msgid "Pomoc: kulomet"
+msgstr "Pomoc: kulomet"
+
+msgid "Pomoc: dvojité zásahy"
+msgstr "Pomoc: dvojité zásahy"
+
+msgid "Pomoc: spoluhráči je nezraní"
+msgstr "Pomoc: spoluhráči je nezraní"
+
+msgid "Finále na konci hry"
+msgstr "Finále na konci hry"
+
+msgid "Délka finále"
+msgstr "Délka finále"
+
+msgid "Finále: kulomet"
+msgstr "Finále: kulomet"
+
+msgid "Finále: síla zásahu"
+msgstr "Finále: síla zásahu"
+
+msgid "Režim Reality"
+msgstr "Režim Reality"
+
+msgid "Konzole tiskne kartičky s výsledky"
+msgstr "Konzole tiskne kartičky s výsledky"
+
+msgid "Barvy světel na vestě (číslo konzole)"
+msgstr "Barvy světel na vestě (číslo konzole)"
+
+msgid "Světla před startem"
+msgstr "Světla před startem"
+
+msgid "Světla při odpočtu"
+msgstr "Světla při odpočtu"
+
+msgid "Světla během hry"
+msgstr "Světla během hry"
+
+msgid "Světla po zásahu"
+msgstr "Světla po zásahu"
+
+msgid "Světla na konci hry"
+msgstr "Světla na konci hry"
+
+msgid "Zvuky vesty"
+msgstr "Zvuky vesty"
+
+msgid "Vibrace vesty"
+msgstr "Vibrace vesty"
+
+msgid "Hlášky z vesty"
+msgstr "Hlášky z vesty"
+
+msgid "Čas na displeji vesty"
+msgstr "Čas na displeji vesty"
+
+msgid "Svítilna na zbrani"
+msgstr "Svítilna na zbrani"
+
+msgid "všech týmů"
+msgstr "všech týmů"
+
+msgid "týmu %d"
+msgstr "týmu %d"
+
+msgid "vypnutý"
+msgstr "vypnutý"
+
+msgid "mina"
+msgstr "mina"
+
+msgid "základna"
+msgstr "základna"
+
+msgid "dobývání základny"
+msgstr "dobývání základny"
+
+msgid "s minami"
+msgstr "s minami"
+
+msgid "bez min"
+msgstr "bez min"
+
+msgid "ano"
+msgstr "ano"
+
+msgid "ne"
+msgstr "ne"
+
+msgid "neomezeně"
+msgstr "neomezeně"
+
+msgid "999 a víc znamená neomezeně."
+msgstr "999 a víc znamená neomezeně."
+
+msgid "9999 znamená neomezeně."
+msgstr "9999 znamená neomezeně."
+
+msgid "Kolik sekund je zasažený hráč mimo hru."
+msgstr "Kolik sekund je zasažený hráč mimo hru."
+
+msgid "15 znamená všechny bonusy."
+msgstr "15 znamená všechny bonusy."
+
+msgid "Náboje v zásobníku a počet zásobníků krát 256."
+msgstr "Náboje v zásobníku a počet zásobníků krát 256."
+
+msgid "Hráči, které obsluha označí, mají po celou hru pomoc."
+msgstr "Hráči, které obsluha označí, mají po celou hru pomoc."
+
+msgid "Vypnuto"
+msgstr "Vypnuto"
+
+msgid "Sólo"
+msgstr "Sólo"
+
+msgid "Týmy"
+msgstr "Týmy"
+
+msgid "Dobývání v týmech"
+msgstr "Dobývání v týmech"
+
+msgid "Zombíci, sólo"
+msgstr "Zombíci, sólo"
+
+msgid "Zombíci v týmech"
+msgstr "Zombíci v týmech"
+
+msgid "VIP"
+msgstr "VIP"
+
+msgid "Křížová palba"
+msgstr "Křížová palba"
+
+msgid "Sensor tag, sólo"
+msgstr "Sensor tag, sólo"
+
+msgid "Sensor tag v týmech"
+msgstr "Sensor tag v týmech"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Kámen, nůžky, papír"
+
+msgid "Souběžná hra"
+msgstr "Souběžná hra"
+
+msgid "Po 5 sekundách"
+msgstr "Po 5 sekundách"
+
+msgid "Po 5 stisknutích spouště"
+msgstr "Po 5 stisknutích spouště"
+
+msgid "Tlačítkem na hrudi"
+msgstr "Tlačítkem na hrudi"
+
+msgid "Podle přesnosti"
+msgstr "Podle přesnosti"
+
+msgid "Od hranice"
+msgstr "Od hranice"
+
+msgid "Dorovnání do 100"
+msgstr "Dorovnání do 100"
+
+msgid "Pevný bonus"
+msgstr "Pevný bonus"
+
+msgid "Zapnuto"
+msgstr "Zapnuto"
+
+msgid "Obvyklý"
+msgstr "Obvyklý"
+
+msgid "Po pauze"
+msgstr "Po pauze"
+
+msgid "Vlastní"
+msgstr "Vlastní"
+
+msgid "Rychlá"
+msgstr "Rychlá"
+
+msgid "Pomalá"
+msgstr "Pomalá"
+
+msgid "Obvyklá"
+msgstr "Obvyklá"
+
+msgid "Dvojitá"
+msgstr "Dvojitá"
+
+msgid "Bazuka"
+msgstr "Bazuka"
+
+msgid "Svítí"
+msgstr "Svítí"
+
+msgid "Prolíná se bleskově"
+msgstr "Prolíná se bleskově"
+
+msgid "Prolíná se velmi rychle"
+msgstr "Prolíná se velmi rychle"
+
+msgid "Prolíná se rychle"
+msgstr "Prolíná se rychle"
+
+msgid "Prolíná se"
+msgstr "Prolíná se"
+
+msgid "Prolíná se pomalu"
+msgstr "Prolíná se pomalu"
+
+msgid "Bliká bleskově"
+msgstr "Bliká bleskově"
+
+msgid "Bliká velmi rychle"
+msgstr "Bliká velmi rychle"
+
+msgid "Bliká rychle"
+msgstr "Bliká rychle"
+
+msgid "Bliká"
+msgstr "Bliká"
+
+msgid "Bliká pomalu"
+msgstr "Bliká pomalu"
+
+msgid "Tep"
+msgstr "Tep"
+
+msgid "Rychlý tep"
+msgstr "Rychlý tep"
+
+msgid "Obrácený tep"
+msgstr "Obrácený tep"
+
+msgid "Zhasíná"
+msgstr "Zhasíná"
+
+msgid "Duha"
+msgstr "Duha"
+
+msgid "Silné blikání"
+msgstr "Silné blikání"
+
+msgid "Policejní maják"
+msgstr "Policejní maják"
+
+msgid "Herní módy"
+msgstr "Herní módy"
+
+msgid "Nastavení módů"
+msgstr "Nastavení módů"
+
+msgid "Výběrem varianty"
+msgstr "Výběrem varianty"
+
+msgid "Automaticky"
+msgstr "Automaticky"
+
+msgid "Na EVO-5 se módy dál nastavují výběrem varianty. Automaticky to umí jen EVO-6."
+msgstr "Na EVO-5 se módy dál nastavují výběrem varianty. Automaticky to umí jen EVO-6."
+
+msgid "Automatické nastavení je zapnuté, ale teď něco chybí. Hry se nahrávají s pojmenovaným módem beze změn."
+msgstr "Automatické nastavení je zapnuté, ale teď něco chybí. Hry se nahrávají s pojmenovaným módem beze změn."
+
+msgid "Automaticky: při každém nahrání hry LAC nastaví v konzoli všechno sám."
+msgstr "Automaticky: při každém nahrání hry LAC nastaví v konzoli všechno sám."
+
+msgid "Konzole EVO-6"
+msgstr "Konzole EVO-6"
+
+msgid "Konzoli ovládá nový program a je připojený"
+msgstr "Konzoli ovládá nový program a je připojený"
+
+msgid "Program umí zapisovat módy do konzole"
+msgstr "Program umí zapisovat módy do konzole"
+
+msgid "Hry se ukládají do nových tabulek"
+msgstr "Hry se ukládají do nových tabulek"
+
+msgid "Konzole je nastavená z LAC"
+msgstr "Konzole je nastavená z LAC"
+
+msgid "Splněno:"
+msgstr "Splněno:"
+
+msgid "Chybí:"
+msgstr "Chybí:"
+
+msgid "Nastavení konzole"
+msgstr "Nastavení konzole"
+
+msgid "Nastavit konzoli z LAC"
+msgstr "Nastavit konzoli z LAC"
+
+msgid "Upravit herní módy"
+msgstr "Upravit herní módy"
+
+msgid "%s: rozsah „od“ je větší než „do“."
+msgstr "%s: rozsah „od“ je větší než „do“."
+
+msgid "%s: hodnota musí ležet v rozsahu, který smí obsluha nastavit."
+msgstr "%s: hodnota musí ležet v rozsahu, který smí obsluha nastavit."
+
+msgid "Tento pojmenovaný mód neexistuje."
+msgstr "Tento pojmenovaný mód neexistuje."
+
+msgid "%s je v základním módu vždy stejné."
+msgstr "%s je v základním módu vždy stejné."
+
+msgid "%1$s nastavuje pojmenovaný mód „%2$s“, proto nemůže být vždy stejné."
+msgstr "%1$s nastavuje pojmenovaný mód „%2$s“, proto nemůže být vždy stejné."
+
+msgid "%1$s: pojmenovaný mód „%2$s“ má hodnotu mimo nový rozsah."
+msgstr "%1$s: pojmenovaný mód „%2$s“ má hodnotu mimo nový rozsah."
+
+msgid "Název musí mít 1 až %d znaků."
+msgstr "Název musí mít 1 až %d znaků."
+
+msgid "Pojmenovaný mód „%s“ už tu je."
+msgstr "Pojmenovaný mód „%s“ už tu je."
+
+msgid "%1$s: zadejte celé číslo od %2$d do %3$d."
+msgstr "%1$s: zadejte celé číslo od %2$d do %3$d."
+
+msgid "%s: zadejte platnou hodnotu."
+msgstr "%s: zadejte platnou hodnotu."
+
+msgid "Nejdřív konzoli zálohujte."
+msgstr "Nejdřív konzoli zálohujte."
+
+msgid "Nejdřív schvalte import módů z konzole."
+msgstr "Nejdřív schvalte import módů z konzole."
+
+msgid "Seznam ke smazání neodpovídá konzoli. Obnovte stránku."
+msgstr "Seznam ke smazání neodpovídá konzoli. Obnovte stránku."
+
+msgid "Do konzole se to nevejde: bylo by v ní %1$d módů, vejde se jich %2$d. Zaškrtněte jich ke smazání víc."
+msgstr "Do konzole se to nevejde: bylo by v ní %1$d módů, vejde se jich %2$d. Zaškrtněte jich ke smazání víc."
+
+msgid "Nejdřív schvalte, co se z konzole smaže."
+msgstr "Nejdřív schvalte, co se z konzole smaže."
+
+msgid "Konzole ještě není nastavená z LAC."
+msgstr "Konzole ještě není nastavená z LAC."
+
+msgid "V konzoli je všechno aktuální."
+msgstr "V konzoli je všechno aktuální."
+
+msgid "Nastavit z LAC jde jen konzoli EVO-6."
+msgstr "Nastavit z LAC jde jen konzoli EVO-6."
+
+msgid "Konzoli se nepodařilo zavřít. Zkontrolujte, že v ní není nahraná ani spuštěná hra."
+msgstr "Konzoli se nepodařilo zavřít. Zkontrolujte, že v ní není nahraná ani spuštěná hra."
+
+msgid "Konzole má nahranou nebo spuštěnou hru, nebo se do ní právě zapisuje. Zkuste to po hře."
+msgstr "Konzole má nahranou nebo spuštěnou hru, nebo se do ní právě zapisuje. Zkuste to po hře."
+
+msgid "Program na PC konzole to neumí, nebo konzoli neovládá."
+msgstr "Program na PC konzole to neumí, nebo konzoli neovládá."
+
+msgid "Program na PC konzole neodpovídá. Zkontrolujte, že je počítač konzole zapnutý."
+msgstr "Program na PC konzole neodpovídá. Zkontrolujte, že je počítač konzole zapnutý."
+
+msgid "Módy z konzole se nepodařilo přečíst."
+msgstr "Módy z konzole se nepodařilo přečíst."
+
+msgid "Jiný mód už má v konzoli stejný název. Zvolte jiný."
+msgstr "Jiný mód už má v konzoli stejný název. Zvolte jiný."
+
+msgid "Do konzole se další mód nevejde. Nejdřív některý smažte."
+msgstr "Do konzole se další mód nevejde. Nejdřív některý smažte."
+
+msgid "Tuhle změnu nejde uložit."
+msgstr "Tuhle změnu nejde uložit."
+
+msgid "Tento herní mód neexistuje."
+msgstr "Tento herní mód neexistuje."
+
+msgid "Pod %d: název i umístění mohou mít nejvýš %d znaků."
+msgstr "Pod %d: název i umístění mohou mít nejvýš %d znaků."
+
+msgid "Pod %d: číslo na konzoli je od 0 do 99."
+msgstr "Pod %d: číslo na konzoli je od 0 do 99."
+
+msgid "Automatické nastavení u tohoto systému zatím zapnout nejde."
+msgstr "Automatické nastavení u tohoto systému zatím zapnout nejde."
+
+msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+msgstr "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+
+msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+msgstr "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+
+msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+msgstr "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+
+msgid "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+msgstr "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+
+msgid "V konzoli u něj chybí, jaký je to druh hry."
+msgstr "V konzoli u něj chybí, jaký je to druh hry."
+
+msgid "Žádný mód z LAC není tenhle druh hry."
+msgstr "Žádný mód z LAC není tenhle druh hry."
+
+msgid "Žádný mód z LAC se nehraje úplně stejně."
+msgstr "Žádný mód z LAC se nehraje úplně stejně."
+
+msgid "V konzoli se mezitím něco změnilo. Zjistěte znovu, co se obnoví."
+msgstr "V konzoli se mezitím něco změnilo. Zjistěte znovu, co se obnoví."
+
+msgid "Program na PC konzole to teď neprovede. Zkontrolujte, že konzole běží."
+msgstr "Program na PC konzole to teď neprovede. Zkontrolujte, že konzole běží."
+
+msgid "Do konzole se právě zapisuje."
+msgstr "Do konzole se právě zapisuje."
+
+msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+msgstr "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+
+msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+msgstr "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+
+msgid "Nejdřív potvrďte pody v aréně."
+msgstr "Nejdřív potvrďte pody v aréně."

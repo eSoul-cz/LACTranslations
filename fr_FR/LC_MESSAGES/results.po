@@ -1029,3 +1029,48 @@ msgstr "La partie a déjà un mode de jeu"
 #, php-format
 msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
 msgstr "La partie a duré moins de %d minutes, le niveau de jeu ne change donc pas."
+
+msgctxt "setup"
+msgid "Ano"
+msgstr "Oui"
+
+msgctxt "setup"
+msgid "Ne"
+msgstr "Non"
+
+msgctxt "setup"
+msgid "Nepočítá se do žebříčku"
+msgstr "Ne compte pas pour le classement"
+
+msgctxt "setup"
+msgid "tento herní mód se do žebříčku nepočítá"
+msgstr "ce mode de jeu ne compte pas pour le classement"
+
+msgctxt "setup"
+msgid "tato varianta módu se do žebříčku nepočítá"
+msgstr "cette variante du mode ne compte pas pour le classement"
+
+msgctxt "setup"
+msgid "hra spuštěná na konzoli neodpovídá žádnému hernímu módu"
+msgstr "la partie lancée sur la console ne correspond à aucun mode de jeu"
+
+msgctxt "setup"
+msgid "pody hrály jinak, než mód určuje"
+msgstr "les bornes ont joué autrement que ne le prévoit le mode"
+
+#, c-format
+msgctxt "setup"
+msgid "jiné nastavení: %s"
+msgstr "réglage différent : %s"
+
+msgctxt "setup"
+msgid "mód neznámý"
+msgstr "mode inconnu"
+
+msgctxt "setup"
+msgid "Herní mód není známý, vyberte ho v seznamu her."
+msgstr "Le mode de jeu est inconnu, choisissez-le dans la liste des parties."
+
+msgctxt "setup"
+msgid "Nastavení"
+msgstr "Réglages"

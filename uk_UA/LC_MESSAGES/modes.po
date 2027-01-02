@@ -1,0 +1,644 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Domain: modes\n"
+
+msgid "Pod %d: co dělá"
+msgstr "Под %d: що робить"
+
+msgid "Pod %d: čí je"
+msgstr "Под %d: чий він"
+
+msgid "Miny"
+msgstr "Міни"
+
+msgid "Druh hry"
+msgstr "Тип гри"
+
+msgid "Zásahy spoluhráčů"
+msgstr "Вогонь по своїх"
+
+msgid "Příprava před startem"
+msgstr "Підготовка перед стартом"
+
+msgid "Délka hry"
+msgstr "Тривалість гри"
+
+msgid "Doběh po konci hry"
+msgstr "Час після завершення"
+
+msgid "Životy"
+msgstr "Життя"
+
+msgid "Náboje"
+msgstr "Набої"
+
+msgid "Přebíjení"
+msgstr "Перезаряджання"
+
+msgid "Nastavení zásobníků (číslo konzole)"
+msgstr "Налаштування магазинів (номер консолі)"
+
+msgid "Zásobníky jen v počítadle vesty"
+msgstr "Магазини лише в лічильнику жилета"
+
+msgid "Zásobníky se mění samy"
+msgstr "Магазини змінюються самі"
+
+msgid "Body za zásah soupeře"
+msgstr "Очки за влучання в суперника"
+
+msgid "Body za zásah spoluhráče"
+msgstr "Очки за влучання в напарника"
+
+msgid "Body, když hráče zasáhne soupeř"
+msgstr "Очки, коли влучає суперник"
+
+msgid "Body, když hráče zasáhne spoluhráč"
+msgstr "Очки, коли влучає напарник"
+
+msgid "Body za zásah minou"
+msgstr "Очки за влучання міни"
+
+msgid "Body za výstřel"
+msgstr "Очки за постріл"
+
+msgid "Body za bonus Kulomet"
+msgstr "Очки за бонус «Кулемет»"
+
+msgid "Body za bonus Neviditelnost"
+msgstr "Очки за бонус «Невидимість»"
+
+msgid "Body za bonus Štít"
+msgstr "Очки за бонус «Щит»"
+
+msgid "Body za bonus Agent"
+msgstr "Очки за бонус «Агент»"
+
+msgid "Body za bonus"
+msgstr "Очки за бонус"
+
+msgid "Body za trest"
+msgstr "Очки за штраф"
+
+msgid "Rekord zobrazený na konzoli"
+msgstr "Рекорд на консолі"
+
+msgid "Bonus za přesnost"
+msgstr "Бонус за влучність"
+
+msgid "Bonus za přesnost: od kolika procent"
+msgstr "Бонус за влучність: від скількох відсотків"
+
+msgid "Bonus za přesnost: body"
+msgstr "Бонус за влучність: очки"
+
+msgid "Bonus pro nejslabší"
+msgstr "Бонус для найслабших"
+
+msgid "Bonus pro nejslabší: body"
+msgstr "Бонус для найслабших: очки"
+
+msgid "Bonus za aktivitu"
+msgstr "Бонус за активність"
+
+msgid "Bonus za aktivitu: body"
+msgstr "Бонус за активність: очки"
+
+msgid "Bonus za vyřazení"
+msgstr "Бонус за вибивання"
+
+msgid "Bonus za vyřazení: body"
+msgstr "Бонус за вибивання: очки"
+
+msgid "Návrat do hry po zásahu"
+msgstr "Повернення після влучання"
+
+msgid "Návrat hráče bez životů"
+msgstr "Повернення гравця без життів"
+
+msgid "Životy po návratu"
+msgstr "Життя після повернення"
+
+msgid "Pauza před návratem"
+msgstr "Пауза перед поверненням"
+
+msgid "Rychlost spouště"
+msgstr "Швидкість спуску"
+
+msgid "Střelba drženou spouští"
+msgstr "Стрільба з утриманим спуском"
+
+msgid "Střílí i přední tlačítko"
+msgstr "Стріляє й передня кнопка"
+
+msgid "Kulomet střílí dvojitě"
+msgstr "Кулемет стріляє подвійно"
+
+msgid "Náboje za zásah"
+msgstr "Набої за влучання"
+
+msgid "Životy za zásah"
+msgstr "Життя за влучання"
+
+msgid "Jak dlouho platí zisk za zásah"
+msgstr "Скільки діє приріст за влучання"
+
+msgid "VIP hráči"
+msgstr "VIP-гравці"
+
+msgid "Životy VIP"
+msgstr "Життя VIP"
+
+msgid "Náboje VIP"
+msgstr "Набої VIP"
+
+msgid "Zasažený VIP končí"
+msgstr "Уражений VIP вибуває"
+
+msgid "S VIP vypadne celý tým"
+msgstr "Разом з VIP вибуває вся команда"
+
+msgid "Body za zásah VIP"
+msgstr "Очки за влучання у VIP"
+
+msgid "VIP nezraní spoluhráči"
+msgstr "Напарники не шкодять VIP"
+
+msgid "VIP střílí kulometem"
+msgstr "VIP стріляє з кулемета"
+
+msgid "VIP má vlastní dobu návratu"
+msgstr "У VIP власний час повернення"
+
+msgid "Návrat VIP po zásahu"
+msgstr "Повернення VIP після влучання"
+
+msgid "Zombíci"
+msgstr "Зомбі"
+
+msgid "Číslo barvy zombíků"
+msgstr "Номер кольору зомбі"
+
+msgid "Životy zombíka"
+msgstr "Життя зомбі"
+
+msgid "Náboje zombíka"
+msgstr "Набої зомбі"
+
+msgid "Zásahy k nakažení"
+msgstr "Влучань для зараження"
+
+msgid "Zombíci se zvláštními schopnostmi"
+msgstr "Зомбі з особливими вміннями"
+
+msgid "Přebarvování hráčů"
+msgstr "Гравці змінюють колір"
+
+msgid "Zásahy k přebarvení"
+msgstr "Влучань для зміни кольору"
+
+msgid "Bonus za sérii zásahů"
+msgstr "Бонус за серію влучань"
+
+msgid "Kolik zásahů v řadě"
+msgstr "Скільки влучань поспіль"
+
+msgid "Které bonusy série dává (číslo konzole)"
+msgstr "Які бонуси дає серія (номер консолі)"
+
+msgid "Pomoc vybraným hráčům"
+msgstr "Допомога обраним гравцям"
+
+msgid "Pomoc: kulomet"
+msgstr "Допомога: кулемет"
+
+msgid "Pomoc: dvojité zásahy"
+msgstr "Допомога: подвійні влучання"
+
+msgid "Pomoc: spoluhráči je nezraní"
+msgstr "Допомога: напарники не шкодять"
+
+msgid "Finále na konci hry"
+msgstr "Фінал наприкінці гри"
+
+msgid "Délka finále"
+msgstr "Тривалість фіналу"
+
+msgid "Finále: kulomet"
+msgstr "Фінал: кулемет"
+
+msgid "Finále: síla zásahu"
+msgstr "Фінал: сила влучання"
+
+msgid "Režim Reality"
+msgstr "Режим Reality"
+
+msgid "Konzole tiskne kartičky s výsledky"
+msgstr "Консоль друкує картки з результатами"
+
+msgid "Barvy světel na vestě (číslo konzole)"
+msgstr "Кольори вогнів жилета (номер консолі)"
+
+msgid "Světla před startem"
+msgstr "Світло перед стартом"
+
+msgid "Světla při odpočtu"
+msgstr "Світло під час відліку"
+
+msgid "Světla během hry"
+msgstr "Світло під час гри"
+
+msgid "Světla po zásahu"
+msgstr "Світло після влучання"
+
+msgid "Světla na konci hry"
+msgstr "Світло наприкінці гри"
+
+msgid "Zvuky vesty"
+msgstr "Звуки жилета"
+
+msgid "Vibrace vesty"
+msgstr "Вібрація жилета"
+
+msgid "Hlášky z vesty"
+msgstr "Голосові повідомлення жилета"
+
+msgid "Čas na displeji vesty"
+msgstr "Час на дисплеї жилета"
+
+msgid "Svítilna na zbrani"
+msgstr "Ліхтарик на зброї"
+
+msgid "všech týmů"
+msgstr "усіх команд"
+
+msgid "týmu %d"
+msgstr "команди %d"
+
+msgid "vypnutý"
+msgstr "вимкнений"
+
+msgid "mina"
+msgstr "міна"
+
+msgid "základna"
+msgstr "база"
+
+msgid "dobývání základny"
+msgstr "захоплення бази"
+
+msgid "s minami"
+msgstr "з мінами"
+
+msgid "bez min"
+msgstr "без мін"
+
+msgid "ano"
+msgstr "так"
+
+msgid "ne"
+msgstr "ні"
+
+msgid "neomezeně"
+msgstr "необмежено"
+
+msgid "999 a víc znamená neomezeně."
+msgstr "999 і більше означає необмежено."
+
+msgid "9999 znamená neomezeně."
+msgstr "9999 означає необмежено."
+
+msgid "Kolik sekund je zasažený hráč mimo hru."
+msgstr "Скільки секунд уражений гравець поза грою."
+
+msgid "15 znamená všechny bonusy."
+msgstr "15 означає всі бонуси."
+
+msgid "Náboje v zásobníku a počet zásobníků krát 256."
+msgstr "Набої в магазині плюс кількість магазинів, помножена на 256."
+
+msgid "Hráči, které obsluha označí, mají po celou hru pomoc."
+msgstr "Гравці, яких позначить персонал, мають допомогу всю гру."
+
+msgid "Vypnuto"
+msgstr "Вимкнено"
+
+msgid "Sólo"
+msgstr "Соло"
+
+msgid "Týmy"
+msgstr "Команди"
+
+msgid "Dobývání v týmech"
+msgstr "Захоплення в командах"
+
+msgid "Zombíci, sólo"
+msgstr "Зомбі, соло"
+
+msgid "Zombíci v týmech"
+msgstr "Зомбі в командах"
+
+msgid "VIP"
+msgstr "VIP"
+
+msgid "Křížová palba"
+msgstr "Перехресний вогонь"
+
+msgid "Sensor tag, sólo"
+msgstr "Sensor tag, соло"
+
+msgid "Sensor tag v týmech"
+msgstr "Sensor tag у командах"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Камінь, ножиці, папір"
+
+msgid "Souběžná hra"
+msgstr "Паралельна гра"
+
+msgid "Po 5 sekundách"
+msgstr "Через 5 секунд"
+
+msgid "Po 5 stisknutích spouště"
+msgstr "Після 5 натискань на спуск"
+
+msgid "Tlačítkem na hrudi"
+msgstr "Кнопкою на грудях"
+
+msgid "Podle přesnosti"
+msgstr "За влучністю"
+
+msgid "Od hranice"
+msgstr "Від порогу"
+
+msgid "Dorovnání do 100"
+msgstr "Доповнення до 100"
+
+msgid "Pevný bonus"
+msgstr "Фіксований бонус"
+
+msgid "Zapnuto"
+msgstr "Увімкнено"
+
+msgid "Obvyklý"
+msgstr "Звичайний"
+
+msgid "Po pauze"
+msgstr "Після паузи"
+
+msgid "Vlastní"
+msgstr "Власний"
+
+msgid "Rychlá"
+msgstr "Швидка"
+
+msgid "Pomalá"
+msgstr "Повільна"
+
+msgid "Obvyklá"
+msgstr "Звичайна"
+
+msgid "Dvojitá"
+msgstr "Подвійна"
+
+msgid "Bazuka"
+msgstr "Базука"
+
+msgid "Svítí"
+msgstr "Світиться"
+
+msgid "Prolíná se bleskově"
+msgstr "Згасає блискавично"
+
+msgid "Prolíná se velmi rychle"
+msgstr "Згасає дуже швидко"
+
+msgid "Prolíná se rychle"
+msgstr "Згасає швидко"
+
+msgid "Prolíná se"
+msgstr "Згасає"
+
+msgid "Prolíná se pomalu"
+msgstr "Згасає повільно"
+
+msgid "Bliká bleskově"
+msgstr "Блимає блискавично"
+
+msgid "Bliká velmi rychle"
+msgstr "Блимає дуже швидко"
+
+msgid "Bliká rychle"
+msgstr "Блимає швидко"
+
+msgid "Bliká"
+msgstr "Блимає"
+
+msgid "Bliká pomalu"
+msgstr "Блимає повільно"
+
+msgid "Tep"
+msgstr "Пульс"
+
+msgid "Rychlý tep"
+msgstr "Швидкий пульс"
+
+msgid "Obrácený tep"
+msgstr "Зворотний пульс"
+
+msgid "Zhasíná"
+msgstr "Гасне"
+
+msgid "Duha"
+msgstr "Веселка"
+
+msgid "Silné blikání"
+msgstr "Сильне блимання"
+
+msgid "Policejní maják"
+msgstr "Поліцейський маячок"
+
+msgid "Herní módy"
+msgstr "Ігрові режими"
+
+msgid "Nastavení módů"
+msgstr "Налаштування режимів"
+
+msgid "Výběrem varianty"
+msgstr "Вибором варіанта"
+
+msgid "Automaticky"
+msgstr "Автоматично"
+
+msgid "Na EVO-5 se módy dál nastavují výběrem varianty. Automaticky to umí jen EVO-6."
+msgstr "На EVO-5 режими, як і раніше, задаються вибором варіанта. Автоматично це вміє лише EVO-6."
+
+msgid "Automatické nastavení je zapnuté, ale teď něco chybí. Hry se nahrávají s pojmenovaným módem beze změn."
+msgstr "Автоматичне налаштування ввімкнене, але зараз чогось бракує. Ігри завантажуються з іменованим режимом без змін."
+
+msgid "Automaticky: při každém nahrání hry LAC nastaví v konzoli všechno sám."
+msgstr "Автоматично: під час кожного завантаження LAC сам усе налаштовує в консолі."
+
+msgid "Konzole EVO-6"
+msgstr "Консоль EVO-6"
+
+msgid "Konzoli ovládá nový program a je připojený"
+msgstr "Консоллю керує нова програма, і вона підключена"
+
+msgid "Program umí zapisovat módy do konzole"
+msgstr "Програма вміє записувати режими в консоль"
+
+msgid "Hry se ukládají do nových tabulek"
+msgstr "Ігри зберігаються в нових таблицях"
+
+msgid "Konzole je nastavená z LAC"
+msgstr "Консоль налаштовано з LAC"
+
+msgid "Splněno:"
+msgstr "Виконано:"
+
+msgid "Chybí:"
+msgstr "Бракує:"
+
+msgid "Nastavení konzole"
+msgstr "Налаштування консолі"
+
+msgid "Nastavit konzoli z LAC"
+msgstr "Налаштувати консоль з LAC"
+
+msgid "Upravit herní módy"
+msgstr "Редагувати ігрові режими"
+
+msgid "%s: rozsah „od“ je větší než „do“."
+msgstr "%s: «від» більше, ніж «до»."
+
+msgid "%s: hodnota musí ležet v rozsahu, který smí obsluha nastavit."
+msgstr "%s: значення має бути в межах, доступних персоналу."
+
+msgid "Tento pojmenovaný mód neexistuje."
+msgstr "Такого іменованого режиму немає."
+
+msgid "%s je v základním módu vždy stejné."
+msgstr "%s у базовому режимі завжди однакове."
+
+msgid "%1$s nastavuje pojmenovaný mód „%2$s“, proto nemůže být vždy stejné."
+msgstr "Іменований режим «%2$s» задає %1$s, тому це не може бути завжди однаковим."
+
+msgid "%1$s: pojmenovaný mód „%2$s“ má hodnotu mimo nový rozsah."
+msgstr "%1$s: в іменованому режимі «%2$s» значення поза новими межами."
+
+msgid "Název musí mít 1 až %d znaků."
+msgstr "Назва має містити від 1 до %d символів."
+
+msgid "Pojmenovaný mód „%s“ už tu je."
+msgstr "Іменований режим «%s» уже є."
+
+msgid "%1$s: zadejte celé číslo od %2$d do %3$d."
+msgstr "%1$s: введіть ціле число від %2$d до %3$d."
+
+msgid "%s: zadejte platnou hodnotu."
+msgstr "%s: введіть коректне значення."
+
+msgid "Nejdřív konzoli zálohujte."
+msgstr "Спочатку створіть копію консолі."
+
+msgid "Nejdřív schvalte import módů z konzole."
+msgstr "Спочатку схваліть імпорт режимів із консолі."
+
+msgid "Seznam ke smazání neodpovídá konzoli. Obnovte stránku."
+msgstr "Список на видалення не відповідає консолі. Оновіть сторінку."
+
+msgid "Do konzole se to nevejde: bylo by v ní %1$d módů, vejde se jich %2$d. Zaškrtněte jich ke smazání víc."
+msgstr "Не вміщується в консоль: було б %1$d режимів, а місць %2$d. Позначте більше на видалення."
+
+msgid "Nejdřív schvalte, co se z konzole smaže."
+msgstr "Спочатку схваліть, що буде видалено з консолі."
+
+msgid "Konzole ještě není nastavená z LAC."
+msgstr "Консоль ще не налаштовано з LAC."
+
+msgid "V konzoli je všechno aktuální."
+msgstr "У консолі все актуальне."
+
+msgid "Nastavit z LAC jde jen konzoli EVO-6."
+msgstr "З LAC можна налаштувати лише консоль EVO-6."
+
+msgid "Konzoli se nepodařilo zavřít. Zkontrolujte, že v ní není nahraná ani spuštěná hra."
+msgstr "Не вдалося закрити консоль. Перевірте, що в ній немає завантаженої чи запущеної гри."
+
+msgid "Konzole má nahranou nebo spuštěnou hru, nebo se do ní právě zapisuje. Zkuste to po hře."
+msgstr "У консолі завантажена чи триває гра, або в неї зараз записують. Спробуйте після гри."
+
+msgid "Program na PC konzole to neumí, nebo konzoli neovládá."
+msgstr "Програма на ПК консолі цього не вміє або не керує консоллю."
+
+msgid "Program na PC konzole neodpovídá. Zkontrolujte, že je počítač konzole zapnutý."
+msgstr "Програма на ПК консолі не відповідає. Перевірте, чи увімкнено ПК консолі."
+
+msgid "Módy z konzole se nepodařilo přečíst."
+msgstr "Не вдалося зчитати режими з консолі."
+
+msgid "Jiný mód už má v konzoli stejný název. Zvolte jiný."
+msgstr "Інший режим у консолі вже має таку назву. Оберіть іншу."
+
+msgid "Do konzole se další mód nevejde. Nejdřív některý smažte."
+msgstr "Ще один режим не вміститься в консоль. Спочатку видаліть якийсь."
+
+msgid "Tuhle změnu nejde uložit."
+msgstr "Цю зміну неможливо зберегти."
+
+msgid "Tento herní mód neexistuje."
+msgstr "Такого ігрового режиму немає."
+
+msgid "Pod %d: název i umístění mohou mít nejvýš %d znaků."
+msgstr "Под %d: назва й місце — щонайбільше %d символів."
+
+msgid "Pod %d: číslo na konzoli je od 0 do 99."
+msgstr "Под %d: номер у консолі від 0 до 99."
+
+msgid "Automatické nastavení u tohoto systému zatím zapnout nejde."
+msgstr "Автоматичне налаштування для цієї системи поки не можна увімкнути."
+
+msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má být. Vyberte jiný."
+msgstr "Вибраний режим консолі — інший вид гри, ніж режим, версією якого він має бути. Виберіть інший."
+
+msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
+msgstr "Спершу вкажіть у налаштуваннях, які поди є на арені."
+
+msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
+msgstr "LAC не може скласти з режимів список для консолі: два називаються однаково або їх забагато. Змініть іменовані режими."
+
+msgid "Stejně se hraje víc módů (%s), LAC žádný nevybírá."
+msgstr "Кілька режимів граються однаково (%s), LAC не вибирає жодного."
+
+msgid "V konzoli u něj chybí, jaký je to druh hry."
+msgstr "У консолі не вказано, що це за вид гри."
+
+msgid "Žádný mód z LAC není tenhle druh hry."
+msgstr "Жоден режим LAC не є таким видом гри."
+
+msgid "Žádný mód z LAC se nehraje úplně stejně."
+msgstr "Жоден режим LAC не грається так само."
+
+msgid "V konzoli se mezitím něco změnilo. Zjistěte znovu, co se obnoví."
+msgstr "У консолі щось змінилося. Перевірте знову, що відновиться."
+
+msgid "Program na PC konzole to teď neprovede. Zkontrolujte, že konzole běží."
+msgstr "Програма на ПК консолі зараз не може це зробити. Перевірте, що консоль працює."
+
+msgid "Do konzole se právě zapisuje."
+msgstr "Зараз триває запис у консоль."
+
+msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
+msgstr "Програма не встигла відреагувати, нічого не сталося. Спробуйте ще раз."
+
+msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
+msgstr "Поди тим часом змінилися. Перевірте й підтвердьте їх знову."
+
+msgid "Nejdřív potvrďte pody v aréně."
+msgstr "Спершу підтвердьте поди на арені."
