@@ -3959,3 +3959,12 @@ msgstr "Jen k nahlédnutí. Měnit můžete jen to, co jste přidali z tohoto te
 
 msgid "zatím nikdo"
 msgstr "zatím nikdo"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "Registrace na tento turnaj není otevřená."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "Registrace do této ligy není otevřená."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "Registrace na tuto akci není otevřená."
