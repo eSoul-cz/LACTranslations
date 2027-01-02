@@ -1039,3 +1039,7 @@ msgstr ""
 
 msgid "Hra už herní mód má"
 msgstr ""
+
+#, php-format
+msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
+msgstr ""
