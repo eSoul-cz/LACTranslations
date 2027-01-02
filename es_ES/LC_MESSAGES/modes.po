@@ -648,3 +648,9 @@ msgstr "El nombre no puede contener la palabra «turnaj»: así se marcan los mo
 
 msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
 msgstr "No se pudo iniciar la consola. Iníciela en el PC de la consola."
+
+msgid "Program s konzolí právě pracuje. Počkejte chvíli a zkuste to znovu."
+msgstr "El programa está trabajando con la consola ahora mismo. Espere un momento e inténtelo de nuevo."
+
+msgid "Program právě vrací vlastní módy. Počkejte, konzoli potom spustí sám."
+msgstr "El programa está restaurando sus propios modos. Espere, después arrancará la consola él mismo."
