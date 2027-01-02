@@ -643,3 +643,9 @@ msgstr ""
 
 msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
 msgstr ""
+
+msgid "Program s konzolí právě pracuje. Počkejte chvíli a zkuste to znovu."
+msgstr ""
+
+msgid "Program právě vrací vlastní módy. Počkejte, konzoli potom spustí sám."
+msgstr ""

@@ -648,3 +648,9 @@ msgstr "The name must not contain the word “turnaj”: that marks the tourname
 
 msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
 msgstr "The console could not be started. Start it on the console PC."
+
+msgid "Program s konzolí právě pracuje. Počkejte chvíli a zkuste to znovu."
+msgstr "The program is working with the console right now. Wait a moment and try again."
+
+msgid "Program právě vrací vlastní módy. Počkejte, konzoli potom spustí sám."
+msgstr "The program is restoring your own modes. Wait, it will start the console itself afterwards."

@@ -648,3 +648,9 @@ msgstr "Le nom ne doit pas contenir le mot « turnaj » : il désigne les modes 
 
 msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
 msgstr "La console n’a pas pu être démarrée. Démarrez-la sur le PC de la console."
+
+msgid "Program s konzolí právě pracuje. Počkejte chvíli a zkuste to znovu."
+msgstr "Le programme travaille avec la console en ce moment. Attendez un instant et réessayez."
+
+msgid "Program právě vrací vlastní módy. Počkejte, konzoli potom spustí sám."
+msgstr "Le programme rétablit vos propres modes. Attendez, il démarrera ensuite la console lui-même."

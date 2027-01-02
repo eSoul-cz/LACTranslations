@@ -648,3 +648,9 @@ msgstr "Назва не може містити слово «turnaj»: так п
 
 msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
 msgstr "Не вдалося запустити консоль. Запустіть її на ПК консолі."
+
+msgid "Program s konzolí právě pracuje. Počkejte chvíli a zkuste to znovu."
+msgstr "Програма зараз працює з консоллю. Зачекайте трохи й спробуйте ще раз."
+
+msgid "Program právě vrací vlastní módy. Počkejte, konzoli potom spustí sám."
+msgstr "Програма саме повертає ваші власні режими. Зачекайте, потім вона сама запустить консоль."

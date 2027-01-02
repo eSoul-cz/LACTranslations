@@ -648,3 +648,9 @@ msgstr "Názov nesmie obsahovať slovo „turnaj“: tak sa označujú turnajov�
 
 msgid "Konzoli se nepodařilo spustit. Spusťte ji na počítači konzole."
 msgstr "Konzolu sa nepodarilo spustiť. Spustite ju na počítači konzoly."
+
+msgid "Program s konzolí právě pracuje. Počkejte chvíli a zkuste to znovu."
+msgstr "Program s konzolou práve pracuje. Počkajte chvíľu a skúste to znova."
+
+msgid "Program právě vrací vlastní módy. Počkejte, konzoli potom spustí sám."
+msgstr "Program práve vracia vlastné módy. Počkajte, konzolu potom spustí sám."
