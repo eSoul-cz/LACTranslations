@@ -162,3 +162,12 @@ msgstr "10 хвилин з мінами"
 
 msgid "Prohozené strany"
 msgstr "Сторони поміняні місцями"
+
+msgid "Survival - solo"
+msgstr "Survival - соло"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Камінь, ножиці, папір"
+
+msgid "Capture"
+msgstr "Захоплення"

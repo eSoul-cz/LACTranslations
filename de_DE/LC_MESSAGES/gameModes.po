@@ -162,3 +162,12 @@ msgstr "10 Minuten mit Minen"
 
 msgid "Prohozené strany"
 msgstr "Vertauschte Seiten"
+
+msgid "Survival - solo"
+msgstr "Survival - Solo"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Schere, Stein, Papier"
+
+msgid "Capture"
+msgstr "Capture"

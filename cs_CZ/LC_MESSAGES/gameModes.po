@@ -162,3 +162,12 @@ msgstr "10 minut s minami"
 
 msgid "Prohozené strany"
 msgstr "Prohozené strany"
+
+msgid "Survival - solo"
+msgstr "Survival - solo"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Kámen, nůžky, papír"
+
+msgid "Capture"
+msgstr "Capture"

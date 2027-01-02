@@ -163,3 +163,12 @@ msgstr "10 minutos con minas"
 
 msgid "Prohozené strany"
 msgstr "Lados intercambiados"
+
+msgid "Survival - solo"
+msgstr "Survival - individual"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Piedra, papel o tijera"
+
+msgid "Capture"
+msgstr "Captura"

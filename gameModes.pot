@@ -162,3 +162,12 @@ msgstr ""
 
 msgid "Prohozené strany"
 msgstr ""
+
+msgid "Survival - solo"
+msgstr ""
+
+msgid "Kámen, nůžky, papír"
+msgstr ""
+
+msgid "Capture"
+msgstr ""

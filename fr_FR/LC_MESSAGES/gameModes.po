@@ -162,3 +162,12 @@ msgstr "10 minutes avec mines"
 
 msgid "Prohozené strany"
 msgstr "Côtés inversés"
+
+msgid "Survival - solo"
+msgstr "Survival - solo"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Pierre, feuille, ciseaux"
+
+msgid "Capture"
+msgstr "Capture"
