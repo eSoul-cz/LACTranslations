@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_ES\n"
+"Language-Team: Spanish\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: laserarenacontrol\n"
+"X-Domain: gameLoad\n"
+
+msgid "Tento pojmenovaný mód v konzoli ještě není, hra se nenačetla."
+msgstr "Este modo con nombre todavía no está en la consola; la partida no se ha cargado."
+
+msgid "Úpravy hry teď do konzole zapsat nejde, hra se nenačetla."
+msgstr "Ahora no se pueden escribir en la consola los cambios de la partida; la partida no se ha cargado."
+
+msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
+msgstr "La carga de la partida se canceló antes de llegar a la consola."
+
+msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
+msgstr "Los ajustes de la partida no se han escrito en la consola y la partida no se ha cargado."
+
+msgid "Není jisté, jestli si konzole nové nastavení načetla."
+msgstr "No es seguro que la consola haya leído los nuevos ajustes."
+
+msgid "Zkontrolujte na konzoli, že v ní není otevřené okno ani načtená hra, a zkuste to znovu."
+msgstr "Comprueba en la consola que no haya ninguna ventana abierta ni una partida cargada y vuelve a intentarlo."
+
+msgid "Nastavení je v konzoli, ale hra se nenačetla."
+msgstr "Los ajustes están en la consola, pero la partida no se ha cargado."
+
+msgid "Hra se do konzole nenačetla."
+msgstr "La partida no se ha cargado en la consola."
+
+msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
+msgstr "La consola está cargando una partida, jugando o descargando resultados. Espera a que termine y vuelve a intentarlo."
+
+msgid "Program na počítači konzole neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "El programa del PC de la consola no está en marcha o no tiene conexión. Comprueba el PC de la consola."
+
+msgid "Konzoli teď neovládá program na jejím počítači. Nahrajte hru znovu."
+msgstr "Ahora la consola no la controla el programa de su PC. Vuelve a cargar la partida."
+
+msgid "Nahrajte hru znovu z formuláře."
+msgstr "Vuelve a cargar la partida desde el formulario."
+
+msgid "Program na počítači konzole teď nastavení zapsat neumí."
+msgstr "El programa del PC de la consola no puede escribir ajustes ahora."
+
+msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
+msgstr "La consola ha estado demasiado tiempo ocupada con otra escritura. Vuelve a intentarlo."
+
+msgid "Zkontrolujte konzoli a zkuste to znovu."
+msgstr "Comprueba la consola y vuelve a intentarlo."
+
+msgid "Konzole hru načetla, ale nastavení nepotvrdila. Zrušte hru v konzoli a načtěte ji znovu."
+msgstr "La consola ha cargado la partida, pero no ha confirmado los ajustes. Cancela la partida en la consola y vuelve a cargarla."
