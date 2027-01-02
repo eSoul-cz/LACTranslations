@@ -2480,57 +2480,9 @@ msgctxt "errors"
 msgid "Soubor programu verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem."
 msgstr "Súbor programu verzie %s na LAC chýba alebo nesúhlasí s kontrolným súčtom."
 
-msgctxt "settings"
-msgid "Verze programu na PC konzole"
-msgstr "Verzia programu na PC konzoly"
-
-msgctxt "settings"
-msgid "neaktualizovat"
-msgstr "neaktualizovať"
-
-msgctxt "settings"
-msgid "soubor na LAC chybí"
-msgstr "súbor na LAC chýba"
-
-msgctxt "settings"
-msgid "Nastavit verzi"
-msgstr "Nastaviť verziu"
-
-msgctxt "settings"
-msgid "Program si vybranou verzi stáhne a spustí sám, během hry počká na její konec. Když nová verze nefunguje, vrátí se k předchozí."
-msgstr "Program si vybranú verziu stiahne a spustí sám, počas hry počká na jej koniec. Keď nová verzia nefunguje, vráti sa k predchádzajúcej."
-
-msgctxt "settings"
-msgid "Soubor vybrané verze %s na LAC chybí nebo nesouhlasí s kontrolním součtem, program ji nedostane a zůstává u té, kterou má. Nahrajte vydání na LAC znovu, nebo vyberte jinou verzi."
-msgstr "Súbor vybranej verzie %s na LAC chýba alebo nesúhlasí s kontrolným súčtom, program ju nedostane a zostáva pri tej, ktorú má. Nahrajte vydanie na LAC znova, alebo vyberte inú verziu."
-
-msgctxt "settings"
-msgid "Program běží ve vybrané verzi %s."
-msgstr "Program beží vo vybranej verzii %s."
-
-msgctxt "settings"
-msgid "Program zatím běží ve verzi %s, vybraná je %s. Stáhne si ji sám, obvykle hned; když běží hra, počká a zkusí to později. Když zůstane u staré, nová verze na tomto počítači nefungovala."
-msgstr "Program zatiaľ beží vo verzii %s, vybraná je %s. Stiahne si ju sám, zvyčajne hneď; keď beží hra, počká a skúsi to neskôr. Ak zostane pri starej, nová verzia na tomto počítači nefungovala."
-
-msgctxt "settings"
-msgid "Vybranou verzi %s si program stáhne, až bude připojený, obvykle asi minutu po spuštění počítače."
-msgstr "Vybranú verziu %s si program stiahne, keď bude pripojený, zvyčajne asi minútu po spustení počítača."
-
-msgctxt "settings"
-msgid "Program běží ve verzi %s. Dokud žádnou nevyberete, LAC ho neaktualizuje."
-msgstr "Program beží vo verzii %s. Kým žiadnu nevyberiete, LAC ho neaktualizuje."
-
 msgctxt "errors"
 msgid "Složku s vydáními programu z nastavení LAC_AGENT_RELEASES se nepodařilo přečíst."
 msgstr "Priečinok s vydaniami programu z nastavenia LAC_AGENT_RELEASES sa nepodarilo prečítať."
-
-msgctxt "errors"
-msgid "Volba je uložená, ale program verzi teď neinstaluje. Jeho odpověď: %s"
-msgstr "Voľba je uložená, ale program verziu teraz neinštaluje. Jeho odpoveď: %s"
-
-msgctxt "settings"
-msgid "Verze %s se nepodařila spustit, běží dál %s. Program ji znovu nezkusí, vyberte jinou verzi."
-msgstr "Verziu %s sa nepodarilo spustiť, ďalej beží %s. Program ju znova neskúsi, vyberte inú verziu."
 
 msgctxt "settings"
 msgid "Nová verze se včas nespojila s LAC."
@@ -2539,3 +2491,103 @@ msgstr "Nová verzia sa včas nespojila s LAC."
 msgctxt "settings"
 msgid "Nová verze se opakovaně ukončila dřív, než se spojila s LAC."
 msgstr "Nová verzia sa opakovane ukončila skôr, než sa spojila s LAC."
+
+msgctxt "settings"
+msgid "Verze LMXControl"
+msgstr "Verzia LMXControl"
+
+msgctxt "settings"
+msgid "Běží na PC konzole"
+msgstr "Beží na PC konzoly"
+
+msgctxt "settings"
+msgid "Patří k této verzi LAC"
+msgstr "Patrí k tejto verzii LAC"
+
+msgctxt "settings"
+msgid "K této verzi LAC zatím žádná verze LMXControl nepatří, LMXControl se neaktualizuje."
+msgstr "K tejto verzii LAC zatiaľ nepatrí žiadna verzia LMXControl, LMXControl sa neaktualizuje."
+
+msgctxt "settings"
+msgid "Po připojení LMXControl sám přejde na verzi, která patří k této verzi LAC."
+msgstr "Po pripojení LMXControl sám prejde na verziu, ktorá patrí k tejto verzii LAC."
+
+msgctxt "settings"
+msgid "LMXControl je ve správné verzi."
+msgstr "LMXControl je v správnej verzii."
+
+msgctxt "settings"
+msgid "Aktualizuje se. LMXControl si stahuje novou verzi a restartuje se, obvykle do minuty."
+msgstr "Aktualizuje sa. LMXControl si sťahuje novú verziu a reštartuje sa, obvykle do minúty."
+
+msgctxt "settings"
+msgid "LMXControl není připojený. Aktualizuje se v klidné chvíli po připojení."
+msgstr "LMXControl nie je pripojený. Aktualizuje sa v pokojnej chvíli po pripojení."
+
+msgctxt "settings"
+msgid "Čeká na klidnou chvíli."
+msgstr "Čaká na pokojnú chvíľu."
+
+msgctxt "settings"
+msgid "Na konzoli je nahraná, připravená nebo rozehraná hra, nebo se stahují její výsledky."
+msgstr "Na konzole je nahraná, pripravená alebo rozohraná hra, alebo sa sťahujú jej výsledky."
+
+msgctxt "settings"
+msgid "Výsledky ještě čekají na odeslání do LAC."
+msgstr "Výsledky ešte čakajú na odoslanie do LAC."
+
+msgctxt "settings"
+msgid "Čeká, až konzole ohlásí, že je v klidu. Na počítači konzole musí běžet ovládání konzole."
+msgstr "Čaká, kým konzola ohlási, že je v pokoji. Na počítači konzoly musí bežať ovládanie konzoly."
+
+msgctxt "settings"
+msgid "Stejný přístupový klíč používají dva programy."
+msgstr "Rovnaký prístupový kľúč používajú dva programy."
+
+msgctxt "settings"
+msgid "Dnes se už hrálo: aktualizace začne po dvou hodinách bez hry, nebo po příštím spuštění počítače konzole."
+msgstr "Dnes sa už hralo: aktualizácia začne po dvoch hodinách bez hry, alebo po ďalšom spustení počítača konzoly."
+
+msgctxt "settings"
+msgid "Aktualizace začne po několika minutách klidu."
+msgstr "Aktualizácia začne po niekoľkých minútach pokoja."
+
+msgctxt "settings"
+msgid "Tato verze LMXControl se neumí sama aktualizovat (vývojová nebo příliš stará). Stáhněte níže nový párovací soubor a nahraďte jím LMXControl na počítači konzole."
+msgstr "Táto verzia LMXControl sa nevie sama aktualizovať (vývojová alebo príliš stará). Stiahnite nižšie nový párovací súbor a nahraďte ním LMXControl na počítači konzoly."
+
+msgctxt "settings"
+msgid "Soubor LMXControl verze %s na LAC chybí nebo je poškozený. LMXControl zůstává u verze, kterou má."
+msgstr "Súbor LMXControl verzie %s na LAC chýba alebo je poškodený. LMXControl zostáva pri verzii, ktorú má."
+
+msgctxt "settings"
+msgid "Aktualizace na verzi %s se nepovedla."
+msgstr "Aktualizácia na verziu %s sa nepodarila."
+
+msgctxt "settings"
+msgid "Nová verze nefungovala a LMXControl se vrátil k předchozí."
+msgstr "Nová verzia nefungovala a LMXControl sa vrátil k predchádzajúcej."
+
+msgctxt "settings"
+msgid "LMXControl si ji stáhl, ale dál běží ta předchozí."
+msgstr "LMXControl si ju stiahol, ale stále beží tá predchádzajúca."
+
+msgctxt "settings"
+msgid "LMXControl na žádost o aktualizaci neodpověděl. Když nepomůže ani další pokus, stáhněte nový párovací soubor a nahraďte LMXControl na počítači konzole."
+msgstr "LMXControl na žiadosť o aktualizáciu neodpovedal. Ak nepomôže ani ďalší pokus, stiahnite nový párovací súbor a nahraďte LMXControl na počítači konzoly."
+
+msgctxt "settings"
+msgid "Odpověď LMXControl: %s"
+msgstr "Odpoveď LMXControl: %s"
+
+msgctxt "settings"
+msgid "LAC to samo znovu nezkouší."
+msgstr "LAC to samo znova neskúša."
+
+msgctxt "settings"
+msgid "Zkusit znovu"
+msgstr "Skúsiť znova"
+
+msgctxt "settings"
+msgid "Verzi nikdo nevybírá: LMXControl vždy přejde na tu, která patří k nainstalované verzi LAC, jen když se nehraje."
+msgstr "Verziu nikto nevyberá: LMXControl vždy prejde na tú, ktorá patrí k nainštalovanej verzii LAC, len keď sa nehrá."
