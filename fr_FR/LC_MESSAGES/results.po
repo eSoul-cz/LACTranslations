@@ -1056,7 +1056,7 @@ msgstr "la partie lancée sur la console ne correspond à aucun mode de jeu"
 
 msgctxt "setup"
 msgid "pody hrály jinak, než mód určuje"
-msgstr "les pods ont joué autrement que ne le prévoit le mode"
+msgstr "les bornes ont joué autrement que ne le prévoit le mode"
 
 #, c-format
 msgctxt "setup"

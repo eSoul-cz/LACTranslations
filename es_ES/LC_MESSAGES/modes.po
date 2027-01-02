@@ -461,7 +461,7 @@ msgid "Silné blikání"
 msgstr "Parpadeo fuerte"
 
 msgid "Policejní maják"
-msgstr "Sirena policial"
+msgstr "Luz giratoria de policía"
 
 msgid "Herní módy"
 msgstr "Modos de juego"

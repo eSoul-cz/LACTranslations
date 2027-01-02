@@ -272,7 +272,7 @@ msgid "Čas na displeji vesty"
 msgstr "Time on the vest display"
 
 msgid "Svítilna na zbrani"
-msgstr "Torch on the gun"
+msgstr "Flashlight on the gun"
 
 msgid "všech týmů"
 msgstr "all teams"

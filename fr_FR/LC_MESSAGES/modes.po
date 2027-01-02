@@ -608,7 +608,7 @@ msgid "Vybraný mód z konzole je jiný druh hry, než mód, jehož verzí má b
 msgstr "Le mode de console choisi est un autre type de jeu que le mode dont il devrait être une version. Choisissez-en un autre."
 
 msgid "Nejdřív v nastavení vyplňte, jaké pody v aréně jsou."
-msgstr "Indiquez d’abord dans les réglages quels pods l’arène possède."
+msgstr "Indiquez d’abord dans les réglages quelles bornes l’arène possède."
 
 msgid "LAC z módů neumí sestavit seznam pro konzoli: dva módy se jmenují stejně, nebo je jich moc. Upravte pojmenované módy."
 msgstr "LAC ne peut pas composer la liste pour la console : deux modes ont le même nom ou ils sont trop nombreux. Modifiez les modes nommés."
@@ -638,7 +638,7 @@ msgid "Program na to nestihl zareagovat, nic se nestalo. Zkuste to znovu."
 msgstr "Le programme n’a pas réagi à temps, rien ne s’est passé. Réessayez."
 
 msgid "Pody se mezitím změnily. Zkontrolujte je a potvrďte znovu."
-msgstr "Les pods ont changé entre-temps. Vérifiez-les et confirmez à nouveau."
+msgstr "Les bornes ont changé entre-temps. Vérifiez-les et confirmez à nouveau."
 
 msgid "Nejdřív potvrďte pody v aréně."
-msgstr "Confirmez d’abord les pods de l’arène."
+msgstr "Confirmez d’abord les bornes de l’arène."
