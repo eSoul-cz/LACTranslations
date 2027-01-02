@@ -2792,3 +2792,12 @@ msgstr "Solo para consultar. Solo puedes cambiar lo que has añadido desde este 
 
 msgid "zatím nikdo"
 msgstr "todavía nadie"
+
+msgid "Registrace na tento turnaj není otevřená."
+msgstr "La inscripción para este torneo no está abierta."
+
+msgid "Registrace do této ligy není otevřená."
+msgstr "La inscripción para esta liga no está abierta."
+
+msgid "Registrace na tuto akci není otevřená."
+msgstr "La inscripción para este evento no está abierta."
