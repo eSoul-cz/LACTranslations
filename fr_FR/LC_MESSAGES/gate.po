@@ -629,3 +629,7 @@ msgstr "Joueurs"
 msgctxt "live"
 msgid "Hra"
 msgstr "Partie"
+
+msgctxt "live"
+msgid "Tato konzole během hry neposílá zásahy ani body. Výsledky uvidíte po hře."
+msgstr "Cette console n'envoie ni touches ni points pendant la partie. Vous verrez les résultats après la partie."

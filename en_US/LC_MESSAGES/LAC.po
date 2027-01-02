@@ -3108,7 +3108,7 @@ msgstr "Two programs use the same access key."
 
 msgctxt "settings"
 msgid "Dnes se už hrálo: aktualizace začne po dvou hodinách bez hry, nebo po příštím spuštění počítače konzole."
-msgstr "There has been a game already: the update starts after two hours without one, or after the console PC is started next."
+msgstr "There has already been a game today: the update starts after two hours without one, or after the console PC is started next."
 
 msgctxt "settings"
 msgid "Aktualizace začne po několika minutách klidu."
@@ -3153,3 +3153,27 @@ msgstr "Try again"
 msgctxt "settings"
 msgid "Verzi nikdo nevybírá: LMXControl vždy přejde na tu, která patří k nainstalované verzi LAC, jen když se nehraje."
 msgstr "Nobody chooses the version: LMXControl always moves to the one that belongs to the installed LAC, only when no game is on."
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr "An EVO-5 console sends no hits or scores during a game. The program controls it only when the console's signals agree; otherwise it does nothing and says why. After the console starts, the first game has to be set up at the console."
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr "idle"
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr "armed"
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr "playing"
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr "downloading results"
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr "state unknown"

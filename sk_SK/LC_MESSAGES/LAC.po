@@ -2591,3 +2591,27 @@ msgstr "Skúsiť znova"
 msgctxt "settings"
 msgid "Verzi nikdo nevybírá: LMXControl vždy přejde na tu, která patří k nainstalované verzi LAC, jen když se nehraje."
 msgstr "Verziu nikto nevyberá: LMXControl vždy prejde na tú, ktorá patrí k nainštalovanej verzii LAC, len keď sa nehrá."
+
+msgctxt "settings"
+msgid "Konzole EVO-5 během hry neposílá zásahy ani body. Program ji ovládá jen tehdy, když se její signály shodují; jinak nic neudělá a napíše proč. Po spuštění konzole je potřeba první hru nachystat na konzoli."
+msgstr "Konzola EVO-5 počas hry neposiela zásahy ani body. Program ju ovláda len vtedy, keď sa jej signály zhodujú; inak nič neurobí a napíše prečo. Po spustení konzoly treba prvú hru pripraviť na konzole."
+
+msgctxt "consoleState"
+msgid "volná"
+msgstr "voľná"
+
+msgctxt "consoleState"
+msgid "nachystaná"
+msgstr "pripravená"
+
+msgctxt "consoleState"
+msgid "hraje"
+msgstr "hrá"
+
+msgctxt "consoleState"
+msgid "stahuje výsledky"
+msgstr "sťahuje výsledky"
+
+msgctxt "consoleState"
+msgid "stav neznámý"
+msgstr "stav neznámy"

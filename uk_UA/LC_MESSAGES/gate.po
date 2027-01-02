@@ -629,3 +629,7 @@ msgstr "Гравці"
 msgctxt "live"
 msgid "Hra"
 msgstr "Гра"
+
+msgctxt "live"
+msgid "Tato konzole během hry neposílá zásahy ani body. Výsledky uvidíte po hře."
+msgstr "Ця консоль під час гри не передає ні влучань, ні очок. Результати побачите після гри."
