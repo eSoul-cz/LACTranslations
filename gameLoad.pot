@@ -1,0 +1,59 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: laserarenacontrol\n"
+"X-Domain: gameLoad\n"
+
+msgid "Tento pojmenovaný mód v konzoli ještě není, hra se nenačetla."
+msgstr ""
+
+msgid "Úpravy hry teď do konzole zapsat nejde, hra se nenačetla."
+msgstr ""
+
+msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
+msgstr ""
+
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr ""
+
+msgid "Čekající hra se nenahraje."
+msgstr ""
+
+msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
+msgstr ""
+
+msgid "Není jisté, jestli si konzole nové nastavení načetla."
+msgstr ""
+
+msgid "Zkontrolujte na konzoli, že v ní není otevřené okno ani načtená hra, a zkuste to znovu."
+msgstr ""
+
+msgid "Nastavení je v konzoli, ale hra se nenačetla."
+msgstr ""
+
+msgid "Hra se do konzole nenačetla."
+msgstr ""
+
+msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
+msgstr ""
+
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr ""
+
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr ""
+
+msgid "Nahrajte hru znovu z formuláře."
+msgstr ""
+
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr ""
+
+msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
+msgstr ""
+
+msgid "Zkontrolujte konzoli a zkuste to znovu."
+msgstr ""
+
+msgid "Konzole hru načetla, ale nastavení nepotvrdila. Zrušte hru v konzoli a načtěte ji znovu."
+msgstr ""

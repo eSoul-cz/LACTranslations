@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de_DE\n"
+"Language-Team: German\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: laserarenacontrol\n"
+"X-Domain: gameLoad\n"
+
+msgid "Tento pojmenovaný mód v konzoli ještě není, hra se nenačetla."
+msgstr "Dieser benannte Modus ist noch nicht in der Konsole, das Spiel wurde nicht geladen."
+
+msgid "Úpravy hry teď do konzole zapsat nejde, hra se nenačetla."
+msgstr "Die Anpassungen des Spiels lassen sich jetzt nicht in die Konsole schreiben, das Spiel wurde nicht geladen."
+
+msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
+msgstr "Das Laden des Spiels wurde abgebrochen, bevor es die Konsole erreicht hat."
+
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "Dieses Spiel wird nicht in die Konsole geladen, ein neueres hat es ersetzt."
+
+msgid "Čekající hra se nenahraje."
+msgstr "Das wartende Spiel wird nicht geladen."
+
+msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
+msgstr "Die Spieleinstellungen wurden nicht in die Konsole geschrieben und das Spiel wurde nicht geladen."
+
+msgid "Není jisté, jestli si konzole nové nastavení načetla."
+msgstr "Es ist nicht sicher, ob die Konsole die neuen Einstellungen eingelesen hat."
+
+msgid "Zkontrolujte na konzoli, že v ní není otevřené okno ani načtená hra, a zkuste to znovu."
+msgstr "Prüfen Sie an der Konsole, dass dort kein Fenster offen und kein Spiel geladen ist, und versuchen Sie es erneut."
+
+msgid "Nastavení je v konzoli, ale hra se nenačetla."
+msgstr "Die Einstellungen sind in der Konsole, aber das Spiel wurde nicht geladen."
+
+msgid "Hra se do konzole nenačetla."
+msgstr "Das Spiel wurde nicht in die Konsole geladen."
+
+msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
+msgstr "Die Konsole lädt gerade ein Spiel, spielt oder lädt Ergebnisse herunter. Warten Sie, bis sie fertig ist, und versuchen Sie es erneut."
+
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "LMXControl läuft nicht oder hat keine Verbindung. Prüfen Sie den Konsolen-PC."
+
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr "LMXControl steuert die Konsole jetzt nicht. Laden Sie das Spiel erneut."
+
+msgid "Nahrajte hru znovu z formuláře."
+msgstr "Laden Sie das Spiel erneut aus dem Formular."
+
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr "LMXControl kann jetzt keine Einstellungen schreiben."
+
+msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
+msgstr "Die Konsole war zu lange mit einem anderen Schreibvorgang beschäftigt. Versuchen Sie es erneut."
+
+msgid "Zkontrolujte konzoli a zkuste to znovu."
+msgstr "Prüfen Sie die Konsole und versuchen Sie es erneut."
+
+msgid "Konzole hru načetla, ale nastavení nepotvrdila. Zrušte hru v konzoli a načtěte ji znovu."
+msgstr "Die Konsole hat das Spiel geladen, aber die Einstellungen nicht bestätigt. Brechen Sie das Spiel in der Konsole ab und laden Sie es erneut."

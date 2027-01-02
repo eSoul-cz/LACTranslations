@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_US\n"
+"Language-Team: English\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: laserarenacontrol\n"
+"X-Domain: gameLoad\n"
+
+msgid "Tento pojmenovaný mód v konzoli ještě není, hra se nenačetla."
+msgstr "This named mode is not on the console yet; the game was not loaded."
+
+msgid "Úpravy hry teď do konzole zapsat nejde, hra se nenačetla."
+msgstr "The game's changes cannot be written into the console now; the game was not loaded."
+
+msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
+msgstr "Loading the game was cancelled before it reached the console."
+
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "This game will not be loaded into the console, a newer one replaced it."
+
+msgid "Čekající hra se nenahraje."
+msgstr "The waiting game will not be loaded."
+
+msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
+msgstr "The game's settings were not written into the console and the game was not loaded."
+
+msgid "Není jisté, jestli si konzole nové nastavení načetla."
+msgstr "It is not certain that the console has read the new settings."
+
+msgid "Zkontrolujte na konzoli, že v ní není otevřené okno ani načtená hra, a zkuste to znovu."
+msgstr "Check on the console that no window is open in it and no game is loaded, then try again."
+
+msgid "Nastavení je v konzoli, ale hra se nenačetla."
+msgstr "The settings are in the console, but the game was not loaded."
+
+msgid "Hra se do konzole nenačetla."
+msgstr "The game was not loaded into the console."
+
+msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
+msgstr "The console is loading a game, playing or downloading results. Wait until it is done, then try again."
+
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "LMXControl is not running or has no connection. Check the console PC."
+
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr "LMXControl does not control the console now. Load the game again."
+
+msgid "Nahrajte hru znovu z formuláře."
+msgstr "Load the game again from the form."
+
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr "LMXControl cannot write settings now."
+
+msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
+msgstr "The console was busy with another write for too long. Try again."
+
+msgid "Zkontrolujte konzoli a zkuste to znovu."
+msgstr "Check the console and try again."
+
+msgid "Konzole hru načetla, ale nastavení nepotvrdila. Zrušte hru v konzoli a načtěte ji znovu."
+msgstr "The console loaded the game but did not confirm the settings. Cancel the game on the console and load it again."

@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk_UA\n"
+"Language-Team: Ukrainian\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"Project-Id-Version: laserarenacontrol\n"
+"X-Domain: gameLoad\n"
+
+msgid "Tento pojmenovaný mód v konzoli ještě není, hra se nenačetla."
+msgstr "Цього іменованого режиму ще немає в консолі, гру не завантажено."
+
+msgid "Úpravy hry teď do konzole zapsat nejde, hra se nenačetla."
+msgstr "Зараз зміни гри не вдається записати в консоль, гру не завантажено."
+
+msgid "Načtení hry bylo zrušeno dřív, než se dostalo do konzole."
+msgstr "Завантаження гри скасовано ще до того, як воно дійшло до консолі."
+
+msgid "Tahle hra se do konzole nenačte, nahradila ji novější."
+msgstr "Ця гра не завантажиться в консоль, її замінила новіша."
+
+msgid "Čekající hra se nenahraje."
+msgstr "Гра, що чекала, не завантажиться."
+
+msgid "Nastavení hry se do konzole nezapsalo a hra se nenačetla."
+msgstr "Налаштування гри не записано в консоль, і гру не завантажено."
+
+msgid "Není jisté, jestli si konzole nové nastavení načetla."
+msgstr "Невідомо, чи прочитала консоль нові налаштування."
+
+msgid "Zkontrolujte na konzoli, že v ní není otevřené okno ani načtená hra, a zkuste to znovu."
+msgstr "Перевірте на консолі, що в ній не відкрито жодного вікна й не завантажено гру, і спробуйте ще раз."
+
+msgid "Nastavení je v konzoli, ale hra se nenačetla."
+msgstr "Налаштування вже в консолі, але гру не завантажено."
+
+msgid "Hra se do konzole nenačetla."
+msgstr "Гру не завантажено в консоль."
+
+msgid "Konzole zrovna nahrává hru, hraje nebo stahuje výsledky. Počkejte, až skončí, a zkuste to znovu."
+msgstr "Консоль саме завантажує гру, грає або отримує результати. Зачекайте, доки вона закінчить, і спробуйте ще раз."
+
+msgid "LMXControl neběží, nebo je bez spojení. Zkontrolujte počítač konzole."
+msgstr "LMXControl не працює або не має з’єднання. Перевірте комп’ютер консолі."
+
+msgid "Konzoli teď neovládá LMXControl. Nahrajte hru znovu."
+msgstr "Зараз LMXControl не керує консоллю. Завантажте гру ще раз."
+
+msgid "Nahrajte hru znovu z formuláře."
+msgstr "Завантажте гру ще раз із форми."
+
+msgid "LMXControl teď nastavení zapsat neumí."
+msgstr "LMXControl зараз не може записати налаштування."
+
+msgid "Konzole byla moc dlouho zaneprázdněná jiným zápisem. Zkuste to znovu."
+msgstr "Консоль надто довго була зайнята іншим записом. Спробуйте ще раз."
+
+msgid "Zkontrolujte konzoli a zkuste to znovu."
+msgstr "Перевірте консоль і спробуйте ще раз."
+
+msgid "Konzole hru načetla, ale nastavení nepotvrdila. Zrušte hru v konzoli a načtěte ji znovu."
+msgstr "Консоль завантажила гру, але не підтвердила налаштування. Скасуйте гру в консолі та завантажте її ще раз."
