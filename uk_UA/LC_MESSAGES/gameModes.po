@@ -144,3 +144,30 @@ msgstr "Класична командна гра."
 msgctxt "Základny"
 msgid "Strategická hra, kdy 2 týmy bojují proti sobě o zničení základny druhého týmu."
 msgstr "Стратегічна гра, де 2 команди борються одна проти одної, щоб знищити базу іншої команди."
+
+msgid "S minami"
+msgstr "З мінами"
+
+msgid "13 minut"
+msgstr "13 хвилин"
+
+msgid "13 minut s minami"
+msgstr "13 хвилин з мінами"
+
+msgid "10 minut"
+msgstr "10 хвилин"
+
+msgid "10 minut s minami"
+msgstr "10 хвилин з мінами"
+
+msgid "Prohozené strany"
+msgstr "Сторони поміняні місцями"
+
+msgid "Survival - solo"
+msgstr "Survival - соло"
+
+msgid "Kámen, nůžky, papír"
+msgstr "Камінь, ножиці, папір"
+
+msgid "Capture"
+msgstr "Захоплення"
