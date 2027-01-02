@@ -2307,48 +2307,12 @@ msgctxt "errors"
 msgid "Certifikát z nastavení LAC_AGENT_CA_FILE se nepodařilo přečíst."
 msgstr "No se ha podido leer el certificado indicado en LAC_AGENT_CA_FILE."
 
-msgctxt "errors"
-msgid "Nepodařilo se spojit s programem na počítači konzole. Zkontrolujte, že je počítač zapnutý a program běží, nebo v Nastavení LG systémů přepněte na dosavadní ovládání."
-msgstr "No se ha podido contactar con el programa del PC de la consola. Compruebe que el PC esté encendido y el programa en marcha, o vuelva al control anterior en los ajustes de sistemas LG."
-
-msgctxt "errors"
-msgid "Nepodařilo se připojit k aplikaci LaserMaxxControl. Zkontrolujte, že je spuštěná a dostupná."
-msgstr "No se ha podido conectar con la aplicación LaserMaxxControl. Compruebe que esté en marcha y accesible."
-
-msgctxt "errors"
-msgid "Program na počítači konzole příkaz neprovedl."
-msgstr "El programa del PC de la consola no ha ejecutado la orden."
-
 msgid "Chyba při validaci dat"
 msgstr "Error al validar los datos"
 
 msgctxt "errors"
-msgid "Konzoli tohoto typu nový program ovládat neumí, ovládá se dosavadním způsobem. Program na ní může dál naslouchat."
-msgstr "El nuevo programa no puede controlar una consola de este tipo; se controla como hasta ahora. El programa puede seguir escuchándola."
-
-msgctxt "errors"
-msgid "Na nový program lze přepnout, až bude připojený."
-msgstr "Se podrá cambiar al nuevo programa cuando esté conectado."
-
-msgctxt "errors"
 msgid "Program se nepodařilo připojit, obnovte stránku a zkuste to znovu."
 msgstr "No se ha podido conectar el programa. Recargue la página e inténtelo de nuevo."
-
-msgctxt "settings"
-msgid "Opravdu odpojit program? Pro nové připojení bude potřeba nový párovací soubor."
-msgstr "¿Seguro que quiere desconectar el programa? Para volver a conectarlo hará falta un nuevo archivo de emparejamiento."
-
-msgctxt "settings"
-msgid "Program na PC konzole"
-msgstr "Programa del PC de la consola"
-
-msgctxt "settings"
-msgid "Konzole se ovládá novým programem, ale ten není připojený."
-msgstr "La consola se controla con el nuevo programa, pero este no está conectado."
-
-msgctxt "settings"
-msgid "Zkontrolujte, že je počítač konzole zapnutý a program běží, nebo přepněte na dosavadní ovládání."
-msgstr "Compruebe que el PC de la consola esté encendido y el programa en marcha, o vuelva al control anterior."
 
 msgctxt "settings"
 msgid "Hodiny počítače konzole se od LAC liší o %d s. Časy v živém přenosu mohou být posunuté. Nastavte na obou počítačích čas podle internetu."
@@ -2411,10 +2375,6 @@ msgid "Dosavadní ovládání"
 msgstr "Control anterior"
 
 msgctxt "settings"
-msgid "Nový program"
-msgstr "Nuevo programa"
-
-msgctxt "settings"
 msgid "Přepnutí platí hned. Živý přenos a výsledky z programu fungují při obou volbách."
 msgstr "El cambio se aplica de inmediato. La emisión en directo y los resultados del programa funcionan con ambas opciones."
 
@@ -2433,34 +2393,6 @@ msgstr "Dirección de LAC tal como la ve el PC de la consola"
 msgctxt "settings"
 msgid "Stáhnout"
 msgstr "Descargar"
-
-msgctxt "settings"
-msgid "Stažený archiv rozbalte na počítači konzole do vlastní složky, například C:\\lac-agent."
-msgstr "En el PC de la consola, descomprima el archivo descargado en una carpeta propia, por ejemplo C:\\lac-agent."
-
-msgctxt "settings"
-msgid "Na počítači konzole uložte program lac-agent.exe do vlastní složky, například C:\\lac-agent, a stažený soubor vložte k němu."
-msgstr "En el PC de la consola, guarde el programa lac-agent.exe en una carpeta propia, por ejemplo C:\\lac-agent, y ponga junto a él el archivo descargado."
-
-msgctxt "settings"
-msgid "Přihlaste se do Windows uživatelem, pod kterým běží ovládání konzole, a spusťte lac-agent.exe. Okno napíše OK, nebo co je špatně."
-msgstr "Inicie sesión en Windows con el usuario con el que se ejecuta el control de la consola y abra lac-agent.exe. Una ventana dirá OK o qué falla."
-
-msgctxt "settings"
-msgid "Obnovte tuto stránku. Program má být připojený."
-msgstr "Recargue esta página. El programa debe aparecer conectado."
-
-msgctxt "settings"
-msgid "Stažený soubor obsahuje přístupový klíč k LAC. Program si ho po nastavení smaže. Nikam ho neposílejte a kopie smažte."
-msgstr "El archivo descargado contiene una clave de acceso a LAC. El programa lo borra tras configurarse. No lo envíe a nadie y borre las copias."
-
-msgctxt "settings"
-msgid "Odpojit program"
-msgstr "Desconectar el programa"
-
-msgctxt "settings"
-msgid "Připojený program přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
-msgstr "El programa conectado dejará de funcionar hasta que el nuevo archivo esté en el PC de la consola. El control volverá al anterior. ¿Continuar?"
 
 msgctxt "errors"
 msgid "Nejdřív program připojte."
@@ -2605,3 +2537,203 @@ msgstr "descargando resultados"
 msgctxt "consoleState"
 msgid "stav neznámý"
 msgstr "estado desconocido"
+
+msgctxt "settings"
+msgid "LMXControl na počítači konzole"
+msgstr "LMXControl en el PC de la consola"
+
+msgctxt "settings"
+msgid "LMXControl není připojený."
+msgstr "LMXControl no está conectado."
+
+msgctxt "settings"
+msgid "Konzole se ovládá přes něj. Zkontrolujte, že je počítač konzole zapnutý a LMXControl běží (ikona vesty u hodin), nebo přepněte na dosavadní ovládání."
+msgstr "La consola se controla a través de él. Compruebe que el PC de la consola está encendido y LMXControl en marcha (icono del chaleco junto al reloj), o vuelva al control anterior."
+
+msgctxt "settings"
+msgid "Stažený archiv rozbalte na počítači konzole do vlastní složky, například C:\\LMXControl."
+msgstr "Descomprima el archivo descargado en el PC de la consola en una carpeta propia, por ejemplo C:\\LMXControl."
+
+msgctxt "settings"
+msgid "Na počítači konzole uložte program LMXControl.exe do vlastní složky, například C:\\LMXControl, a stažený soubor vložte k němu."
+msgstr "En el PC de la consola guarde el programa LMXControl.exe en una carpeta propia, por ejemplo C:\\LMXControl, y ponga junto a él el archivo descargado."
+
+msgctxt "settings"
+msgid "Přihlaste se do Windows uživatelem, pod kterým běží ovládání konzole, a spusťte LMXControl.exe. Okno napíše OK, nebo co je špatně."
+msgstr "Inicie sesión en Windows con el usuario con el que funciona el control de la consola y ejecute LMXControl.exe. La ventana dirá OK o qué falla."
+
+msgctxt "settings"
+msgid "Obnovte tuto stránku. LMXControl má být připojený."
+msgstr "Actualice esta página. LMXControl debe estar conectado."
+
+msgctxt "settings"
+msgid "Stažený soubor obsahuje přístupový klíč k LAC. LMXControl si ho po nastavení smaže. Nikam ho neposílejte a kopie smažte."
+msgstr "El archivo descargado contiene una clave de acceso a LAC. LMXControl lo borra tras la configuración. No lo envíe a ningún sitio y borre las copias."
+
+msgctxt "settings"
+msgid "Odpojit LMXControl"
+msgstr "Desconectar LMXControl"
+
+msgctxt "settings"
+msgid "Opravdu odpojit LMXControl? Pro nové připojení bude potřeba nový párovací soubor."
+msgstr "¿Desconectar LMXControl? Para volver a conectar hará falta un nuevo archivo de emparejamiento."
+
+msgctxt "settings"
+msgid "Připojený LMXControl přestane fungovat, dokud na počítači konzole nebude nový soubor. Ovládání se vrátí na dosavadní. Pokračovat?"
+msgstr "El LMXControl conectado dejará de funcionar hasta que el nuevo archivo esté en el PC de la consola. El control vuelve al anterior. ¿Continuar?"
+
+msgctxt "settings"
+msgid "Na počítači konzole někdo vrátil ovládání starému LMXControl (LMXControl.exe restore-old), LMXControl teď nic neovládá. Přepněte na dosavadní ovládání, a až budete chtít, znovu na LMXControl."
+msgstr "Alguien en el PC de la consola devolvió el control al LMXControl antiguo (LMXControl.exe restore-old); LMXControl ahora no controla nada. Cambie al control anterior y, cuando quiera, de nuevo a LMXControl."
+
+msgctxt "settings"
+msgid "Na počítači konzole běží i starý LMXControl, a dokud běží, nový nic neovládá. Přepněte na dosavadní ovládání a potom znovu na LMXControl."
+msgstr "En el PC de la consola también funciona el LMXControl antiguo y, mientras funcione, el nuevo no controla nada. Cambie al control anterior y después otra vez a LMXControl."
+
+msgctxt "settings"
+msgid "Starý LMXControl se na počítači konzole ještě nevrátil. Vrátí se, až se LMXControl připojí; nebo na tom počítači spusťte LMXControl.exe restore-old."
+msgstr "El LMXControl antiguo aún no ha vuelto en el PC de la consola. Volverá cuando LMXControl se conecte; o ejecute LMXControl.exe restore-old en ese PC."
+
+msgctxt "settings"
+msgid "LMXControl"
+msgstr "LMXControl"
+
+msgctxt "settings"
+msgid "Dosavadní ovládání: konzoli řídí starý LMXControl na počítači konzole, nový jen poslouchá. Přepnutím na LMXControl se starý zastaví, vyřadí ze spouštění a zůstane tam jako LMXControl-old.exe; přepnutím zpět se vrátí."
+msgstr "Control anterior: el LMXControl antiguo del PC de la consola la controla y el nuevo solo escucha. Al cambiar a LMXControl, el antiguo se detiene, se quita del arranque y queda como LMXControl-old.exe; al volver atrás se restaura."
+
+msgctxt "settings"
+msgid "Starý LMXControl na počítači konzole neběží: s dosavadním ovládáním se odsud hra nahrát nedá."
+msgstr "El LMXControl antiguo no funciona en el PC de la consola: con el control anterior no se puede cargar una partida desde aquí."
+
+msgctxt "settings"
+msgid "Program konzole"
+msgstr "Programa de la consola"
+
+msgctxt "settings"
+msgid "běží"
+msgstr "en marcha"
+
+msgctxt "settings"
+msgid "neběží"
+msgstr "detenido"
+
+msgctxt "settings"
+msgid "Opravdu ukončit program konzole? Dokud ho znovu nespustíte, nepůjde nahrát ani spustit hru."
+msgstr "¿Cerrar el programa de la consola? Hasta que lo inicie de nuevo no se podrá cargar ni empezar una partida."
+
+msgctxt "settings"
+msgid "Ukončit konzoli"
+msgstr "Cerrar consola"
+
+msgctxt "settings"
+msgid "Spustit program konzole?"
+msgstr "¿Iniciar el programa de la consola?"
+
+msgctxt "settings"
+msgid "Spustit konzoli"
+msgstr "Iniciar consola"
+
+msgctxt "settings"
+msgid "Opravdu restartovat program konzole? Potrvá to asi dvě minuty."
+msgstr "¿Reiniciar el programa de la consola? Tarda unos dos minutos."
+
+msgctxt "settings"
+msgid "Restartovat konzoli"
+msgstr "Reiniciar consola"
+
+msgctxt "settings"
+msgid "LMXControl to udělá, jen když se nehraje a výsledky jsou stažené."
+msgstr "LMXControl lo hace solo cuando no se juega y los resultados están descargados."
+
+msgctxt "settings"
+msgid "Automatické nastavování módů je připravené."
+msgstr "El ajuste automático de modos está preparado."
+
+msgctxt "settings"
+msgid "LMXControl konzoli ukončí, zálohuje její databázi, připraví ji, konzoli znovu spustí a zkontroluje. Když se to nepovede, vrátí vše zpět. Několik minut se nebude dát hrát. Pokračovat?"
+msgstr "LMXControl cierra la consola, guarda una copia de su base de datos, la prepara, vuelve a iniciar la consola y la comprueba. Si falla, lo deja todo como estaba. No se podrá jugar durante unos minutos. ¿Continuar?"
+
+msgctxt "settings"
+msgid "Připravit automatické nastavování módů"
+msgstr "Preparar el ajuste automático de modos"
+
+msgctxt "settings"
+msgid "Ukončení konzole"
+msgstr "Cierre de la consola"
+
+msgctxt "settings"
+msgid "Spuštění konzole"
+msgstr "Inicio de la consola"
+
+msgctxt "settings"
+msgid "Restart konzole"
+msgstr "Reinicio de la consola"
+
+msgctxt "settings"
+msgid "Příprava automatických módů"
+msgstr "Preparación de los modos automáticos"
+
+msgctxt "settings"
+msgid "probíhá…"
+msgstr "en curso…"
+
+msgctxt "settings"
+msgid "hotovo"
+msgstr "hecho"
+
+msgctxt "settings"
+msgid "neprovedeno"
+msgstr "no realizado"
+
+msgctxt "settings"
+msgid "nepotvrzeno, podívejte se na obrazovku konzole"
+msgstr "sin confirmar, mire la pantalla de la consola"
+
+msgctxt "errors"
+msgid "LMXControl příkaz neprovedl."
+msgstr "LMXControl no ejecutó la orden."
+
+msgctxt "errors"
+msgid "LMXControl to neprovedl."
+msgstr "LMXControl no lo hizo."
+
+msgctxt "errors"
+msgid "Konzoli tohoto typu LMXControl ovládat neumí, ovládá se dosavadním způsobem. LMXControl na ní může dál naslouchat."
+msgstr "LMXControl no puede controlar una consola de este tipo; se controla como hasta ahora. LMXControl puede seguir escuchando."
+
+msgctxt "errors"
+msgid "Na LMXControl lze přepnout, až bude připojený."
+msgstr "Podrá cambiar a LMXControl cuando esté conectado."
+
+msgctxt "errors"
+msgid "LMXControl není připojený."
+msgstr "LMXControl no está conectado."
+
+msgctxt "errors"
+msgid "Automatické nastavování módů zatím funguje jen na EVO-6."
+msgstr "El ajuste automático de modos solo funciona por ahora en EVO-6."
+
+msgctxt "errors"
+msgid "LMXControl neodpověděl. Zkontrolujte, že je počítač konzole zapnutý a LMXControl běží."
+msgstr "LMXControl no respondió. Compruebe que el PC de la consola está encendido y LMXControl en marcha."
+
+msgctxt "errors"
+msgid "Teď to nejde: na konzoli je nahraná nebo běžící hra, stahují se výsledky, nebo LMXControl s konzolí právě něco dělá."
+msgstr "Ahora no es posible: hay una partida cargada o en curso, se descargan resultados o LMXControl está ocupado con la consola."
+
+msgctxt "errors"
+msgid "Tuhle konzoli nebo nastavení to neumí."
+msgstr "Esta consola o esta configuración no puede hacerlo."
+
+msgctxt "errors"
+msgid "Konzole to nepotvrdila, podívejte se na její obrazovku."
+msgstr "La consola no lo confirmó, mire su pantalla."
+
+msgctxt "errors"
+msgid "LMXControl není připojený. Zkontrolujte, že je počítač konzole zapnutý a LMXControl běží (ikona vesty u hodin), nebo v Nastavení LG systémů přepněte na dosavadní ovládání."
+msgstr "LMXControl no está conectado. Compruebe que el PC de la consola está encendido y LMXControl en marcha (icono del chaleco junto al reloj), o cambie al control anterior en los ajustes de sistemas LG."
+
+msgctxt "errors"
+msgid "LMXControl není připojený. Zkontrolujte, že na počítači konzole běží a je dostupný."
+msgstr "LMXControl no está conectado. Compruebe que funciona en el PC de la consola y es accesible."

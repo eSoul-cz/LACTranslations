@@ -441,10 +441,6 @@ msgid "Odpojen"
 msgstr "Getrennt"
 
 msgctxt "live"
-msgid "Bez agenta"
-msgstr "Kein Agent"
-
-msgctxt "live"
 msgid "Zásahy v přenosu"
 msgstr "Treffer in der Übertragung"
 
@@ -599,14 +595,6 @@ msgid "Živé údaje jsou orientační, ne všechny zásahy dorazí. Platí výs
 msgstr "Live-Daten sind Näherungen, nicht jeder Treffer kommt an. Es gelten die Ergebnisse nach dem Spiel."
 
 msgctxt "live"
-msgid "Přenos přerušen, agent neodpovídá"
-msgstr "Übertragung unterbrochen, der Agent antwortet nicht"
-
-msgctxt "live"
-msgid "Přenos přerušen, agent nemá spojení s konzolí"
-msgstr "Übertragung unterbrochen, der Agent hat keine Verbindung zur Konsole"
-
-msgctxt "live"
 msgid "U této hry se body živě nepočítají"
 msgstr "Bei diesem Spiel gibt es keine Live-Punkte"
 
@@ -633,3 +621,15 @@ msgstr "Spiel"
 msgctxt "live"
 msgid "Tato konzole během hry neposílá zásahy ani body. Výsledky uvidíte po hře."
 msgstr "Diese Konsole sendet während des Spiels weder Treffer noch Punkte. Die Ergebnisse sehen Sie nach dem Spiel."
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl neodpovídá"
+msgstr "Übertragung unterbrochen, LMXControl antwortet nicht"
+
+msgctxt "live"
+msgid "Přenos přerušen, LMXControl nemá spojení s konzolí"
+msgstr "Übertragung unterbrochen, LMXControl hat keine Verbindung zur Konsole"
+
+msgctxt "live"
+msgid "Bez LMXControl"
+msgstr "Ohne LMXControl"
