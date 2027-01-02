@@ -1043,3 +1043,48 @@ msgstr "Hra už herní mód má"
 #, php-format
 msgid "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
 msgstr "Hra trvala méně než %d minut, herní úroveň se za ni nemění."
+
+msgctxt "setup"
+msgid "Ano"
+msgstr "Ano"
+
+msgctxt "setup"
+msgid "Ne"
+msgstr "Ne"
+
+msgctxt "setup"
+msgid "Nepočítá se do žebříčku"
+msgstr "Nepočítá se do žebříčku"
+
+msgctxt "setup"
+msgid "tento herní mód se do žebříčku nepočítá"
+msgstr "tento herní mód se do žebříčku nepočítá"
+
+msgctxt "setup"
+msgid "tato varianta módu se do žebříčku nepočítá"
+msgstr "tato varianta módu se do žebříčku nepočítá"
+
+msgctxt "setup"
+msgid "hra spuštěná na konzoli neodpovídá žádnému hernímu módu"
+msgstr "hra spuštěná na konzoli neodpovídá žádnému hernímu módu"
+
+msgctxt "setup"
+msgid "pody hrály jinak, než mód určuje"
+msgstr "pody hrály jinak, než mód určuje"
+
+#, c-format
+msgctxt "setup"
+msgid "jiné nastavení: %s"
+msgstr "jiné nastavení: %s"
+
+msgctxt "setup"
+msgid "mód neznámý"
+msgstr "mód neznámý"
+
+msgctxt "setup"
+msgid "Herní mód není známý, vyberte ho v seznamu her."
+msgstr "Herní mód není známý, vyberte ho v seznamu her."
+
+msgctxt "setup"
+msgid "Nastavení"
+msgstr "Nastavení"
